@@ -1,4 +1,4 @@
-# A股海外产业信号雷达｜2026-12-05 05:59（北京时间）
+# A股海外产业信号雷达｜2026-12-05 11:46（北京时间）
 
 > 海外信号只负责提前发现变化，不直接生成买卖指令。必须再用公司公告、季度扣非利润、经营现金流或相对强弱交叉验证。
 
@@ -14,7 +14,7 @@
 |---|---|---:|---:|---:|---|---|
 |P1|台积电月营收同比|59.70|9.34%|98.34%|上行|TSMC investor relations|
 |P1|费城半导体指数|9,362.48|-6.40%|1.91%|下行|Yahoo public chart endpoint|
-|P1|全球半导体销售额同比|146.80|1.73%|1.73%|上行|Semiconductor Industry Association|
+|P1|全球半导体销售额同比|149.90|2.11%|3.88%|上行|Semiconductor Industry Association|
 |P1|美国纸浆模塑/食品包装贸易政策|2条事件|—|—|下行|A|
 |P1|荣昌生物海外临床状态|1条事件|—|—|下行|A|
 |P2|WTI原油现货|86.72|4.77%|6.51%|上行|FRED|
@@ -22,10 +22,10 @@
 |P2|欧洲纯电动车注册份额|23.40|3.08%|13.04%|上行|ACEA|
 |P2|ICE棉花期货|88.78|2.62%|9.51%|上行|Yahoo public chart endpoint|
 |P2|波罗的海干散货指数 BDI|3,298.00|2.14%|5.13%|上行|BalticDryIndex.com (Baltic Exchange sourced)|
-|P2|COMEX黄金期货|3,816.20|1.20%|4.85%|上行|Yahoo public chart endpoint|
-|P2|COMEX白银期货|46.40|1.03%|7.49%|上行|Yahoo public chart endpoint|
+|P2|COMEX黄金期货|3,820.10|1.30%|4.96%|上行|Yahoo public chart endpoint|
+|P2|COMEX白银期货|46.50|1.25%|7.72%|上行|Yahoo public chart endpoint|
 |P2|布伦特原油现货|98.28|-0.86%|7.06%|下行|FRED|
-|P2|欧元兑人民币|7.19|-0.41%|-0.80%|下行|Yahoo public chart endpoint|
+|P2|欧元兑人民币|7.19|-0.12%|-1.28%|下行|Yahoo public chart endpoint|
 |P2|USDA全球农产品供需报告|3条事件|—|—|待判定|A|
 |P2|美国电池与电动车贸易政策|1条事件|—|—|待判定|A|
 

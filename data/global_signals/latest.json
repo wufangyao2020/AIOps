@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:59:45.886471+08:00",
+  "generated_at": "2026-12-05T11:46:23.523231+08:00",
   "run_slot": "am",
   "catalog_version": "1.0.0",
   "signal_results": {
@@ -136,12 +136,12 @@
       "name": "COMEX铜期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 5.666999816894531,
+      "latest": 5.676499843597412,
       "latest_date": "2026-12-04",
-      "pct_1": 0.8721927040010957,
-      "pct_5": 2.71886193831834,
-      "abs_1": 0.048999786376953125,
-      "abs_5": 0.14999961853027344,
+      "pct_1": 1.0412925019946062,
+      "pct_5": 2.891057449670642,
+      "abs_1": 0.058499813079833984,
+      "abs_5": 0.1594996452331543,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -158,12 +158,12 @@
       "name": "CME铝期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 2884.5,
+      "latest": 2880.75,
       "latest_date": "2026-12-04",
-      "pct_1": -1.670359638656893,
-      "pct_5": 2.2056869519000877,
-      "abs_1": -49.0,
-      "abs_5": 62.25,
+      "pct_1": -1.7981932844724713,
+      "pct_5": 2.0728142439542907,
+      "abs_1": -52.75,
+      "abs_5": 58.5,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -180,12 +180,12 @@
       "name": "COMEX黄金期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 3816.199951171875,
+      "latest": 3820.10009765625,
       "latest_date": "2026-12-04",
-      "pct_1": 1.201306054291429,
-      "pct_5": 4.852177403483093,
-      "abs_1": 45.300048828125,
-      "abs_5": 176.599853515625,
+      "pct_1": 1.3047335274511074,
+      "pct_5": 4.95933605772334,
+      "abs_1": 49.2001953125,
+      "abs_5": 180.5,
       "breakout": false,
       "breakdown": false,
       "level": "P2",
@@ -194,7 +194,7 @@
       "hits": [
         {
           "metric": "五周期涨跌",
-          "value": 4.852177403483093,
+          "value": 4.95933605772334,
           "level": "P2"
         }
       ],
@@ -208,12 +208,12 @@
       "name": "COMEX白银期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 46.400001525878906,
+      "latest": 46.5,
       "latest_date": "2026-12-04",
-      "pct_1": 1.032101318814127,
-      "pct_5": 7.4895214462392445,
-      "abs_1": 0.4740028381347656,
-      "abs_5": 3.233001708984375,
+      "pct_1": 1.2498395868504764,
+      "pct_5": 7.721176355186521,
+      "abs_1": 0.5740013122558594,
+      "abs_5": 3.3330001831054688,
       "breakout": false,
       "breakdown": false,
       "level": "P2",
@@ -222,7 +222,7 @@
       "hits": [
         {
           "metric": "五周期涨跌",
-          "value": 7.4895214462392445,
+          "value": 7.721176355186521,
           "level": "P2"
         }
       ],
@@ -368,17 +368,17 @@
       "name": "美元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 6.654799938201904,
-      "latest_date": "2026-12-04",
-      "pct_1": -0.087082950949402,
-      "pct_5": 0.010519784109375152,
-      "abs_1": -0.0058002471923828125,
-      "abs_5": 0.0006999969482421875,
+      "latest": 6.669300079345703,
+      "latest_date": "2026-12-05",
+      "pct_1": 0.13964312532541712,
+      "pct_5": 0.07953248778695965,
+      "abs_1": 0.00930023193359375,
+      "abs_5": 0.005300045013427734,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/CNY=X",
@@ -391,11 +391,11 @@
       "group": "fx",
       "type": "numeric",
       "latest": 7.192999839782715,
-      "latest_date": "2026-12-04",
-      "pct_1": -0.4096886293794455,
-      "pct_5": -0.803994034882971,
-      "abs_1": -0.029590129852294922,
-      "abs_5": -0.058300018310546875,
+      "latest_date": "2026-12-05",
+      "pct_1": -0.12315096441108953,
+      "pct_5": -1.2754311342319857,
+      "abs_1": -0.008869171142578125,
+      "abs_5": -0.0929269790649414,
       "breakout": false,
       "breakdown": true,
       "level": "P2",
@@ -476,12 +476,12 @@
       "name": "全球半导体销售额同比",
       "group": "semiconductor",
       "type": "numeric",
-      "latest": 146.8,
-      "latest_date": "2026-11-03",
-      "pct_1": 1.7325017325017233,
-      "pct_5": 1.7325017325017233,
-      "abs_1": 2.5,
-      "abs_5": 2.5,
+      "latest": 149.9,
+      "latest_date": "2026-12-04",
+      "pct_1": 2.111716621253401,
+      "pct_5": 3.8808038808038736,
+      "abs_1": 3.0999999999999943,
+      "abs_5": 5.599999999999994,
       "breakout": false,
       "breakdown": false,
       "level": "P1",
@@ -490,12 +490,12 @@
       "hits": [
         {
           "metric": "绝对水平",
-          "value": 146.8,
+          "value": 149.9,
           "level": "P1"
         }
       ],
       "provider": "Semiconductor Industry Association",
-      "source_url": "https://www.semiconductors.org/global-semiconductor-sales-increase-24-1-from-q2-2026-to-q3-2026/",
+      "source_url": "https://www.semiconductors.org/global-semiconductor-sales-increase-5-9-month-to-month-in-october/",
       "source_tier": "A",
       "frequency": "monthly",
       "level_interpretation": "absolute level positive; momentum evaluated separately",
@@ -553,7 +553,7 @@
           "source_url": "https://clinicaltrials.gov/study/NCT05306574",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-05T05:59:45.886471+08:00"
+          "fetched_at": "2026-12-05T11:46:23.523231+08:00"
         }
       ],
       "source_url": "https://clinicaltrials.gov/data-api/api",
@@ -630,7 +630,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24565/certain-paper-plates-from-the-peoples-republic-of-china-final-affirmative-determination-of",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-05T05:59:45.886471+08:00"
+          "fetched_at": "2026-12-05T11:46:23.523231+08:00"
         },
         {
           "event_key": "fr_packaging:2026-24566",
@@ -642,7 +642,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24566/certain-paper-plates-from-the-peoples-republic-of-china-final-affirmative-determination-of",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-05T05:59:45.886471+08:00"
+          "fetched_at": "2026-12-05T11:46:23.523231+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
@@ -671,7 +671,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
           "polarity": 0,
           "level": "P2",
-          "fetched_at": "2026-12-05T05:59:45.886471+08:00"
+          "fetched_at": "2026-12-05T11:46:23.523231+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
