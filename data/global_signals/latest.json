@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T11:31:24.899022+08:00",
-  "run_slot": "am",
+  "generated_at": "2026-12-08T15:50:56.974284+08:00",
+  "run_slot": "pm",
   "catalog_version": "1.0.0",
   "signal_results": {
     "bdi": {
@@ -136,12 +136,12 @@
       "name": "COMEX铜期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 5.632500171661377,
+      "latest": 5.616499900817871,
       "latest_date": "2026-12-08",
-      "pct_1": 2.989583344231961,
-      "pct_5": 2.33466534115645,
-      "abs_1": 0.16350030899047852,
-      "abs_5": 0.12849998474121094,
+      "pct_1": 2.697020330056077,
+      "pct_5": 2.0439627557617523,
+      "abs_1": 0.14750003814697266,
+      "abs_5": 0.11249971389770508,
       "breakout": false,
       "breakdown": false,
       "level": "P2",
@@ -150,7 +150,7 @@
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": 2.989583344231961,
+          "value": 2.697020330056077,
           "level": "P2"
         }
       ],
@@ -164,12 +164,12 @@
       "name": "CME铝期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 2797.0,
+      "latest": 2787.5,
       "latest_date": "2026-12-08",
-      "pct_1": -1.7562346329469625,
-      "pct_5": -2.0658263305322166,
-      "abs_1": -50.0,
-      "abs_5": -59.0,
+      "pct_1": -2.089919213206881,
+      "pct_5": -2.398459383753504,
+      "abs_1": -59.5,
+      "abs_5": -68.5,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -186,12 +186,12 @@
       "name": "COMEX黄金期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 3811.0,
+      "latest": 3802.89990234375,
       "latest_date": "2026-12-08",
-      "pct_1": 0.6922413557880702,
-      "pct_5": 5.052789682038417,
-      "abs_1": 26.199951171875,
-      "abs_5": 183.300048828125,
+      "pct_1": 0.47822482778789865,
+      "pct_5": 4.829505017780744,
+      "abs_1": 18.099853515625,
+      "abs_5": 175.199951171875,
       "breakout": false,
       "breakdown": false,
       "level": "P2",
@@ -200,7 +200,7 @@
       "hits": [
         {
           "metric": "五周期涨跌",
-          "value": 5.052789682038417,
+          "value": 4.829505017780744,
           "level": "P2"
         }
       ],
@@ -214,29 +214,18 @@
       "name": "COMEX白银期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 46.08000183105469,
+      "latest": 45.83000183105469,
       "latest_date": "2026-12-08",
-      "pct_1": 3.2396894671910204,
-      "pct_5": 7.668586077897088,
-      "abs_1": 1.4460029602050781,
-      "abs_5": 3.282001495361328,
+      "pct_1": 2.6795783269739415,
+      "pct_5": 7.084446636710395,
+      "abs_1": 1.1960029602050781,
+      "abs_5": 3.032001495361328,
       "breakout": false,
       "breakdown": false,
-      "level": "P2",
-      "severity": 2,
+      "level": "NONE",
+      "severity": 0,
       "trend_sign": 1,
-      "hits": [
-        {
-          "metric": "单周期涨跌",
-          "value": 3.2396894671910204,
-          "level": "P2"
-        },
-        {
-          "metric": "五周期涨跌",
-          "value": 7.668586077897088,
-          "level": "P2"
-        }
-      ],
+      "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/SI=F",
       "source_tier": "B",
@@ -247,12 +236,12 @@
       "name": "CBOT玉米期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 457.75,
+      "latest": 459.25,
       "latest_date": "2026-12-08",
-      "pct_1": 3.2712915961646827,
-      "pct_5": 2.6345291479820565,
-      "abs_1": 14.5,
-      "abs_5": 11.75,
+      "pct_1": 3.6097010716300115,
+      "pct_5": 2.970852017937209,
+      "abs_1": 16.0,
+      "abs_5": 13.25,
       "breakout": false,
       "breakdown": false,
       "level": "P2",
@@ -261,7 +250,7 @@
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": 3.2712915961646827,
+          "value": 3.6097010716300115,
           "level": "P2"
         }
       ],
@@ -275,12 +264,12 @@
       "name": "CBOT大豆期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 1257.25,
+      "latest": 1259.75,
       "latest_date": "2026-12-08",
-      "pct_1": 0.1992428770671406,
-      "pct_5": -1.0818253343823803,
-      "abs_1": 2.5,
-      "abs_5": -13.75,
+      "pct_1": 0.3984857541342812,
+      "pct_5": -0.8851298190401313,
+      "abs_1": 5.0,
+      "abs_5": -11.25,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -297,12 +286,12 @@
       "name": "CBOT小麦期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 583.0,
+      "latest": 584.75,
       "latest_date": "2026-12-08",
-      "pct_1": 5.472636815920406,
-      "pct_5": 3.2772364924712027,
-      "abs_1": 30.25,
-      "abs_5": 18.5,
+      "pct_1": 5.7892356399819045,
+      "pct_5": 3.587245349867141,
+      "abs_1": 32.0,
+      "abs_5": 20.25,
       "breakout": false,
       "breakdown": false,
       "level": "P1",
@@ -311,7 +300,7 @@
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": 5.472636815920406,
+          "value": 5.7892356399819045,
           "level": "P1"
         }
       ],
@@ -325,12 +314,12 @@
       "name": "ICE原糖期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 17.600000381469727,
+      "latest": 17.6200008392334,
       "latest_date": "2026-12-07",
-      "pct_1": -2.6548647359614486,
-      "pct_5": -5.781584079561353,
-      "abs_1": -0.4799995422363281,
-      "abs_5": -1.0799999237060547,
+      "pct_1": -2.5442427345893748,
+      "pct_5": -5.674515249599232,
+      "abs_1": -0.45999908447265625,
+      "abs_5": -1.0599994659423828,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -347,12 +336,12 @@
       "name": "ICE棉花期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 89.6500015258789,
+      "latest": 87.7300033569336,
       "latest_date": "2026-12-07",
-      "pct_1": 2.927672900609135,
-      "pct_5": 9.382628754644685,
-      "abs_1": 2.5500030517578125,
-      "abs_5": 7.69000244140625,
+      "pct_1": 0.7233121628580585,
+      "pct_5": 7.040024813218992,
+      "abs_1": 0.6300048828125,
+      "abs_5": 5.7700042724609375,
       "breakout": true,
       "breakdown": false,
       "level": "P2",
@@ -360,18 +349,13 @@
       "trend_sign": 1,
       "hits": [
         {
-          "metric": "单周期涨跌",
-          "value": 2.927672900609135,
-          "level": "P2"
-        },
-        {
           "metric": "五周期涨跌",
-          "value": 9.382628754644685,
+          "value": 7.040024813218992,
           "level": "P2"
         },
         {
           "metric": "60周期新高",
-          "value": 89.6500015258789,
+          "value": 87.7300033569336,
           "level": "P2"
         }
       ],
@@ -385,12 +369,12 @@
       "name": "美元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 6.673900127410889,
+      "latest": 6.671999931335449,
       "latest_date": "2026-12-08",
-      "pct_1": 0.056969388658201225,
-      "pct_5": 0.1590816857620636,
-      "abs_1": 0.003799915313720703,
-      "abs_5": 0.010600090026855469,
+      "pct_1": 0.028481119891354822,
+      "pct_5": 0.13056434353257984,
+      "abs_1": 0.00189971923828125,
+      "abs_5": 0.008699893951416016,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -407,12 +391,12 @@
       "name": "欧元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 7.228000164031982,
+      "latest": 7.22629976272583,
       "latest_date": "2026-12-08",
-      "pct_1": 0.13826785979123013,
-      "pct_5": -0.09797614604443172,
-      "abs_1": 0.009980201721191406,
-      "abs_5": -0.007088661193847656,
+      "pct_1": 0.11471013461132884,
+      "pct_5": -0.12147829435563695,
+      "abs_1": 0.008279800415039062,
+      "abs_5": -0.0087890625,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -429,12 +413,12 @@
       "name": "费城半导体指数",
       "group": "semiconductor",
       "type": "numeric",
-      "latest": 8991.845703125,
+      "latest": 8991.849609375,
       "latest_date": "2026-12-07",
-      "pct_1": -3.9587240460698503,
-      "pct_5": -4.734378529077244,
-      "abs_1": -370.634765625,
-      "abs_5": -446.8642578125,
+      "pct_1": -3.9586823236864244,
+      "pct_5": -4.734337143654699,
+      "abs_1": -370.630859375,
+      "abs_5": -446.8603515625,
       "breakout": false,
       "breakdown": false,
       "level": "P2",
@@ -443,7 +427,7 @@
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": -3.9587240460698503,
+          "value": -3.9586823236864244,
           "level": "P2"
         }
       ],
@@ -564,7 +548,7 @@
           "source_url": "https://clinicaltrials.gov/study/NCT05306574",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-08T11:31:24.899022+08:00"
+          "fetched_at": "2026-12-08T15:50:56.974284+08:00"
         }
       ],
       "source_url": "https://clinicaltrials.gov/data-api/api",
@@ -641,7 +625,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24565/certain-paper-plates-from-the-peoples-republic-of-china-final-affirmative-determination-of",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-08T11:31:24.899022+08:00"
+          "fetched_at": "2026-12-08T15:50:56.974284+08:00"
         },
         {
           "event_key": "fr_packaging:2026-24566",
@@ -653,7 +637,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24566/certain-paper-plates-from-the-peoples-republic-of-china-final-affirmative-determination-of",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-08T11:31:24.899022+08:00"
+          "fetched_at": "2026-12-08T15:50:56.974284+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
@@ -682,7 +666,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
           "polarity": 0,
           "level": "P2",
-          "fetched_at": "2026-12-08T11:31:24.899022+08:00"
+          "fetched_at": "2026-12-08T15:50:56.974284+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
@@ -1472,46 +1456,6 @@
       "in_final20": false
     },
     {
-      "security_code": "000603",
-      "security_name": "盛达资源",
-      "score": 2.0,
-      "positive": 2.0,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "silver",
-          "signal_name": "COMEX白银期货",
-          "level": "P2",
-          "impact": 2.0,
-          "weight": 1.0,
-          "directness": "A",
-          "rationale": "白银价格影响银资源或副产品价值。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "000426",
-      "security_name": "兴业银锡",
-      "score": 1.9,
-      "positive": 1.9,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "silver",
-          "signal_name": "COMEX白银期货",
-          "level": "P2",
-          "impact": 1.9,
-          "weight": 0.95,
-          "directness": "A",
-          "rationale": "白银价格影响银资源或副产品价值。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
       "security_code": "000737",
       "security_name": "北方铜业",
       "score": 1.8,
@@ -1937,26 +1881,6 @@
       "in_final20": false
     },
     {
-      "security_code": "600531",
-      "security_name": "豫光金铅",
-      "score": 1.3,
-      "positive": 1.3,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "silver",
-          "signal_name": "COMEX白银期货",
-          "level": "P2",
-          "impact": 1.3,
-          "weight": 0.65,
-          "directness": "A",
-          "rationale": "白银价格影响银资源或副产品价值。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
       "security_code": "603997",
       "security_name": "继峰股份",
       "score": 1.3,
@@ -2175,26 +2099,6 @@
         }
       ],
       "in_final20": false
-    },
-    {
-      "security_code": "000833",
-      "security_name": "粤桂股份",
-      "score": 0.9,
-      "positive": 0.9,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "silver",
-          "signal_name": "COMEX白银期货",
-          "level": "P2",
-          "impact": 0.9,
-          "weight": 0.45,
-          "directness": "B",
-          "rationale": "白银价格影响银资源或副产品价值。"
-        }
-      ],
-      "in_final20": true
     },
     {
       "security_code": "600251",
