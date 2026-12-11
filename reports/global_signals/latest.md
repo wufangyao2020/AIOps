@@ -1,68 +1,67 @@
-# A股海外产业信号雷达｜2026-12-10 18:42（北京时间）
+# A股海外产业信号雷达｜2026-12-11 15:07（北京时间）
 
 > 海外信号只负责提前发现变化，不直接生成买卖指令。必须再用公司公告、季度扣非利润、经营现金流或相对强弱交叉验证。
 
 ## 今日摘要
 
-- 触发P1：9条；P2：7条；P3：0条。
-- 数据源成功：24条；失败：13条。
-- 最强信号：Henry Hub天然气现货（P1）；台积电月营收同比（P1）；布伦特原油现货（P1）；CBOT小麦期货（P1）；全球半导体销售额同比（P1）。
+- 触发P1：10条；P2：5条；P3：0条。
+- 数据源成功：25条；失败：12条。
+- 最强信号：Henry Hub天然气现货（P1）；布伦特原油现货（P1）；台积电月营收同比（P1）；费城半导体指数（P1）；全球半导体销售额同比（P1）。
 
 ## 触发信号
 
 |级别|信号|最新值/事件|单周期|五周期|方向|来源|
 |---|---|---:|---:|---:|---|---|
 |P1|Henry Hub天然气现货|3.09|21.65%|-1.59%|上行|FRED|
-|P1|台积电月营收同比|59.70|9.34%|98.34%|上行|TSMC investor relations|
 |P1|布伦特原油现货|101.36|6.48%|3.13%|上行|FRED|
-|P1|CBOT小麦期货|573.00|6.21%|2.05%|上行|Yahoo public chart endpoint|
+|P1|台积电月营收同比|63.50|6.37%|-6.48%|上行|TSMC investor relations|
+|P1|费城半导体指数|8,794.95|-4.69%|-12.07%|下行|Yahoo public chart endpoint|
 |P1|全球半导体销售额同比|149.90|2.11%|3.88%|上行|Semiconductor Industry Association|
+|P1|欧元兑人民币|7.17|-1.30%|-0.27%|下行|Yahoo public chart endpoint|
 |P1|美国纸浆模塑/食品包装贸易政策|2条事件|—|—|下行|A|
 |P1|美国电池与电动车贸易政策|2条事件|—|—|下行|A|
 |P1|荣昌生物海外临床状态|1条事件|—|—|下行|A|
 |P1|美国HFC/制冷剂政策|1条事件|—|—|待判定|A|
-|P2|CME铝期货|2,787.25|-3.46%|-4.99%|下行|Yahoo public chart endpoint|
-|P2|费城半导体指数|9,228.14|3.29%|-4.14%|上行|Yahoo public chart endpoint|
-|P2|CBOT玉米期货|453.00|3.13%|0.67%|上行|Yahoo public chart endpoint|
+|P2|CBOT小麦期货|561.00|3.70%|0.63%|上行|Yahoo public chart endpoint|
 |P2|欧洲纯电动车注册份额|23.40|3.08%|13.04%|上行|ACEA|
-|P2|波罗的海干散货指数 BDI|3,357.00|0.63%|3.96%|上行|BalticDryIndex.com (Baltic Exchange sourced)|
-|P2|ICE棉花期货|91.31|0.14%|5.55%|上行|Yahoo public chart endpoint|
+|P2|CBOT玉米期货|443.75|2.78%|-0.17%|上行|Yahoo public chart endpoint|
+|P2|ICE棉花期货|88.85|-2.67%|2.01%|下行|Yahoo public chart endpoint|
 |P2|USDA全球农产品供需报告|4条事件|—|—|待判定|A|
 
 ## A股优先复核
 
 |代码|公司|方向分|正向|负向|待判定|主要触发|最终20|
 |---|---|---:|---:|---:|---:|---|---|
-|300308|中际旭创|7.20|7.20|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
-|300502|新易盛|7.20|7.20|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
-|300476|胜宏科技|6.48|6.48|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
-|002463|沪电股份|6.48|6.48|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
-|601138|工业富联|5.76|5.76|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
-|688008|澜起科技|5.40|5.40|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
-|002916|深南电路|5.40|5.40|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
-|002311|海大集团|-3.75|0.00|3.75|1.10|CBOT小麦期货(P1/A)；CBOT玉米期货(P2/A)；USDA全球农产品供需报告(P2/B)|否|
-|603986|兆易创新|4.68|4.68|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
-|301308|江波龙|4.68|4.68|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
-|000876|新希望|-3.25|0.00|3.25|1.00|CBOT小麦期货(P1/A)；CBOT玉米期货(P2/A)；USDA全球农产品供需报告(P2/B)|否|
+|300308|中际旭创|4.20|6.00|1.80|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P1/C)|否|
+|300502|新易盛|4.20|6.00|1.80|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P1/C)|否|
+|002311|海大集团|-3.00|0.00|3.00|1.10|CBOT玉米期货(P2/A)；CBOT小麦期货(P2/A)；USDA全球农产品供需报告(P2/B)|否|
 |600938|中国海油|4.05|4.05|0.00|0.00|布伦特原油现货(P1/A)；Henry Hub天然气现货(P1/B)|否|
-|688012|中微公司|3.96|3.96|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
-|002371|北方华创|3.96|3.96|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
+|300476|胜宏科技|3.78|5.40|1.62|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P1/C)|否|
+|002463|沪电股份|3.78|5.40|1.62|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P1/C)|否|
 |600256|广汇能源|3.75|3.75|0.00|0.00|Henry Hub天然气现货(P1/A)；布伦特原油现货(P1/B)|否|
+|000876|新希望|-2.60|0.00|2.60|1.00|CBOT玉米期货(P2/A)；CBOT小麦期货(P2/A)；USDA全球农产品供需报告(P2/B)|否|
+|601138|工业富联|3.36|4.80|1.44|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P1/C)|否|
+|688008|澜起科技|3.15|4.50|1.35|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
+|002916|深南电路|3.15|4.50|1.35|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
 |688331|荣昌生物|-3.00|0.00|3.00|0.00|荣昌生物海外临床状态(P1/A)|是|
 |605020|永和股份|0.00|0.00|0.00|3.00|美国HFC/制冷剂政策(P1/A)|是|
 |603091|众鑫股份|0.00|0.00|0.00|3.00|美国纸浆模塑/食品包装贸易政策(P1/A)|是|
+|603986|兆易创新|2.73|3.90|1.17|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
+|301308|江波龙|2.73|3.90|1.17|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
 |600160|巨化股份|0.00|0.00|0.00|2.70|美国HFC/制冷剂政策(P1/A)|否|
 |603379|三美股份|0.00|0.00|0.00|2.55|美国HFC/制冷剂政策(P1/A)|否|
-|601952|苏垦农发|1.75|1.75|0.00|0.70|CBOT小麦期货(P1/C)；CBOT玉米期货(P2/C)；USDA全球农产品供需报告(P2/B)|否|
+|688012|中微公司|2.31|3.30|0.99|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
+|002371|北方华创|2.31|3.30|0.99|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
 |601857|中国石油|2.25|2.25|0.00|0.00|布伦特原油现货(P1/A)|否|
-|002714|牧原股份|-2.25|0.00|2.25|0.00|CBOT小麦期货(P1/B)；CBOT玉米期货(P2/B)|否|
-|300498|温氏股份|-2.25|0.00|2.25|0.00|CBOT小麦期货(P1/B)；CBOT玉米期货(P2/B)|否|
 |002805|丰元股份|0.00|0.00|0.00|2.25|美国电池与电动车贸易政策(P1/B)|是|
-|300693|盛弘股份|2.16|2.16|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
 |601111|中国国航|-2.10|0.00|2.10|0.00|布伦特原油现货(P1/C)|否|
 |600115|中国东航|-2.10|0.00|2.10|0.00|布伦特原油现货(P1/C)|否|
 |600029|南方航空|-2.10|0.00|2.10|0.00|布伦特原油现货(P1/A)|否|
-|000612|焦作万方|-2.00|0.00|2.00|0.00|CME铝期货(P2/A)|是|
+|601952|苏垦农发|1.40|1.40|0.00|0.70|CBOT玉米期货(P2/C)；CBOT小麦期货(P2/C)；USDA全球农产品供需报告(P2/B)|否|
+|300750|宁德时代|0.00|0.00|0.00|1.95|美国电池与电动车贸易政策(P1/B)|否|
+|002714|牧原股份|-1.80|0.00|1.80|0.00|CBOT玉米期货(P2/B)；CBOT小麦期货(P2/B)|否|
+|300498|温氏股份|-1.80|0.00|1.80|0.00|CBOT玉米期货(P2/B)；CBOT小麦期货(P2/B)|否|
+|002074|国轩高科|0.00|0.00|0.00|1.80|美国电池与电动车贸易政策(P1/B)|否|
 
 ## 最终20只的海外敏感度
 
@@ -103,15 +102,12 @@
 - **美国电池与电动车贸易政策｜2026-12-10｜负向**：Certain Low-Speed Personal Transportation Vehicles From the People's Republic of China: Notice of Covered Merchandise Referral and Initiation of Covered Merchandise Inquiry  
   The U.S. Department of Commerce (Commerce) received a covered merchandise referral from U.S. Customs and Border Protection (CBP) in connection with a CBP investigation concerning alleged evasion of the antidumping duty (AD) and countervailing duty (CVD) orders on certain low-speed personal transportation vehicles (LSPTVs) from the People's Republic of China (China). Commerce is initiating a covere  
   来源：https://www.federalregister.gov/documents/2026/12/10/2026-25127/certain-low-speed-personal-transportation-vehicles-from-the-peoples-republic-of-china-notice-of
-- **荣昌生物海外临床状态｜2026-12-10｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
+- **荣昌生物海外临床状态｜2026-12-11｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
   持续性负面状态；在状态恢复或替代试验明确前维持风险提示。  
   来源：https://clinicaltrials.gov/study/NCT05306574
 - **美国HFC/制冷剂政策｜2026-12-09｜待判定**：Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements  
   The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule "Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and Manufac  
   来源：https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration
-- **USDA全球农产品供需报告｜2026-12-02｜待判定**：USDA WASDE页面出现更新  
-  需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
-  来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
 - **USDA全球农产品供需报告｜2026-12-04｜待判定**：USDA WASDE页面出现更新  
   需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
   来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
@@ -119,6 +115,9 @@
   需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
   来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
 - **USDA全球农产品供需报告｜2026-12-07｜待判定**：USDA WASDE页面出现更新  
+  需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
+  来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
+- **USDA全球农产品供需报告｜2026-12-11｜待判定**：USDA WASDE页面出现更新  
   需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
   来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
 
@@ -133,7 +132,6 @@
 - `blpg`：blpg absent from Baltic page
 - `fbx`：fbx absent from Baltic page
 - `bai00`：bai00 absent from Baltic page
-- `tsmc_revenue_yoy`：GET failed after 4 attempts: https://investor.tsmc.com/english/monthly-revenue/2026: 403 Client Error: Forbidden for url: https://investor.tsmc.com/english/monthly-revenue/2026
 - `acea_bev_share`：ACEA official pages did not expose a parseable passenger-registration release
 - `sec_abbvie`：GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=&owner=exclude&count=40&output=atom
 - `sec_hyperscalers`：GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=&owner=exclude&count=40&output=atom
