@@ -1,12 +1,12 @@
-# A股海外产业信号雷达｜2026-12-11 19:44（北京时间）
+# A股海外产业信号雷达｜2026-12-12 15:04（北京时间）
 
 > 海外信号只负责提前发现变化，不直接生成买卖指令。必须再用公司公告、季度扣非利润、经营现金流或相对强弱交叉验证。
 
 ## 今日摘要
 
-- 触发P1：9条；P2：5条；P3：0条。
+- 触发P1：8条；P2：7条；P3：0条。
 - 数据源成功：24条；失败：13条。
-- 最强信号：Henry Hub天然气现货（P1）；布伦特原油现货（P1）；台积电月营收同比（P1）；费城半导体指数（P1）；全球半导体销售额同比（P1）。
+- 最强信号：Henry Hub天然气现货（P1）；布伦特原油现货（P1）；台积电月营收同比（P1）；全球半导体销售额同比（P1）；美国纸浆模塑/食品包装贸易政策（P1）。
 
 ## 触发信号
 
@@ -15,52 +15,53 @@
 |P1|Henry Hub天然气现货|3.09|21.65%|-1.59%|上行|FRED|
 |P1|布伦特原油现货|101.36|6.48%|3.13%|上行|FRED|
 |P1|台积电月营收同比|63.50|6.37%|-6.48%|上行|TSMC investor relations|
-|P1|费城半导体指数|8,794.95|-4.69%|-12.07%|下行|Yahoo public chart endpoint|
 |P1|全球半导体销售额同比|149.90|2.11%|3.88%|上行|Semiconductor Industry Association|
 |P1|美国纸浆模塑/食品包装贸易政策|2条事件|—|—|下行|A|
-|P1|美国电池与电动车贸易政策|2条事件|—|—|下行|A|
 |P1|荣昌生物海外临床状态|1条事件|—|—|下行|A|
 |P1|美国HFC/制冷剂政策|1条事件|—|—|待判定|A|
-|P2|CBOT小麦期货|565.75|4.57%|1.48%|上行|Yahoo public chart endpoint|
-|P2|CBOT玉米期货|448.00|3.76%|0.79%|上行|Yahoo public chart endpoint|
-|P2|CME铝期货|2,778.25|-3.39%|-5.15%|下行|Yahoo public chart endpoint|
+|P1|美国电池与电动车贸易政策|1条事件|—|—|下行|A|
+|P2|费城半导体指数|9,167.84|4.24%|-2.08%|上行|Yahoo public chart endpoint|
 |P2|欧洲纯电动车注册份额|23.40|3.08%|13.04%|上行|ACEA|
+|P2|ICE棉花期货|92.39|1.20%|6.07%|上行|Yahoo public chart endpoint|
+|P2|CBOT小麦期货|534.75|-1.16%|-4.08%|下行|Yahoo public chart endpoint|
+|P2|CBOT玉米期货|427.25|-1.04%|-3.88%|下行|Yahoo public chart endpoint|
+|P2|欧元兑人民币|7.18|-0.06%|-0.49%|下行|Yahoo public chart endpoint|
 |P2|USDA全球农产品供需报告|4条事件|—|—|待判定|A|
 
 ## A股优先复核
 
 |代码|公司|方向分|正向|负向|待判定|主要触发|最终20|
 |---|---|---:|---:|---:|---:|---|---|
-|300308|中际旭创|4.20|6.00|1.80|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P1/C)|否|
-|300502|新易盛|4.20|6.00|1.80|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P1/C)|否|
-|002311|海大集团|-3.00|0.00|3.00|1.10|CBOT玉米期货(P2/A)；CBOT小麦期货(P2/A)；USDA全球农产品供需报告(P2/B)|否|
+|300308|中际旭创|7.20|7.20|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
+|300502|新易盛|7.20|7.20|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
+|300476|胜宏科技|6.48|6.48|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
+|002463|沪电股份|6.48|6.48|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
+|601138|工业富联|5.76|5.76|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
+|688008|澜起科技|5.40|5.40|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
+|002916|深南电路|5.40|5.40|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
+|603986|兆易创新|4.68|4.68|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
+|301308|江波龙|4.68|4.68|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
+|002311|海大集团|3.00|3.00|0.00|1.10|CBOT玉米期货(P2/A)；CBOT小麦期货(P2/A)；USDA全球农产品供需报告(P2/B)|否|
 |600938|中国海油|4.05|4.05|0.00|0.00|布伦特原油现货(P1/A)；Henry Hub天然气现货(P1/B)|否|
-|300476|胜宏科技|3.78|5.40|1.62|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P1/C)|否|
-|002463|沪电股份|3.78|5.40|1.62|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P1/C)|否|
+|688012|中微公司|3.96|3.96|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
+|002371|北方华创|3.96|3.96|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
 |600256|广汇能源|3.75|3.75|0.00|0.00|Henry Hub天然气现货(P1/A)；布伦特原油现货(P1/B)|否|
-|000876|新希望|-2.60|0.00|2.60|1.00|CBOT玉米期货(P2/A)；CBOT小麦期货(P2/A)；USDA全球农产品供需报告(P2/B)|否|
-|601138|工业富联|3.36|4.80|1.44|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P1/C)|否|
-|688008|澜起科技|3.15|4.50|1.35|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
-|002916|深南电路|3.15|4.50|1.35|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
+|000876|新希望|2.60|2.60|0.00|1.00|CBOT玉米期货(P2/A)；CBOT小麦期货(P2/A)；USDA全球农产品供需报告(P2/B)|否|
 |688331|荣昌生物|-3.00|0.00|3.00|0.00|荣昌生物海外临床状态(P1/A)|是|
 |605020|永和股份|0.00|0.00|0.00|3.00|美国HFC/制冷剂政策(P1/A)|是|
 |603091|众鑫股份|0.00|0.00|0.00|3.00|美国纸浆模塑/食品包装贸易政策(P1/A)|是|
-|603986|兆易创新|2.73|3.90|1.17|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
-|301308|江波龙|2.73|3.90|1.17|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
 |600160|巨化股份|0.00|0.00|0.00|2.70|美国HFC/制冷剂政策(P1/A)|否|
 |603379|三美股份|0.00|0.00|0.00|2.55|美国HFC/制冷剂政策(P1/A)|否|
-|688012|中微公司|2.31|3.30|0.99|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
-|002371|北方华创|2.31|3.30|0.99|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
 |601857|中国石油|2.25|2.25|0.00|0.00|布伦特原油现货(P1/A)|否|
 |002805|丰元股份|0.00|0.00|0.00|2.25|美国电池与电动车贸易政策(P1/B)|是|
+|300693|盛弘股份|2.16|2.16|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
 |601111|中国国航|-2.10|0.00|2.10|0.00|布伦特原油现货(P1/C)|否|
 |600115|中国东航|-2.10|0.00|2.10|0.00|布伦特原油现货(P1/C)|否|
 |600029|南方航空|-2.10|0.00|2.10|0.00|布伦特原油现货(P1/A)|否|
-|601952|苏垦农发|1.40|1.40|0.00|0.70|CBOT玉米期货(P2/C)；CBOT小麦期货(P2/C)；USDA全球农产品供需报告(P2/B)|否|
-|000612|焦作万方|-2.00|0.00|2.00|0.00|CME铝期货(P2/A)|是|
+|601952|苏垦农发|-1.40|0.00|1.40|0.70|CBOT玉米期货(P2/C)；CBOT小麦期货(P2/C)；USDA全球农产品供需报告(P2/B)|否|
 |300750|宁德时代|0.00|0.00|0.00|1.95|美国电池与电动车贸易政策(P1/B)|否|
-|000807|云铝股份|-1.80|0.00|1.80|0.00|CME铝期货(P2/A)|否|
-|000933|神火股份|-1.80|0.00|1.80|0.00|CME铝期货(P2/A)|否|
+|002714|牧原股份|1.80|1.80|0.00|0.00|CBOT玉米期货(P2/B)；CBOT小麦期货(P2/B)|否|
+|300498|温氏股份|1.80|1.80|0.00|0.00|CBOT玉米期货(P2/B)；CBOT小麦期货(P2/B)|否|
 
 ## 最终20只的海外敏感度
 
@@ -95,18 +96,15 @@
 - **美国纸浆模塑/食品包装贸易政策｜2026-12-04｜负向**：Certain Paper Plates From the People's Republic of China: Final Affirmative Determination of Circumvention of the Antidumping Duty and Countervailing Duty Orders  
   The U.S. Department of Commerce (Commerce) determines that imports of certain paper plates (paper plates), completed in Malaysia using paperboard produced in the People's Republic of China (China), are circumventing the antidumping duty (AD) and countervailing duty (CVD) orders on paper plates from China.  
   来源：https://www.federalregister.gov/documents/2026/12/04/2026-24566/certain-paper-plates-from-the-peoples-republic-of-china-final-affirmative-determination-of
-- **美国电池与电动车贸易政策｜2026-12-03｜待判定**：Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of China Relating to Structural Excess Capacity and Production in Manufacturing Sectors  
-  The United States Trade Representative (Trade Representative) has determined that China's acts, policies, and practices relating to structural excess capacity and production in manufacturing sectors are unreasonable and burden or restrict U.S. commerce and are therefore actionable under Section 301 of the Trade Act of 1974, as amended (Trade Act). As a result of these findings, the Trade Represent  
-  来源：https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301
-- **美国电池与电动车贸易政策｜2026-12-10｜负向**：Certain Low-Speed Personal Transportation Vehicles From the People's Republic of China: Notice of Covered Merchandise Referral and Initiation of Covered Merchandise Inquiry  
-  The U.S. Department of Commerce (Commerce) received a covered merchandise referral from U.S. Customs and Border Protection (CBP) in connection with a CBP investigation concerning alleged evasion of the antidumping duty (AD) and countervailing duty (CVD) orders on certain low-speed personal transportation vehicles (LSPTVs) from the People's Republic of China (China). Commerce is initiating a covere  
-  来源：https://www.federalregister.gov/documents/2026/12/10/2026-25127/certain-low-speed-personal-transportation-vehicles-from-the-peoples-republic-of-china-notice-of
-- **荣昌生物海外临床状态｜2026-12-11｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
+- **荣昌生物海外临床状态｜2026-12-12｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
   持续性负面状态；在状态恢复或替代试验明确前维持风险提示。  
   来源：https://clinicaltrials.gov/study/NCT05306574
 - **美国HFC/制冷剂政策｜2026-12-09｜待判定**：Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements  
   The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule "Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and Manufac  
   来源：https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration
+- **美国电池与电动车贸易政策｜2026-12-10｜负向**：Certain Low-Speed Personal Transportation Vehicles From the People's Republic of China: Notice of Covered Merchandise Referral and Initiation of Covered Merchandise Inquiry  
+  The U.S. Department of Commerce (Commerce) received a covered merchandise referral from U.S. Customs and Border Protection (CBP) in connection with a CBP investigation concerning alleged evasion of the antidumping duty (AD) and countervailing duty (CVD) orders on certain low-speed personal transportation vehicles (LSPTVs) from the People's Republic of China (China). Commerce is initiating a covere  
+  来源：https://www.federalregister.gov/documents/2026/12/10/2026-25127/certain-low-speed-personal-transportation-vehicles-from-the-peoples-republic-of-china-notice-of
 - **USDA全球农产品供需报告｜2026-12-04｜待判定**：USDA WASDE页面出现更新  
   需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
   来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
