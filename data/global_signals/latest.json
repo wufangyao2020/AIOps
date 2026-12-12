@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:04:02.772012+08:00",
+  "generated_at": "2026-12-12T19:56:40.292004+08:00",
   "run_slot": "pm",
   "catalog_version": "1.0.0",
   "signal_results": {
@@ -536,7 +536,7 @@
           "source_url": "https://clinicaltrials.gov/study/NCT05306574",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-12T15:04:02.772012+08:00"
+          "fetched_at": "2026-12-12T19:56:40.292004+08:00"
         }
       ],
       "source_url": "https://clinicaltrials.gov/data-api/api",
@@ -597,7 +597,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
           "polarity": 0,
           "level": "P1",
-          "fetched_at": "2026-12-12T15:04:02.772012+08:00"
+          "fetched_at": "2026-12-12T19:56:40.292004+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
@@ -626,7 +626,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24565/certain-paper-plates-from-the-peoples-republic-of-china-final-affirmative-determination-of",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-12T15:04:02.772012+08:00"
+          "fetched_at": "2026-12-12T19:56:40.292004+08:00"
         },
         {
           "event_key": "fr_packaging:2026-24566",
@@ -638,7 +638,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24566/certain-paper-plates-from-the-peoples-republic-of-china-final-affirmative-determination-of",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-12T15:04:02.772012+08:00"
+          "fetched_at": "2026-12-12T19:56:40.292004+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
@@ -667,7 +667,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25127/certain-low-speed-personal-transportation-vehicles-from-the-peoples-republic-of-china-notice-of",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-12T15:04:02.772012+08:00"
+          "fetched_at": "2026-12-12T19:56:40.292004+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
