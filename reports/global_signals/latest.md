@@ -1,11 +1,11 @@
-# A股海外产业信号雷达｜2026-12-16 14:58（北京时间）
+# A股海外产业信号雷达｜2026-12-16 17:56（北京时间）
 
 > 海外信号只负责提前发现变化，不直接生成买卖指令。必须再用公司公告、季度扣非利润、经营现金流或相对强弱交叉验证。
 
 ## 今日摘要
 
-- 触发P1：8条；P2：3条；P3：0条。
-- 数据源成功：24条；失败：13条。
+- 触发P1：8条；P2：5条；P3：0条。
+- 数据源成功：25条；失败：12条。
 - 最强信号：Henry Hub天然气现货（P1）；布伦特原油现货（P1）；台积电月营收同比（P1）；CME铝期货（P1）；全球半导体销售额同比（P1）。
 
 ## 触发信号
@@ -15,13 +15,15 @@
 |P1|Henry Hub天然气现货|3.09|21.65%|-1.59%|上行|FRED|
 |P1|布伦特原油现货|101.36|6.48%|3.13%|上行|FRED|
 |P1|台积电月营收同比|63.50|6.37%|-6.48%|上行|TSMC investor relations|
-|P1|CME铝期货|2,753.50|-5.31%|-4.62%|下行|Yahoo public chart endpoint|
+|P1|CME铝期货|2,750.00|-5.43%|-4.75%|下行|Yahoo public chart endpoint|
 |P1|全球半导体销售额同比|149.90|2.11%|3.88%|上行|Semiconductor Industry Association|
 |P1|荣昌生物海外临床状态|1条事件|—|—|下行|A|
 |P1|美国HFC/制冷剂政策|1条事件|—|—|待判定|A|
 |P1|美国电池与电动车贸易政策|1条事件|—|—|下行|A|
 |P2|欧洲纯电动车注册份额|23.40|3.08%|13.04%|上行|ACEA|
-|P2|美元兑人民币|6.71|0.44%|0.50%|上行|Yahoo public chart endpoint|
+|P2|COMEX白银期货|42.12|-1.89%|-7.35%|下行|Yahoo public chart endpoint|
+|P2|美元兑人民币|6.71|0.48%|0.54%|上行|Yahoo public chart endpoint|
+|P2|欧元兑人民币|7.17|-0.08%|-1.38%|下行|Yahoo public chart endpoint|
 |P2|USDA全球农产品供需报告|2条事件|—|—|待判定|A|
 
 ## A股优先复核
@@ -51,13 +53,13 @@
 |601600|中国铝业|-2.40|0.00|2.40|0.00|CME铝期货(P1/A)|否|
 |601857|中国石油|2.25|2.25|0.00|0.00|布伦特原油现货(P1/A)|否|
 |002805|丰元股份|0.00|0.00|0.00|2.25|美国电池与电动车贸易政策(P1/B)|是|
-|002048|宁波华翔|2.20|2.20|0.00|0.00|欧洲纯电动车注册份额(P2/A)；美元兑人民币(P2/B)|是|
 |601111|中国国航|-2.10|0.00|2.10|0.00|布伦特原油现货(P1/C)|否|
 |600115|中国东航|-2.10|0.00|2.10|0.00|布伦特原油现货(P1/C)|否|
 |600029|南方航空|-2.10|0.00|2.10|0.00|布伦特原油现货(P1/A)|否|
+|000603|盛达资源|-2.00|0.00|2.00|0.00|COMEX白银期货(P2/A)|否|
 |300750|宁德时代|0.00|0.00|0.00|1.95|美国电池与电动车贸易政策(P1/B)|否|
+|000426|兴业银锡|-1.90|0.00|1.90|0.00|COMEX白银期货(P2/A)|否|
 |300693|盛弘股份|1.80|1.80|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
-|002074|国轩高科|0.00|0.00|0.00|1.80|美国电池与电动车贸易政策(P1/B)|否|
 
 ## 最终20只的海外敏感度
 
@@ -113,7 +115,6 @@
 - `blpg`：blpg absent from Baltic page
 - `fbx`：fbx absent from Baltic page
 - `bai00`：bai00 absent from Baltic page
-- `tsmc_revenue_yoy`：GET failed after 4 attempts: https://investor.tsmc.com/english/monthly-revenue/2026: 403 Client Error: Forbidden for url: https://investor.tsmc.com/english/monthly-revenue/2026
 - `acea_bev_share`：ACEA official pages did not expose a parseable passenger-registration release
 - `sec_abbvie`：GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=&owner=exclude&count=40&output=atom
 - `sec_hyperscalers`：GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=&owner=exclude&count=40&output=atom
