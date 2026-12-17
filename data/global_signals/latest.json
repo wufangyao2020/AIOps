@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:43:18.617222+08:00",
+  "generated_at": "2026-12-18T03:00:09.354595+08:00",
   "run_slot": "am",
   "catalog_version": "1.0.0",
   "signal_results": {
@@ -8,12 +8,12 @@
       "name": "波罗的海干散货指数 BDI",
       "group": "shipping",
       "type": "numeric",
-      "latest": 3193.0,
-      "latest_date": "2026-12-17",
-      "pct_1": -0.9308098045299418,
-      "pct_5": -2.444240757714633,
-      "abs_1": -30.0,
-      "abs_5": -80.0,
+      "latest": 3173.0,
+      "latest_date": "2026-12-18",
+      "pct_1": -0.6263701847792014,
+      "pct_5": -2.2790267939636566,
+      "abs_1": -20.0,
+      "abs_5": -74.0,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -140,22 +140,22 @@
       "name": "COMEX铜期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 5.418000221252441,
+      "latest": 5.4770002365112305,
       "latest_date": "2026-12-17",
-      "pct_1": 3.7434251709400845,
-      "pct_5": -1.0410901255340277,
-      "abs_1": 0.19550037384033203,
-      "abs_5": -0.05699968338012695,
+      "pct_1": 4.8731526382951085,
+      "pct_5": 0.0365357427124291,
+      "abs_1": 0.2545003890991211,
+      "abs_5": 0.0020003318786621094,
       "breakout": false,
       "breakdown": false,
-      "level": "P2",
-      "severity": 2,
+      "level": "P1",
+      "severity": 3,
       "trend_sign": 1,
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": 3.7434251709400845,
-          "level": "P2"
+          "value": 4.8731526382951085,
+          "level": "P1"
         }
       ],
       "provider": "Yahoo public chart endpoint",
@@ -168,26 +168,21 @@
       "name": "CME铝期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 2716.75,
-      "latest_date": "2026-12-16",
-      "pct_1": -6.576685006877581,
-      "pct_5": -5.897125043297535,
-      "abs_1": -191.25,
-      "abs_5": -170.25,
+      "latest": 2795.5,
+      "latest_date": "2026-12-17",
+      "pct_1": -3.58682531470943,
+      "pct_5": -2.7905763713813814,
+      "abs_1": -104.0,
+      "abs_5": -80.25,
       "breakout": false,
-      "breakdown": true,
-      "level": "P1",
-      "severity": 3,
+      "breakdown": false,
+      "level": "P2",
+      "severity": 2,
       "trend_sign": -1,
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": -6.576685006877581,
-          "level": "P1"
-        },
-        {
-          "metric": "60周期新低",
-          "value": 2716.75,
+          "value": -3.58682531470943,
           "level": "P2"
         }
       ],
@@ -201,18 +196,24 @@
       "name": "COMEX黄金期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 3695.60009765625,
+      "latest": 3726.5,
       "latest_date": "2026-12-17",
-      "pct_1": 1.5609554816406357,
-      "pct_5": -1.3401663334266845,
-      "abs_1": 56.800048828125,
-      "abs_5": -50.199951171875,
+      "pct_1": 2.41013383519435,
+      "pct_5": -0.5152450364819372,
+      "abs_1": 87.699951171875,
+      "abs_5": -19.300048828125,
       "breakout": false,
       "breakdown": false,
-      "level": "NONE",
-      "severity": 0,
+      "level": "P2",
+      "severity": 2,
       "trend_sign": 1,
-      "hits": [],
+      "hits": [
+        {
+          "metric": "单周期涨跌",
+          "value": 2.41013383519435,
+          "level": "P2"
+        }
+      ],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/GC=F",
       "source_tier": "B",
@@ -223,22 +224,22 @@
       "name": "COMEX白银期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 42.85499954223633,
+      "latest": 43.70000076293945,
       "latest_date": "2026-12-17",
-      "pct_1": 3.562018812879786,
-      "pct_5": -2.3870813807878255,
-      "abs_1": 1.4739990234375,
-      "abs_5": -1.0480003356933594,
+      "pct_1": 5.604021688859695,
+      "pct_5": -0.46238096611772583,
+      "abs_1": 2.319000244140625,
+      "abs_5": -0.20299911499023438,
       "breakout": false,
       "breakdown": false,
-      "level": "P2",
-      "severity": 2,
+      "level": "P1",
+      "severity": 3,
       "trend_sign": 1,
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": 3.562018812879786,
-          "level": "P2"
+          "value": 5.604021688859695,
+          "level": "P1"
         }
       ],
       "provider": "Yahoo public chart endpoint",
@@ -251,12 +252,12 @@
       "name": "CBOT玉米期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 438.75,
+      "latest": 439.75,
       "latest_date": "2026-12-17",
-      "pct_1": 0.22844089091946795,
-      "pct_5": 1.6213086276780642,
-      "abs_1": 1.0,
-      "abs_5": 7.0,
+      "pct_1": 0.4568817818389581,
+      "pct_5": 1.852924145917778,
+      "abs_1": 2.0,
+      "abs_5": 8.0,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -273,17 +274,17 @@
       "name": "CBOT大豆期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 1233.5,
+      "latest": 1253.0,
       "latest_date": "2026-12-17",
-      "pct_1": -0.6843800322061222,
-      "pct_5": -3.026729559748431,
-      "abs_1": -8.5,
-      "abs_5": -38.5,
+      "pct_1": 0.8856682769726287,
+      "pct_5": -1.4937106918239018,
+      "abs_1": 11.0,
+      "abs_5": -19.0,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/ZS=F",
@@ -295,12 +296,12 @@
       "name": "CBOT小麦期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 549.75,
+      "latest": 549.25,
       "latest_date": "2026-12-17",
-      "pct_1": 0.6407322654462311,
-      "pct_5": 1.6173752310536083,
-      "abs_1": 3.5,
-      "abs_5": 8.75,
+      "pct_1": 0.5491990846681949,
+      "pct_5": 1.5249537892791043,
+      "abs_1": 3.0,
+      "abs_5": 8.25,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -317,12 +318,12 @@
       "name": "ICE原糖期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 17.520000457763672,
-      "latest_date": "2026-12-16",
-      "pct_1": 0.4011443654081903,
-      "pct_5": -1.0169508328647603,
-      "abs_1": 0.06999969482421875,
-      "abs_5": -0.18000030517578125,
+      "latest": 17.860000610351562,
+      "latest_date": "2026-12-17",
+      "pct_1": 1.7663896681908708,
+      "pct_5": 2.3495692234172916,
+      "abs_1": 0.3100013732910156,
+      "abs_5": 0.4099998474121094,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -339,12 +340,12 @@
       "name": "ICE棉花期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 89.68000030517578,
+      "latest": 89.4800033569336,
       "latest_date": "2026-12-17",
-      "pct_1": 0.33564898296787327,
-      "pct_5": -1.7636111230202922,
-      "abs_1": 0.3000030517578125,
-      "abs_5": -1.6100006103515625,
+      "pct_1": 0.11188868492810755,
+      "pct_5": -1.9826898241227742,
+      "abs_1": 0.100006103515625,
+      "abs_5": -1.80999755859375,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -361,24 +362,18 @@
       "name": "美元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 6.709700107574463,
+      "latest": 6.697500228881836,
       "latest_date": "2026-12-17",
-      "pct_1": 0.13880114778528352,
-      "pct_5": 0.4731884511743001,
-      "abs_1": 0.00930023193359375,
-      "abs_5": 0.031599998474121094,
-      "breakout": true,
+      "pct_1": -0.04327572701406934,
+      "pct_5": 0.2905035783314691,
+      "abs_1": -0.002899646759033203,
+      "abs_5": 0.01940011978149414,
+      "breakout": false,
       "breakdown": false,
-      "level": "P2",
-      "severity": 2,
-      "trend_sign": 1,
-      "hits": [
-        {
-          "metric": "60周期新高",
-          "value": 6.709700107574463,
-          "level": "P2"
-        }
-      ],
+      "level": "NONE",
+      "severity": 0,
+      "trend_sign": -1,
+      "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/CNY=X",
       "source_tier": "B",
@@ -389,24 +384,18 @@
       "name": "欧元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 7.170599937438965,
+      "latest": 7.190299987792969,
       "latest_date": "2026-12-17",
-      "pct_1": -0.5336633479996689,
-      "pct_5": -0.225136131987147,
-      "abs_1": -0.03847217559814453,
-      "abs_5": -0.016180038452148438,
+      "pct_1": -0.26039585885391237,
+      "pct_5": 0.04897898521540878,
+      "abs_1": -0.018772125244140625,
+      "abs_5": 0.0035200119018554688,
       "breakout": false,
-      "breakdown": true,
-      "level": "P2",
-      "severity": 2,
+      "breakdown": false,
+      "level": "NONE",
+      "severity": 0,
       "trend_sign": -1,
-      "hits": [
-        {
-          "metric": "60周期新低",
-          "value": 7.170599937438965,
-          "level": "P2"
-        }
-      ],
+      "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/EURCNY=X",
       "source_tier": "B",
@@ -417,12 +406,12 @@
       "name": "费城半导体指数",
       "group": "semiconductor",
       "type": "numeric",
-      "latest": 9369.9296875,
-      "latest_date": "2026-12-16",
-      "pct_1": 5.992396453740501,
-      "pct_5": 1.5364964604378084,
-      "abs_1": 529.7392578125,
-      "abs_5": 141.7900390625,
+      "latest": 10067.5390625,
+      "latest_date": "2026-12-17",
+      "pct_1": 7.445193275363082,
+      "pct_5": 14.46954034902619,
+      "abs_1": 697.609375,
+      "abs_5": 1272.5888671875,
       "breakout": false,
       "breakdown": false,
       "level": "P1",
@@ -431,7 +420,12 @@
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": 5.992396453740501,
+          "value": 7.445193275363082,
+          "level": "P1"
+        },
+        {
+          "metric": "五周期涨跌",
+          "value": 14.46954034902619,
           "level": "P1"
         }
       ],
@@ -536,7 +530,7 @@
       "group": "biotech",
       "type": "event",
       "latest": null,
-      "latest_date": "2026-12-17",
+      "latest_date": "2026-12-18",
       "level": "P1",
       "severity": 3,
       "trend_sign": -1,
@@ -546,13 +540,13 @@
           "event_key": "ctg_rongchang:NCT05306574:standing-negative",
           "signal_id": "ctg_rongchang",
           "signal_name": "荣昌生物海外临床状态",
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "title": "NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)",
           "summary": "持续性负面状态；在状态恢复或替代试验明确前维持风险提示。",
           "source_url": "https://clinicaltrials.gov/study/NCT05306574",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-17T10:43:18.617222+08:00"
+          "fetched_at": "2026-12-18T03:00:09.354595+08:00"
         }
       ],
       "source_url": "https://clinicaltrials.gov/data-api/api",
@@ -597,25 +591,12 @@
       "group": "policy",
       "type": "event",
       "latest": null,
-      "latest_date": "2026-12-09",
-      "level": "P1",
-      "severity": 3,
+      "latest_date": "",
+      "level": "NONE",
+      "severity": 0,
       "trend_sign": 0,
-      "event_count": 1,
-      "events": [
-        {
-          "event_key": "fr_hfc:2026-24939",
-          "signal_id": "fr_hfc",
-          "signal_name": "美国HFC/制冷剂政策",
-          "date": "2026-12-09",
-          "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
-          "summary": "The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule \"Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and Manufacturing Act of 2020,\" the EPA unintentionally established, among other provisions, leak repair requirements for refrigerant-containing appliances with a charge size of 15 pounds or more that contain a hydrofluorocarbon (HFC) or certain substitutes for HFCs. This final rule addresses an administrative petition and input received from industry and other interested parties relevant to the exemption. The EPA did not intend to subject road and intermodal container TRUs to the leak repair requirements and is issuing this final rule to address the applicability of these requirements.",
-          "source_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
-          "polarity": 0,
-          "level": "P1",
-          "fetched_at": "2026-12-17T10:43:18.617222+08:00"
-        }
-      ],
+      "event_count": 0,
+      "events": [],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
       "source_tier": "A",
       "frequency": "daily"
@@ -658,7 +639,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25127/certain-low-speed-personal-transportation-vehicles-from-the-peoples-republic-of-china-notice-of",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-17T10:43:18.617222+08:00"
+          "fetched_at": "2026-12-18T03:00:09.354595+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
@@ -1201,24 +1182,73 @@
       "in_final20": false
     },
     {
-      "security_code": "000612",
-      "security_name": "焦作万方",
-      "score": -3.0,
-      "positive": 0.0,
-      "negative": 3.0,
+      "security_code": "601899",
+      "security_name": "紫金矿业",
+      "score": 3.65,
+      "positive": 3.65,
+      "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
+          "signal_id": "copper",
+          "signal_name": "COMEX铜期货",
           "level": "P1",
-          "impact": -3.0,
-          "weight": 1.0,
+          "impact": 2.55,
+          "weight": 0.85,
           "directness": "A",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
+        },
+        {
+          "signal_id": "gold",
+          "signal_name": "COMEX黄金期货",
+          "level": "P2",
+          "impact": 1.1,
+          "weight": 0.55,
+          "directness": "A",
+          "rationale": "黄金价格直接影响黄金矿山收入和资源估值。"
         }
       ],
-      "in_final20": true
+      "in_final20": false
+    },
+    {
+      "security_code": "603993",
+      "security_name": "洛阳钼业",
+      "score": 3.0,
+      "positive": 3.0,
+      "negative": 0.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "copper",
+          "signal_name": "COMEX铜期货",
+          "level": "P1",
+          "impact": 3.0,
+          "weight": 1.0,
+          "directness": "A",
+          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "000603",
+      "security_name": "盛达资源",
+      "score": 3.0,
+      "positive": 3.0,
+      "negative": 0.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "silver",
+          "signal_name": "COMEX白银期货",
+          "level": "P1",
+          "impact": 3.0,
+          "weight": 1.0,
+          "directness": "A",
+          "rationale": "白银价格影响银资源或副产品价值。"
+        }
+      ],
+      "in_final20": false
     },
     {
       "security_code": "688331",
@@ -1236,26 +1266,6 @@
           "weight": 1.0,
           "directness": "A",
           "rationale": "ClinicalTrials.gov状态、入组、完成日期和结果发布改变管线成功概率。"
-        }
-      ],
-      "in_final20": true
-    },
-    {
-      "security_code": "605020",
-      "security_name": "永和股份",
-      "score": 0.0,
-      "positive": 0.0,
-      "negative": 0.0,
-      "mixed": 3.0,
-      "signals": [
-        {
-          "signal_id": "fr_hfc",
-          "signal_name": "美国HFC/制冷剂政策",
-          "level": "P1",
-          "impact": 0.0,
-          "weight": 1.0,
-          "directness": "A",
-          "rationale": "美国HFC配额与淘汰政策影响全球供给约束和制冷剂价格预期。"
         }
       ],
       "in_final20": true
@@ -1290,101 +1300,61 @@
       "in_final20": false
     },
     {
-      "security_code": "000807",
-      "security_name": "云铝股份",
-      "score": -2.7,
-      "positive": 0.0,
-      "negative": 2.7,
+      "security_code": "000426",
+      "security_name": "兴业银锡",
+      "score": 2.8499999999999996,
+      "positive": 2.8499999999999996,
+      "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
+          "signal_id": "silver",
+          "signal_name": "COMEX白银期货",
           "level": "P1",
-          "impact": -2.7,
-          "weight": 0.9,
+          "impact": 2.85,
+          "weight": 0.95,
           "directness": "A",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+          "rationale": "白银价格影响银资源或副产品价值。"
         }
       ],
       "in_final20": false
     },
     {
-      "security_code": "000933",
-      "security_name": "神火股份",
-      "score": -2.7,
-      "positive": 0.0,
-      "negative": 2.7,
+      "security_code": "000737",
+      "security_name": "北方铜业",
+      "score": 2.7,
+      "positive": 2.7,
+      "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
+          "signal_id": "copper",
+          "signal_name": "COMEX铜期货",
           "level": "P1",
-          "impact": -2.7,
+          "impact": 2.7,
           "weight": 0.9,
           "directness": "A",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
         }
       ],
-      "in_final20": false
+      "in_final20": true
     },
     {
-      "security_code": "600160",
-      "security_name": "巨化股份",
-      "score": 0.0,
-      "positive": 0.0,
+      "security_code": "600362",
+      "security_name": "江西铜业",
+      "score": 2.55,
+      "positive": 2.55,
       "negative": 0.0,
-      "mixed": 2.7,
+      "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "fr_hfc",
-          "signal_name": "美国HFC/制冷剂政策",
+          "signal_id": "copper",
+          "signal_name": "COMEX铜期货",
           "level": "P1",
-          "impact": 0.0,
-          "weight": 0.9,
-          "directness": "A",
-          "rationale": "美国HFC配额与淘汰政策影响全球供给约束和制冷剂价格预期。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "603379",
-      "security_name": "三美股份",
-      "score": 0.0,
-      "positive": 0.0,
-      "negative": 0.0,
-      "mixed": 2.55,
-      "signals": [
-        {
-          "signal_id": "fr_hfc",
-          "signal_name": "美国HFC/制冷剂政策",
-          "level": "P1",
-          "impact": 0.0,
+          "impact": 2.55,
           "weight": 0.85,
           "directness": "A",
-          "rationale": "美国HFC配额与淘汰政策影响全球供给约束和制冷剂价格预期。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "601600",
-      "security_name": "中国铝业",
-      "score": -2.4000000000000004,
-      "positive": 0.0,
-      "negative": 2.4000000000000004,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
-          "level": "P1",
-          "impact": -2.4,
-          "weight": 0.8,
-          "directness": "A",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
         }
       ],
       "in_final20": false
@@ -1423,6 +1393,46 @@
           "weight": 0.18,
           "directness": "C",
           "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "000630",
+      "security_name": "铜陵有色",
+      "score": 2.25,
+      "positive": 2.25,
+      "negative": 0.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "copper",
+          "signal_name": "COMEX铜期货",
+          "level": "P1",
+          "impact": 2.25,
+          "weight": 0.75,
+          "directness": "A",
+          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "000878",
+      "security_name": "云南铜业",
+      "score": 2.25,
+      "positive": 2.25,
+      "negative": 0.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "copper",
+          "signal_name": "COMEX铜期货",
+          "level": "P1",
+          "impact": 2.25,
+          "weight": 0.75,
+          "directness": "A",
+          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
         }
       ],
       "in_final20": false
@@ -1508,39 +1518,59 @@
       "in_final20": false
     },
     {
-      "security_code": "603993",
-      "security_name": "洛阳钼业",
+      "security_code": "000612",
+      "security_name": "焦作万方",
+      "score": -2.0,
+      "positive": 0.0,
+      "negative": 2.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
+          "level": "P2",
+          "impact": -2.0,
+          "weight": 1.0,
+          "directness": "A",
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+        }
+      ],
+      "in_final20": true
+    },
+    {
+      "security_code": "600547",
+      "security_name": "山东黄金",
       "score": 2.0,
       "positive": 2.0,
       "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "copper",
-          "signal_name": "COMEX铜期货",
+          "signal_id": "gold",
+          "signal_name": "COMEX黄金期货",
           "level": "P2",
           "impact": 2.0,
           "weight": 1.0,
           "directness": "A",
-          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
+          "rationale": "黄金价格直接影响黄金矿山收入和资源估值。"
         }
       ],
       "in_final20": false
     },
     {
-      "security_code": "000603",
-      "security_name": "盛达资源",
-      "score": 2.0,
-      "positive": 2.0,
+      "security_code": "600531",
+      "security_name": "豫光金铅",
+      "score": 1.9500000000000002,
+      "positive": 1.9500000000000002,
       "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
           "signal_id": "silver",
           "signal_name": "COMEX白银期货",
-          "level": "P2",
-          "impact": 2.0,
-          "weight": 1.0,
+          "level": "P1",
+          "impact": 1.95,
+          "weight": 0.65,
           "directness": "A",
           "rationale": "白银价格影响银资源或副产品价值。"
         }
@@ -1568,44 +1598,84 @@
       "in_final20": false
     },
     {
-      "security_code": "000426",
-      "security_name": "兴业银锡",
-      "score": 1.9,
-      "positive": 1.9,
-      "negative": 0.0,
+      "security_code": "000807",
+      "security_name": "云铝股份",
+      "score": -1.8,
+      "positive": 0.0,
+      "negative": 1.8,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "silver",
-          "signal_name": "COMEX白银期货",
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
           "level": "P2",
-          "impact": 1.9,
-          "weight": 0.95,
+          "impact": -1.8,
+          "weight": 0.9,
           "directness": "A",
-          "rationale": "白银价格影响银资源或副产品价值。"
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
         }
       ],
       "in_final20": false
     },
     {
-      "security_code": "000737",
-      "security_name": "北方铜业",
+      "security_code": "000933",
+      "security_name": "神火股份",
+      "score": -1.8,
+      "positive": 0.0,
+      "negative": 1.8,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
+          "level": "P2",
+          "impact": -1.8,
+          "weight": 0.9,
+          "directness": "A",
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "600489",
+      "security_name": "中金黄金",
       "score": 1.8,
       "positive": 1.8,
       "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "copper",
-          "signal_name": "COMEX铜期货",
+          "signal_id": "gold",
+          "signal_name": "COMEX黄金期货",
           "level": "P2",
           "impact": 1.8,
           "weight": 0.9,
           "directness": "A",
-          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
+          "rationale": "黄金价格直接影响黄金矿山收入和资源估值。"
         }
       ],
-      "in_final20": true
+      "in_final20": false
+    },
+    {
+      "security_code": "600988",
+      "security_name": "赤峰黄金",
+      "score": 1.8,
+      "positive": 1.8,
+      "negative": 0.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "gold",
+          "signal_name": "COMEX黄金期货",
+          "level": "P2",
+          "impact": 1.8,
+          "weight": 0.9,
+          "directness": "A",
+          "rationale": "黄金价格直接影响黄金矿山收入和资源估值。"
+        }
+      ],
+      "in_final20": false
     },
     {
       "security_code": "002074",
@@ -1623,95 +1693,6 @@
           "weight": 0.6,
           "directness": "B",
           "rationale": "补贴/本地化规则与关税限制方向相反，按事件文本判定。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "603162",
-      "security_name": "海通发展",
-      "score": 1.7000000000000002,
-      "positive": 1.7000000000000002,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "brent",
-          "signal_name": "布伦特原油现货",
-          "level": "P1",
-          "impact": 0.6,
-          "weight": 0.2,
-          "directness": "C",
-          "rationale": "燃油成本上升压缩航空或航运利润，转嫁能力决定影响。"
-        },
-        {
-          "signal_id": "usd_cny",
-          "signal_name": "美元兑人民币",
-          "level": "P2",
-          "impact": 1.1,
-          "weight": 0.55,
-          "directness": "B",
-          "rationale": "人民币贬值通常利好美元收入型出口企业，需扣除美元原料和套保。"
-        }
-      ],
-      "in_final20": true
-    },
-    {
-      "security_code": "601899",
-      "security_name": "紫金矿业",
-      "score": 1.7,
-      "positive": 1.7,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "copper",
-          "signal_name": "COMEX铜期货",
-          "level": "P2",
-          "impact": 1.7,
-          "weight": 0.85,
-          "directness": "A",
-          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "600362",
-      "security_name": "江西铜业",
-      "score": 1.7,
-      "positive": 1.7,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "copper",
-          "signal_name": "COMEX铜期货",
-          "level": "P2",
-          "impact": 1.7,
-          "weight": 0.85,
-          "directness": "A",
-          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "600219",
-      "security_name": "南山铝业",
-      "score": -1.6500000000000001,
-      "positive": 0.0,
-      "negative": 1.6500000000000001,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
-          "level": "P1",
-          "impact": -1.65,
-          "weight": 0.55,
-          "directness": "B",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
         }
       ],
       "in_final20": false
@@ -1737,61 +1718,41 @@
       "in_final20": false
     },
     {
-      "security_code": "000630",
-      "security_name": "铜陵有色",
-      "score": 1.5,
-      "positive": 1.5,
-      "negative": 0.0,
+      "security_code": "601600",
+      "security_name": "中国铝业",
+      "score": -1.6,
+      "positive": 0.0,
+      "negative": 1.6,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "copper",
-          "signal_name": "COMEX铜期货",
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
           "level": "P2",
-          "impact": 1.5,
-          "weight": 0.75,
+          "impact": -1.6,
+          "weight": 0.8,
           "directness": "A",
-          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
         }
       ],
       "in_final20": false
     },
     {
-      "security_code": "000878",
-      "security_name": "云南铜业",
+      "security_code": "002048",
+      "security_name": "宁波华翔",
       "score": 1.5,
       "positive": 1.5,
       "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "copper",
-          "signal_name": "COMEX铜期货",
+          "signal_id": "acea_bev_share",
+          "signal_name": "欧洲纯电动车注册份额",
           "level": "P2",
           "impact": 1.5,
           "weight": 0.75,
           "directness": "A",
-          "rationale": "铜价影响矿山/冶炼收入，仍需看自产矿比例、TC/RC和套保。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "603091",
-      "security_name": "众鑫股份",
-      "score": 1.5,
-      "positive": 1.5,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "usd_cny",
-          "signal_name": "美元兑人民币",
-          "level": "P2",
-          "impact": 1.5,
-          "weight": 0.75,
-          "directness": "A",
-          "rationale": "人民币贬值通常利好美元收入型出口企业，需扣除美元原料和套保。"
+          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
         }
       ],
       "in_final20": true
@@ -1817,61 +1778,61 @@
       "in_final20": false
     },
     {
-      "security_code": "600531",
-      "security_name": "豫光金铅",
-      "score": 1.3,
-      "positive": 1.3,
+      "security_code": "000833",
+      "security_name": "粤桂股份",
+      "score": 1.35,
+      "positive": 1.35,
       "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
           "signal_id": "silver",
           "signal_name": "COMEX白银期货",
-          "level": "P2",
-          "impact": 1.3,
-          "weight": 0.65,
-          "directness": "A",
+          "level": "P1",
+          "impact": 1.35,
+          "weight": 0.45,
+          "directness": "B",
           "rationale": "白银价格影响银资源或副产品价值。"
         }
       ],
-      "in_final20": false
+      "in_final20": true
     },
     {
-      "security_code": "000726",
-      "security_name": "鲁泰A",
+      "security_code": "002155",
+      "security_name": "湖南黄金",
       "score": 1.3,
       "positive": 1.3,
       "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "usd_cny",
-          "signal_name": "美元兑人民币",
+          "signal_id": "gold",
+          "signal_name": "COMEX黄金期货",
           "level": "P2",
           "impact": 1.3,
           "weight": 0.65,
           "directness": "A",
-          "rationale": "人民币贬值通常利好美元收入型出口企业，需扣除美元原料和套保。"
+          "rationale": "黄金价格直接影响黄金矿山收入和资源估值。"
         }
       ],
       "in_final20": false
     },
     {
-      "security_code": "002221",
-      "security_name": "东华能源",
-      "score": -1.3,
-      "positive": 0.0,
-      "negative": 1.3,
+      "security_code": "603997",
+      "security_name": "继峰股份",
+      "score": 1.3,
+      "positive": 1.3,
+      "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "usd_cny",
-          "signal_name": "美元兑人民币",
+          "signal_id": "acea_bev_share",
+          "signal_name": "欧洲纯电动车注册份额",
           "level": "P2",
-          "impact": -1.3,
+          "impact": 1.3,
           "weight": 0.65,
-          "directness": "B",
-          "rationale": "人民币贬值抬升进口能源或原料的人民币成本。"
+          "directness": "A",
+          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
         }
       ],
       "in_final20": false
@@ -1897,6 +1858,26 @@
       "in_final20": false
     },
     {
+      "security_code": "600219",
+      "security_name": "南山铝业",
+      "score": -1.1,
+      "positive": 0.0,
+      "negative": 1.1,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
+          "level": "P2",
+          "impact": -1.1,
+          "weight": 0.55,
+          "directness": "B",
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
       "security_code": "002311",
       "security_name": "海大集团",
       "score": 0.0,
@@ -1915,64 +1896,6 @@
         }
       ],
       "in_final20": false
-    },
-    {
-      "security_code": "601339",
-      "security_name": "百隆东方",
-      "score": 1.1,
-      "positive": 1.1,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "usd_cny",
-          "signal_name": "美元兑人民币",
-          "level": "P2",
-          "impact": 1.1,
-          "weight": 0.55,
-          "directness": "B",
-          "rationale": "人民币贬值通常利好美元收入型出口企业，需扣除美元原料和套保。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "002048",
-      "security_name": "宁波华翔",
-      "score": 1.0999999999999999,
-      "positive": 2.2,
-      "negative": 1.1,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "usd_cny",
-          "signal_name": "美元兑人民币",
-          "level": "P2",
-          "impact": 0.7,
-          "weight": 0.35,
-          "directness": "B",
-          "rationale": "人民币贬值通常利好美元收入型出口企业，需扣除美元原料和套保。"
-        },
-        {
-          "signal_id": "eur_cny",
-          "signal_name": "欧元兑人民币",
-          "level": "P2",
-          "impact": -1.1,
-          "weight": 0.55,
-          "directness": "B",
-          "rationale": "欧元升值可能抬升欧洲收入折算，但当地成本与套保会弱化。"
-        },
-        {
-          "signal_id": "acea_bev_share",
-          "signal_name": "欧洲纯电动车注册份额",
-          "level": "P2",
-          "impact": 1.5,
-          "weight": 0.75,
-          "directness": "A",
-          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
-        }
-      ],
-      "in_final20": true
     },
     {
       "security_code": "600028",
@@ -2015,44 +1938,24 @@
       "in_final20": false
     },
     {
-      "security_code": "605090",
-      "security_name": "九丰能源",
-      "score": -1.0,
-      "positive": 0.0,
-      "negative": 1.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "usd_cny",
-          "signal_name": "美元兑人民币",
-          "level": "P2",
-          "impact": -1.0,
-          "weight": 0.5,
-          "directness": "B",
-          "rationale": "人民币贬值抬升进口能源或原料的人民币成本。"
-        }
-      ],
-      "in_final20": true
-    },
-    {
-      "security_code": "000833",
-      "security_name": "粤桂股份",
+      "security_code": "600741",
+      "security_name": "华域汽车",
       "score": 0.9,
       "positive": 0.9,
       "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "silver",
-          "signal_name": "COMEX白银期货",
+          "signal_id": "acea_bev_share",
+          "signal_name": "欧洲纯电动车注册份额",
           "level": "P2",
           "impact": 0.9,
           "weight": 0.45,
           "directness": "B",
-          "rationale": "白银价格影响银资源或副产品价值。"
+          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
         }
       ],
-      "in_final20": true
+      "in_final20": false
     },
     {
       "security_code": "601689",
@@ -2155,6 +2058,26 @@
       "in_final20": false
     },
     {
+      "security_code": "603162",
+      "security_name": "海通发展",
+      "score": 0.6000000000000001,
+      "positive": 0.6000000000000001,
+      "negative": 0.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "brent",
+          "signal_name": "布伦特原油现货",
+          "level": "P1",
+          "impact": 0.6,
+          "weight": 0.2,
+          "directness": "C",
+          "rationale": "燃油成本上升压缩航空或航运利润，转嫁能力决定影响。"
+        }
+      ],
+      "in_final20": true
+    },
+    {
       "security_code": "000520",
       "security_name": "凤凰航运",
       "score": 0.6000000000000001,
@@ -2193,84 +2116,6 @@
         }
       ],
       "in_final20": true
-    },
-    {
-      "security_code": "600872",
-      "security_name": "中炬高新",
-      "score": -0.4,
-      "positive": 0.0,
-      "negative": 0.4,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "usd_cny",
-          "signal_name": "美元兑人民币",
-          "level": "P2",
-          "impact": -0.4,
-          "weight": 0.2,
-          "directness": "B",
-          "rationale": "人民币贬值抬升进口能源或原料的人民币成本。"
-        }
-      ],
-      "in_final20": true
-    },
-    {
-      "security_code": "603997",
-      "security_name": "继峰股份",
-      "score": 0.4,
-      "positive": 1.3,
-      "negative": 0.9,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "eur_cny",
-          "signal_name": "欧元兑人民币",
-          "level": "P2",
-          "impact": -0.9,
-          "weight": 0.45,
-          "directness": "B",
-          "rationale": "欧元升值可能抬升欧洲收入折算，但当地成本与套保会弱化。"
-        },
-        {
-          "signal_id": "acea_bev_share",
-          "signal_name": "欧洲纯电动车注册份额",
-          "level": "P2",
-          "impact": 1.3,
-          "weight": 0.65,
-          "directness": "A",
-          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "600741",
-      "security_name": "华域汽车",
-      "score": 0.20000000000000007,
-      "positive": 0.9,
-      "negative": 0.7,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "eur_cny",
-          "signal_name": "欧元兑人民币",
-          "level": "P2",
-          "impact": -0.7,
-          "weight": 0.35,
-          "directness": "B",
-          "rationale": "欧元升值可能抬升欧洲收入折算，但当地成本与套保会弱化。"
-        },
-        {
-          "signal_id": "acea_bev_share",
-          "signal_name": "欧洲纯电动车注册份额",
-          "level": "P2",
-          "impact": 0.9,
-          "weight": 0.45,
-          "directness": "B",
-          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
-        }
-      ],
-      "in_final20": false
     }
   ],
   "errors": [
@@ -2320,11 +2165,6 @@
       "error": "bai00 absent from Baltic page"
     },
     {
-      "signal_id": "tsmc_revenue_yoy",
-      "provider": "tsmc",
-      "error": "GET failed after 4 attempts: https://investor.tsmc.com/english/monthly-revenue/2026: 403 Client Error: Forbidden for url: https://investor.tsmc.com/english/monthly-revenue/2026"
-    },
-    {
       "signal_id": "acea_bev_share",
       "provider": "acea",
       "error": "ACEA official pages did not expose a parseable passenger-registration release"
@@ -2342,7 +2182,7 @@
   ],
   "data_health": {
     "configured": 37,
-    "successful": 24,
-    "failed": 13
+    "successful": 25,
+    "failed": 12
   }
 }

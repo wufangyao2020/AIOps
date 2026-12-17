@@ -1,31 +1,29 @@
-# A股海外产业信号雷达｜2026-12-17 10:43（北京时间）
+# A股海外产业信号雷达｜2026-12-18 03:00（北京时间）
 
 > 海外信号只负责提前发现变化，不直接生成买卖指令。必须再用公司公告、季度扣非利润、经营现金流或相对强弱交叉验证。
 
 ## 今日摘要
 
-- 触发P1：8条；P2：7条；P3：0条。
-- 数据源成功：24条；失败：13条。
-- 最强信号：CME铝期货（P1）；台积电月营收同比（P1）；费城半导体指数（P1）；全球半导体销售额同比（P1）；布伦特原油现货（P1）。
+- 触发P1：8条；P2：5条；P3：0条。
+- 数据源成功：25条；失败：12条。
+- 最强信号：费城半导体指数（P1）；台积电月营收同比（P1）；COMEX白银期货（P1）；COMEX铜期货（P1）；全球半导体销售额同比（P1）。
 
 ## 触发信号
 
 |级别|信号|最新值/事件|单周期|五周期|方向|来源|
 |---|---|---:|---:|---:|---|---|
-|P1|CME铝期货|2,716.75|-6.58%|-5.90%|下行|Yahoo public chart endpoint|
+|P1|费城半导体指数|10,067.54|7.45%|14.47%|上行|Yahoo public chart endpoint|
 |P1|台积电月营收同比|63.50|6.37%|-6.48%|上行|TSMC investor relations|
-|P1|费城半导体指数|9,369.93|5.99%|1.54%|上行|Yahoo public chart endpoint|
+|P1|COMEX白银期货|43.70|5.60%|-0.46%|上行|Yahoo public chart endpoint|
+|P1|COMEX铜期货|5.48|4.87%|0.04%|上行|Yahoo public chart endpoint|
 |P1|全球半导体销售额同比|149.90|2.11%|3.88%|上行|Semiconductor Industry Association|
 |P1|布伦特原油现货|83.33|-1.13%|-17.79%|下行|FRED|
 |P1|荣昌生物海外临床状态|1条事件|—|—|下行|A|
-|P1|美国HFC/制冷剂政策|1条事件|—|—|待判定|A|
 |P1|美国电池与电动车贸易政策|1条事件|—|—|下行|A|
-|P2|COMEX铜期货|5.42|3.74%|-1.04%|上行|Yahoo public chart endpoint|
-|P2|COMEX白银期货|42.85|3.56%|-2.39%|上行|Yahoo public chart endpoint|
+|P2|CME铝期货|2,795.50|-3.59%|-2.79%|下行|Yahoo public chart endpoint|
 |P2|欧洲纯电动车注册份额|23.40|3.08%|13.04%|上行|ACEA|
+|P2|COMEX黄金期货|3,726.50|2.41%|-0.52%|上行|Yahoo public chart endpoint|
 |P2|WTI原油现货|77.73|-1.84%|-7.70%|下行|FRED|
-|P2|欧元兑人民币|7.17|-0.53%|-0.23%|下行|Yahoo public chart endpoint|
-|P2|美元兑人民币|6.71|0.14%|0.47%|上行|Yahoo public chart endpoint|
 |P2|USDA全球农产品供需报告|2条事件|—|—|待判定|A|
 
 ## A股优先复核
@@ -45,23 +43,23 @@
 |688012|中微公司|4.29|4.29|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
 |002371|北方华创|4.29|4.29|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
 |601857|中国石油|-3.65|0.00|3.65|0.00|布伦特原油现货(P1/A)；WTI原油现货(P2/B)|否|
-|000612|焦作万方|-3.00|0.00|3.00|0.00|CME铝期货(P1/A)|是|
+|601899|紫金矿业|3.65|3.65|0.00|0.00|COMEX铜期货(P1/A)；COMEX黄金期货(P2/A)|否|
+|603993|洛阳钼业|3.00|3.00|0.00|0.00|COMEX铜期货(P1/A)|否|
+|000603|盛达资源|3.00|3.00|0.00|0.00|COMEX白银期货(P1/A)|否|
 |688331|荣昌生物|-3.00|0.00|3.00|0.00|荣昌生物海外临床状态(P1/A)|是|
-|605020|永和股份|0.00|0.00|0.00|3.00|美国HFC/制冷剂政策(P1/A)|是|
 |600256|广汇能源|-2.95|0.00|2.95|0.00|布伦特原油现货(P1/B)；WTI原油现货(P2/B)|否|
-|000807|云铝股份|-2.70|0.00|2.70|0.00|CME铝期货(P1/A)|否|
-|000933|神火股份|-2.70|0.00|2.70|0.00|CME铝期货(P1/A)|否|
-|600160|巨化股份|0.00|0.00|0.00|2.70|美国HFC/制冷剂政策(P1/A)|否|
-|603379|三美股份|0.00|0.00|0.00|2.55|美国HFC/制冷剂政策(P1/A)|否|
-|601600|中国铝业|-2.40|0.00|2.40|0.00|CME铝期货(P1/A)|否|
+|000426|兴业银锡|2.85|2.85|0.00|0.00|COMEX白银期货(P1/A)|否|
+|000737|北方铜业|2.70|2.70|0.00|0.00|COMEX铜期货(P1/A)|是|
+|600362|江西铜业|2.55|2.55|0.00|0.00|COMEX铜期货(P1/A)|否|
 |300693|盛弘股份|2.34|2.34|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
+|000630|铜陵有色|2.25|2.25|0.00|0.00|COMEX铜期货(P1/A)|否|
+|000878|云南铜业|2.25|2.25|0.00|0.00|COMEX铜期货(P1/A)|否|
 |002805|丰元股份|0.00|0.00|0.00|2.25|美国电池与电动车贸易政策(P1/B)|是|
 |601111|中国国航|2.10|2.10|0.00|0.00|布伦特原油现货(P1/C)|否|
 |600115|中国东航|2.10|2.10|0.00|0.00|布伦特原油现货(P1/C)|否|
 |600029|南方航空|2.10|2.10|0.00|0.00|布伦特原油现货(P1/A)|否|
-|603993|洛阳钼业|2.00|2.00|0.00|0.00|COMEX铜期货(P2/A)|否|
-|000603|盛达资源|2.00|2.00|0.00|0.00|COMEX白银期货(P2/A)|否|
-|300750|宁德时代|0.00|0.00|0.00|1.95|美国电池与电动车贸易政策(P1/B)|否|
+|000612|焦作万方|-2.00|0.00|2.00|0.00|CME铝期货(P2/A)|是|
+|600547|山东黄金|2.00|2.00|0.00|0.00|COMEX黄金期货(P2/A)|否|
 
 ## 最终20只的海外敏感度
 
@@ -90,12 +88,9 @@
 
 ## 新事件
 
-- **荣昌生物海外临床状态｜2026-12-17｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
+- **荣昌生物海外临床状态｜2026-12-18｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
   持续性负面状态；在状态恢复或替代试验明确前维持风险提示。  
   来源：https://clinicaltrials.gov/study/NCT05306574
-- **美国HFC/制冷剂政策｜2026-12-09｜待判定**：Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements  
-  The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule "Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and Manufac  
-  来源：https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration
 - **美国电池与电动车贸易政策｜2026-12-10｜负向**：Certain Low-Speed Personal Transportation Vehicles From the People's Republic of China: Notice of Covered Merchandise Referral and Initiation of Covered Merchandise Inquiry  
   The U.S. Department of Commerce (Commerce) received a covered merchandise referral from U.S. Customs and Border Protection (CBP) in connection with a CBP investigation concerning alleged evasion of the antidumping duty (AD) and countervailing duty (CVD) orders on certain low-speed personal transportation vehicles (LSPTVs) from the People's Republic of China (China). Commerce is initiating a covere  
   来源：https://www.federalregister.gov/documents/2026/12/10/2026-25127/certain-low-speed-personal-transportation-vehicles-from-the-peoples-republic-of-china-notice-of
@@ -117,7 +112,6 @@
 - `blpg`：blpg absent from Baltic page
 - `fbx`：fbx absent from Baltic page
 - `bai00`：bai00 absent from Baltic page
-- `tsmc_revenue_yoy`：GET failed after 4 attempts: https://investor.tsmc.com/english/monthly-revenue/2026: 403 Client Error: Forbidden for url: https://investor.tsmc.com/english/monthly-revenue/2026
 - `acea_bev_share`：ACEA official pages did not expose a parseable passenger-registration release
 - `sec_abbvie`：GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=&owner=exclude&count=40&output=atom
 - `sec_hyperscalers`：GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=&owner=exclude&count=40&output=atom
