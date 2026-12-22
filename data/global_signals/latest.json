@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:28:11.335183+08:00",
+  "generated_at": "2026-12-23T04:25:03.874763+08:00",
   "run_slot": "am",
   "catalog_version": "1.0.0",
   "signal_results": {
@@ -8,12 +8,12 @@
       "name": "波罗的海干散货指数 BDI",
       "group": "shipping",
       "type": "numeric",
-      "latest": 3251.0,
-      "latest_date": "2026-12-22",
-      "pct_1": 2.4905422446406034,
-      "pct_5": 0.3704847175054038,
-      "abs_1": 79.0,
-      "abs_5": 12.0,
+      "latest": 3277.0,
+      "latest_date": "2026-12-23",
+      "pct_1": 0.7997539218701943,
+      "pct_5": 1.6754576481538885,
+      "abs_1": 26.0,
+      "abs_5": 54.0,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -140,12 +140,12 @@
       "name": "COMEX铜期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 5.498000144958496,
+      "latest": 5.46999979019165,
       "latest_date": "2026-12-22",
-      "pct_1": 1.5140372463005702,
-      "pct_5": 4.853626413039813,
-      "abs_1": 0.0820002555847168,
-      "abs_5": 0.2544999122619629,
+      "pct_1": 0.9970439793364649,
+      "pct_5": 4.319625201554289,
+      "abs_1": 0.053999900817871094,
+      "abs_5": 0.2264995574951172,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -162,21 +162,26 @@
       "name": "CME铝期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 2796.75,
+      "latest": 2737.75,
       "latest_date": "2026-12-22",
-      "pct_1": -3.3186414311641155,
-      "pct_5": -3.8256533700137596,
-      "abs_1": -96.0,
-      "abs_5": -111.25,
+      "pct_1": -5.358223144067065,
+      "pct_5": -5.854539202200826,
+      "abs_1": -155.0,
+      "abs_5": -170.25,
       "breakout": false,
-      "breakdown": false,
-      "level": "P2",
-      "severity": 2,
+      "breakdown": true,
+      "level": "P1",
+      "severity": 3,
       "trend_sign": -1,
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": -3.3186414311641155,
+          "value": -5.358223144067065,
+          "level": "P1"
+        },
+        {
+          "metric": "60周期新低",
+          "value": 2737.75,
           "level": "P2"
         }
       ],
@@ -190,17 +195,17 @@
       "name": "COMEX黄金期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 3637.699951171875,
+      "latest": 3608.10009765625,
       "latest_date": "2026-12-22",
-      "pct_1": 0.049507656329161875,
-      "pct_5": -2.6858602996566283,
-      "abs_1": 1.800048828125,
-      "abs_5": -100.400146484375,
+      "pct_1": -0.7645921349369367,
+      "pct_5": -3.4777024853215877,
+      "abs_1": -27.7998046875,
+      "abs_5": -130.0,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": 1,
+      "trend_sign": -1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/GC=F",
@@ -212,17 +217,17 @@
       "name": "COMEX白银期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 42.154998779296875,
+      "latest": 41.42499923706055,
       "latest_date": "2026-12-22",
-      "pct_1": 0.5485976062535425,
-      "pct_5": -1.823561765926418,
-      "abs_1": 0.22999954223632812,
-      "abs_5": -0.7830009460449219,
+      "pct_1": -1.1926058654713412,
+      "pct_5": -3.5236864734252693,
+      "abs_1": -0.5,
+      "abs_5": -1.51300048828125,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": 1,
+      "trend_sign": -1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/SI=F",
@@ -234,12 +239,12 @@
       "name": "CBOT玉米期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 447.5,
+      "latest": 443.25,
       "latest_date": "2026-12-22",
-      "pct_1": -0.278551532033422,
-      "pct_5": 0.8450704225352101,
-      "abs_1": -1.25,
-      "abs_5": 3.75,
+      "pct_1": -1.2256267409470722,
+      "pct_5": -0.11267605633802358,
+      "abs_1": -5.5,
+      "abs_5": -0.5,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -256,12 +261,12 @@
       "name": "CBOT大豆期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 1294.25,
+      "latest": 1265.75,
       "latest_date": "2026-12-22",
-      "pct_1": -0.07720517274657501,
-      "pct_5": 4.332930270052393,
-      "abs_1": -1.0,
-      "abs_5": 53.75,
+      "pct_1": -2.277552596023935,
+      "pct_5": 2.0354695687222923,
+      "abs_1": -29.5,
+      "abs_5": 25.25,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -278,17 +283,17 @@
       "name": "CBOT小麦期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 557.75,
+      "latest": 548.75,
       "latest_date": "2026-12-22",
-      "pct_1": 0.04484304932734773,
-      "pct_5": -0.8884940026654853,
-      "abs_1": 0.25,
-      "abs_5": -5.0,
+      "pct_1": -1.5695067264574036,
+      "pct_5": -2.4877832074633455,
+      "abs_1": -8.75,
+      "abs_5": -14.0,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": 1,
+      "trend_sign": -1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/ZW=F",
@@ -300,12 +305,12 @@
       "name": "ICE原糖期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 17.549999237060547,
-      "latest_date": "2026-12-21",
-      "pct_1": -1.1267648616307246,
-      "pct_5": -1.2380484807866576,
-      "abs_1": -0.20000076293945312,
-      "abs_5": -0.220001220703125,
+      "latest": 17.40999984741211,
+      "latest_date": "2026-12-22",
+      "pct_1": -0.8542119766073886,
+      "pct_5": -0.22923159758421185,
+      "abs_1": -0.14999961853027344,
+      "abs_5": -0.04000091552734375,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -322,12 +327,12 @@
       "name": "ICE棉花期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 89.79000091552734,
+      "latest": 90.0999984741211,
       "latest_date": "2026-12-22",
-      "pct_1": 0.2120562998236375,
-      "pct_5": -0.5317334057704626,
-      "abs_1": 0.19000244140625,
-      "abs_5": -0.4799957275390625,
+      "pct_1": 0.5580357237890077,
+      "pct_5": -0.18832189572078883,
+      "abs_1": 0.5,
+      "abs_5": -0.1699981689453125,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -344,12 +349,12 @@
       "name": "美元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 6.706500053405762,
+      "latest": 6.705999851226807,
       "latest_date": "2026-12-22",
-      "pct_1": 0.01938582078684359,
-      "pct_5": 0.42526981988064705,
-      "abs_1": 0.0012998580932617188,
-      "abs_5": 0.028399944305419922,
+      "pct_1": 0.011925906624909999,
+      "pct_5": 0.41777963298941234,
+      "abs_1": 0.0007996559143066406,
+      "abs_5": 0.027899742126464844,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -366,12 +371,12 @@
       "name": "欧元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 7.167200088500977,
+      "latest": 7.17609977722168,
       "latest_date": "2026-12-22",
-      "pct_1": 0.08768413468518421,
-      "pct_5": -0.09644260388915749,
-      "abs_1": 0.00627899169921875,
-      "abs_5": -0.006918907165527344,
+      "pct_1": 0.21196547503785634,
+      "pct_5": 0.02761010176124401,
+      "abs_1": 0.015178680419921875,
+      "abs_5": 0.0019807815551757812,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -388,12 +393,12 @@
       "name": "费城半导体指数",
       "group": "semiconductor",
       "type": "numeric",
-      "latest": 10125.6162109375,
-      "latest_date": "2026-12-21",
-      "pct_1": -0.6748202618699239,
-      "pct_5": 13.949189315363974,
-      "abs_1": -68.7939453125,
-      "abs_5": 1239.5361328125,
+      "latest": 9608.8896484375,
+      "latest_date": "2026-12-22",
+      "pct_1": -5.103198251264507,
+      "pct_5": 8.695505202789766,
+      "abs_1": -516.73046875,
+      "abs_5": 768.69921875,
       "breakout": false,
       "breakdown": false,
       "level": "P1",
@@ -401,9 +406,14 @@
       "trend_sign": -1,
       "hits": [
         {
-          "metric": "五周期涨跌",
-          "value": 13.949189315363974,
+          "metric": "单周期涨跌",
+          "value": -5.103198251264507,
           "level": "P1"
+        },
+        {
+          "metric": "五周期涨跌",
+          "value": 8.695505202789766,
+          "level": "P2"
         }
       ],
       "provider": "Yahoo public chart endpoint",
@@ -476,12 +486,12 @@
       "name": "欧洲纯电动车注册份额",
       "group": "automotive",
       "type": "numeric",
-      "latest": 23.4,
-      "latest_date": "2026-11-24",
-      "pct_1": 3.083700440528636,
-      "pct_5": 13.043478260869556,
-      "abs_1": 0.6999999999999993,
-      "abs_5": 2.6999999999999993,
+      "latest": 24.2,
+      "latest_date": "2026-12-22",
+      "pct_1": 3.418803418803429,
+      "pct_5": 16.90821256038648,
+      "abs_1": 0.8000000000000007,
+      "abs_5": 3.5,
       "breakout": false,
       "breakdown": false,
       "level": "P2",
@@ -490,12 +500,12 @@
       "hits": [
         {
           "metric": "绝对水平",
-          "value": 23.4,
+          "value": 24.2,
           "level": "P2"
         }
       ],
       "provider": "ACEA",
-      "source_url": "https://www.acea.auto/pc-registrations/new-car-registrations-5-4-in-october-2026-year-to-date-battery-electric-23-4-market-share/",
+      "source_url": "https://www.acea.auto/pc-registrations/new-car-registrations-5-6-in-november-2026-yearto-date-battery-electric-24-2-market-share/",
       "source_tier": "A",
       "frequency": "monthly",
       "level_interpretation": "absolute level positive; momentum evaluated separately",
@@ -507,7 +517,7 @@
       "group": "biotech",
       "type": "event",
       "latest": null,
-      "latest_date": "2026-12-22",
+      "latest_date": "2026-12-23",
       "level": "P1",
       "severity": 3,
       "trend_sign": -1,
@@ -517,13 +527,13 @@
           "event_key": "ctg_rongchang:NCT05306574:standing-negative",
           "signal_id": "ctg_rongchang",
           "signal_name": "荣昌生物海外临床状态",
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "title": "NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)",
           "summary": "持续性负面状态；在状态恢复或替代试验明确前维持风险提示。",
           "source_url": "https://clinicaltrials.gov/study/NCT05306574",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-22T11:28:11.335183+08:00"
+          "fetched_at": "2026-12-23T04:25:03.874763+08:00"
         }
       ],
       "source_url": "https://clinicaltrials.gov/data-api/api",
@@ -600,12 +610,25 @@
       "group": "policy",
       "type": "event",
       "latest": null,
-      "latest_date": "",
-      "level": "NONE",
-      "severity": 0,
+      "latest_date": "2026-12-22",
+      "level": "P1",
+      "severity": 3,
       "trend_sign": 0,
-      "event_count": 0,
-      "events": [],
+      "event_count": 1,
+      "events": [
+        {
+          "event_key": "fr_battery:2026-26073",
+          "signal_id": "fr_battery",
+          "signal_name": "美国电池与电动车贸易政策",
+          "date": "2026-12-22",
+          "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+          "summary": "The Bureau of Industry and Security (BIS) is publishing this correction to the temporary final rule \"DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials\" (DPAS Rule) to clarify the black mass items covered under that rule and to add definitions for lithium-ion battery scrap and end- of-life lithium-ion battery. Specifically, BIS is amending the definition of black mass to include whole end-of-life lithium-ion batteries as well as lithium-ion battery scrap in a processed form. Previously, the definition of black mass inadvertently only referenced shredded lithium-ion battery scrap. In addition, BIS is revising the list of information companies should provide when requesting a DPAS license to support more efficient reviews of such requests. The additional information includes items such as the Schedule B code, material description, and material quantity and value. BIS invites the public to submit comments on whether any additional sales requirements are necessary or appropriate to promote the national defense.",
+          "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+          "polarity": 0,
+          "level": "P1",
+          "fetched_at": "2026-12-23T04:25:03.874763+08:00"
+        }
+      ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
       "source_tier": "A",
       "frequency": "daily"
@@ -1018,6 +1041,26 @@
       "in_final20": false
     },
     {
+      "security_code": "000612",
+      "security_name": "焦作万方",
+      "score": -3.0,
+      "positive": 0.0,
+      "negative": 3.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
+          "level": "P1",
+          "impact": -3.0,
+          "weight": 1.0,
+          "directness": "A",
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+        }
+      ],
+      "in_final20": true
+    },
+    {
       "security_code": "688331",
       "security_name": "荣昌生物",
       "score": -3.0,
@@ -1143,6 +1186,66 @@
       "in_final20": false
     },
     {
+      "security_code": "000807",
+      "security_name": "云铝股份",
+      "score": -2.7,
+      "positive": 0.0,
+      "negative": 2.7,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
+          "level": "P1",
+          "impact": -2.7,
+          "weight": 0.9,
+          "directness": "A",
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "000933",
+      "security_name": "神火股份",
+      "score": -2.7,
+      "positive": 0.0,
+      "negative": 2.7,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
+          "level": "P1",
+          "impact": -2.7,
+          "weight": 0.9,
+          "directness": "A",
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "601600",
+      "security_name": "中国铝业",
+      "score": -2.4000000000000004,
+      "positive": 0.0,
+      "negative": 2.4000000000000004,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
+          "level": "P1",
+          "impact": -2.4,
+          "weight": 0.8,
+          "directness": "A",
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
       "security_code": "688012",
       "security_name": "中微公司",
       "score": 2.3100000000000005,
@@ -1219,6 +1322,26 @@
       "in_final20": false
     },
     {
+      "security_code": "002805",
+      "security_name": "丰元股份",
+      "score": 0.0,
+      "positive": 0.0,
+      "negative": 0.0,
+      "mixed": 2.25,
+      "signals": [
+        {
+          "signal_id": "fr_battery",
+          "signal_name": "美国电池与电动车贸易政策",
+          "level": "P1",
+          "impact": 0.0,
+          "weight": 0.75,
+          "directness": "B",
+          "rationale": "补贴/本地化规则与关税限制方向相反，按事件文本判定。"
+        }
+      ],
+      "in_final20": true
+    },
+    {
       "security_code": "601111",
       "security_name": "中国国航",
       "score": 2.0999999999999996,
@@ -1279,81 +1402,81 @@
       "in_final20": false
     },
     {
-      "security_code": "000612",
-      "security_name": "焦作万方",
-      "score": -2.0,
+      "security_code": "300750",
+      "security_name": "宁德时代",
+      "score": 0.0,
       "positive": 0.0,
-      "negative": 2.0,
-      "mixed": 0.0,
+      "negative": 0.0,
+      "mixed": 1.9500000000000002,
       "signals": [
         {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
-          "level": "P2",
-          "impact": -2.0,
-          "weight": 1.0,
-          "directness": "A",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+          "signal_id": "fr_battery",
+          "signal_name": "美国电池与电动车贸易政策",
+          "level": "P1",
+          "impact": 0.0,
+          "weight": 0.65,
+          "directness": "B",
+          "rationale": "补贴/本地化规则与关税限制方向相反，按事件文本判定。"
         }
       ],
-      "in_final20": true
+      "in_final20": false
     },
     {
-      "security_code": "000807",
-      "security_name": "云铝股份",
-      "score": -1.8,
+      "security_code": "002074",
+      "security_name": "国轩高科",
+      "score": 0.0,
       "positive": 0.0,
-      "negative": 1.8,
+      "negative": 0.0,
+      "mixed": 1.7999999999999998,
+      "signals": [
+        {
+          "signal_id": "fr_battery",
+          "signal_name": "美国电池与电动车贸易政策",
+          "level": "P1",
+          "impact": 0.0,
+          "weight": 0.6,
+          "directness": "B",
+          "rationale": "补贴/本地化规则与关税限制方向相反，按事件文本判定。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "600219",
+      "security_name": "南山铝业",
+      "score": -1.6500000000000001,
+      "positive": 0.0,
+      "negative": 1.6500000000000001,
       "mixed": 0.0,
       "signals": [
         {
           "signal_id": "aluminum",
           "signal_name": "CME铝期货",
-          "level": "P2",
-          "impact": -1.8,
-          "weight": 0.9,
-          "directness": "A",
+          "level": "P1",
+          "impact": -1.65,
+          "weight": 0.55,
+          "directness": "B",
           "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
         }
       ],
       "in_final20": false
     },
     {
-      "security_code": "000933",
-      "security_name": "神火股份",
-      "score": -1.8,
+      "security_code": "300014",
+      "security_name": "亿纬锂能",
+      "score": 0.0,
       "positive": 0.0,
-      "negative": 1.8,
-      "mixed": 0.0,
+      "negative": 0.0,
+      "mixed": 1.6500000000000001,
       "signals": [
         {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
-          "level": "P2",
-          "impact": -1.8,
-          "weight": 0.9,
-          "directness": "A",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "601600",
-      "security_name": "中国铝业",
-      "score": -1.6,
-      "positive": 0.0,
-      "negative": 1.6,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
-          "level": "P2",
-          "impact": -1.6,
-          "weight": 0.8,
-          "directness": "A",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+          "signal_id": "fr_battery",
+          "signal_name": "美国电池与电动车贸易政策",
+          "level": "P1",
+          "impact": 0.0,
+          "weight": 0.55,
+          "directness": "B",
+          "rationale": "补贴/本地化规则与关税限制方向相反，按事件文本判定。"
         }
       ],
       "in_final20": false
@@ -1377,6 +1500,26 @@
         }
       ],
       "in_final20": true
+    },
+    {
+      "security_code": "002709",
+      "security_name": "天赐材料",
+      "score": 0.0,
+      "positive": 0.0,
+      "negative": 0.0,
+      "mixed": 1.5,
+      "signals": [
+        {
+          "signal_id": "fr_battery",
+          "signal_name": "美国电池与电动车贸易政策",
+          "level": "P1",
+          "impact": 0.0,
+          "weight": 0.5,
+          "directness": "B",
+          "rationale": "补贴/本地化规则与关税限制方向相反，按事件文本判定。"
+        }
+      ],
+      "in_final20": false
     },
     {
       "security_code": "603997",
@@ -1452,26 +1595,6 @@
           "weight": 0.18,
           "directness": "C",
           "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "600219",
-      "security_name": "南山铝业",
-      "score": -1.1,
-      "positive": 0.0,
-      "negative": 1.1,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
-          "level": "P2",
-          "impact": -1.1,
-          "weight": 0.55,
-          "directness": "B",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
         }
       ],
       "in_final20": false
@@ -1769,11 +1892,6 @@
       "error": "GET failed after 4 attempts: https://investor.tsmc.com/english/monthly-revenue/2026: 403 Client Error: Forbidden for url: https://investor.tsmc.com/english/monthly-revenue/2026"
     },
     {
-      "signal_id": "acea_bev_share",
-      "provider": "acea",
-      "error": "ACEA official pages did not expose a parseable passenger-registration release"
-    },
-    {
       "signal_id": "sec_abbvie",
       "provider": "sec",
       "error": "GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=&owner=exclude&count=40&output=atom"
@@ -1786,7 +1904,7 @@
   ],
   "data_health": {
     "configured": 37,
-    "successful": 24,
-    "failed": 13
+    "successful": 25,
+    "failed": 12
   }
 }

@@ -1,24 +1,25 @@
-# A股海外产业信号雷达｜2026-12-22 11:28（北京时间）
+# A股海外产业信号雷达｜2026-12-23 04:25（北京时间）
 
 > 海外信号只负责提前发现变化，不直接生成买卖指令。必须再用公司公告、季度扣非利润、经营现金流或相对强弱交叉验证。
 
 ## 今日摘要
 
-- 触发P1：5条；P2：4条；P3：0条。
-- 数据源成功：24条；失败：13条。
-- 最强信号：台积电月营收同比（P1）；全球半导体销售额同比（P1）；布伦特原油现货（P1）；费城半导体指数（P1）；荣昌生物海外临床状态（P1）。
+- 触发P1：7条；P2：3条；P3：0条。
+- 数据源成功：25条；失败：12条。
+- 最强信号：台积电月营收同比（P1）；CME铝期货（P1）；费城半导体指数（P1）；全球半导体销售额同比（P1）；布伦特原油现货（P1）。
 
 ## 触发信号
 
 |级别|信号|最新值/事件|单周期|五周期|方向|来源|
 |---|---|---:|---:|---:|---|---|
 |P1|台积电月营收同比|63.50|6.37%|-6.48%|上行|TSMC investor relations|
+|P1|CME铝期货|2,737.75|-5.36%|-5.85%|下行|Yahoo public chart endpoint|
+|P1|费城半导体指数|9,608.89|-5.10%|8.70%|下行|Yahoo public chart endpoint|
 |P1|全球半导体销售额同比|149.90|2.11%|3.88%|上行|Semiconductor Industry Association|
 |P1|布伦特原油现货|83.33|-1.13%|-17.79%|下行|FRED|
-|P1|费城半导体指数|10,125.62|-0.67%|13.95%|下行|Yahoo public chart endpoint|
 |P1|荣昌生物海外临床状态|1条事件|—|—|下行|A|
-|P2|CME铝期货|2,796.75|-3.32%|-3.83%|下行|Yahoo public chart endpoint|
-|P2|欧洲纯电动车注册份额|23.40|3.08%|13.04%|上行|ACEA|
+|P1|美国电池与电动车贸易政策|1条事件|—|—|待判定|A|
+|P2|欧洲纯电动车注册份额|24.20|3.42%|16.91%|上行|ACEA|
 |P2|WTI原油现货|77.73|-1.84%|-7.70%|下行|FRED|
 |P2|USDA全球农产品供需报告|4条事件|—|—|待判定|A|
 
@@ -35,27 +36,27 @@
 |601138|工业富联|3.36|4.80|1.44|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P1/C)|否|
 |688008|澜起科技|3.15|4.50|1.35|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
 |002916|深南电路|3.15|4.50|1.35|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
+|000612|焦作万方|-3.00|0.00|3.00|0.00|CME铝期货(P1/A)|是|
 |688331|荣昌生物|-3.00|0.00|3.00|0.00|荣昌生物海外临床状态(P1/A)|是|
 |600256|广汇能源|-2.95|0.00|2.95|0.00|布伦特原油现货(P1/B)；WTI原油现货(P2/B)|否|
 |603986|兆易创新|2.73|3.90|1.17|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
 |301308|江波龙|2.73|3.90|1.17|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
+|000807|云铝股份|-2.70|0.00|2.70|0.00|CME铝期货(P1/A)|否|
+|000933|神火股份|-2.70|0.00|2.70|0.00|CME铝期货(P1/A)|否|
+|601600|中国铝业|-2.40|0.00|2.40|0.00|CME铝期货(P1/A)|否|
 |688012|中微公司|2.31|3.30|0.99|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
 |002371|北方华创|2.31|3.30|0.99|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
+|002805|丰元股份|0.00|0.00|0.00|2.25|美国电池与电动车贸易政策(P1/B)|是|
 |601111|中国国航|2.10|2.10|0.00|0.00|布伦特原油现货(P1/C)|否|
 |600115|中国东航|2.10|2.10|0.00|0.00|布伦特原油现货(P1/C)|否|
 |600029|南方航空|2.10|2.10|0.00|0.00|布伦特原油现货(P1/A)|否|
-|000612|焦作万方|-2.00|0.00|2.00|0.00|CME铝期货(P2/A)|是|
-|000807|云铝股份|-1.80|0.00|1.80|0.00|CME铝期货(P2/A)|否|
-|000933|神火股份|-1.80|0.00|1.80|0.00|CME铝期货(P2/A)|否|
-|601600|中国铝业|-1.60|0.00|1.60|0.00|CME铝期货(P2/A)|否|
+|300750|宁德时代|0.00|0.00|0.00|1.95|美国电池与电动车贸易政策(P1/B)|否|
+|002074|国轩高科|0.00|0.00|0.00|1.80|美国电池与电动车贸易政策(P1/B)|否|
+|600219|南山铝业|-1.65|0.00|1.65|0.00|CME铝期货(P1/B)|否|
+|300014|亿纬锂能|0.00|0.00|0.00|1.65|美国电池与电动车贸易政策(P1/B)|否|
 |002048|宁波华翔|1.50|1.50|0.00|0.00|欧洲纯电动车注册份额(P2/A)|是|
+|002709|天赐材料|0.00|0.00|0.00|1.50|美国电池与电动车贸易政策(P1/B)|否|
 |603997|继峰股份|1.30|1.30|0.00|0.00|欧洲纯电动车注册份额(P2/A)|否|
-|600699|均胜电子|1.30|1.30|0.00|0.00|欧洲纯电动车注册份额(P2/A)|否|
-|300693|盛弘股份|1.26|1.80|0.54|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
-|600219|南山铝业|-1.10|0.00|1.10|0.00|CME铝期货(P2/B)|否|
-|002311|海大集团|0.00|0.00|0.00|1.10|USDA全球农产品供需报告(P2/B)|否|
-|600028|中国石化|-1.05|0.00|1.05|0.00|布伦特原油现货(P1/B)|否|
-|000876|新希望|0.00|0.00|0.00|1.00|USDA全球农产品供需报告(P2/B)|否|
 
 ## 最终20只的海外敏感度
 
@@ -84,9 +85,12 @@
 
 ## 新事件
 
-- **荣昌生物海外临床状态｜2026-12-22｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
+- **荣昌生物海外临床状态｜2026-12-23｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
   持续性负面状态；在状态恢复或替代试验明确前维持风险提示。  
   来源：https://clinicaltrials.gov/study/NCT05306574
+- **美国电池与电动车贸易政策｜2026-12-22｜待判定**：DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction  
+  The Bureau of Industry and Security (BIS) is publishing this correction to the temporary final rule "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials" (DPAS Rule) to clarify the black mass items covered under that rule and to add definitions for lithium-ion battery scrap and end- of-life lithium-ion battery. Specifically, BIS is amending t  
+  来源：https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and
 - **USDA全球农产品供需报告｜2026-12-15｜待判定**：USDA WASDE页面出现更新  
   需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
   来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
@@ -112,7 +116,6 @@
 - `fbx`：fbx absent from Baltic page
 - `bai00`：bai00 absent from Baltic page
 - `tsmc_revenue_yoy`：GET failed after 4 attempts: https://investor.tsmc.com/english/monthly-revenue/2026: 403 Client Error: Forbidden for url: https://investor.tsmc.com/english/monthly-revenue/2026
-- `acea_bev_share`：ACEA official pages did not expose a parseable passenger-registration release
 - `sec_abbvie`：GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=&owner=exclude&count=40&output=atom
 - `sec_hyperscalers`：GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=&owner=exclude&count=40&output=atom
 
