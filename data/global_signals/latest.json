@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:04:26.646207+08:00",
+  "generated_at": "2026-12-22T11:28:11.335183+08:00",
   "run_slot": "am",
   "catalog_version": "1.0.0",
   "signal_results": {
@@ -140,12 +140,12 @@
       "name": "COMEX铜期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 5.499499797821045,
-      "latest_date": "2026-12-21",
-      "pct_1": 2.1642188936828566,
-      "pct_5": 5.052524499728617,
-      "abs_1": 0.1164999008178711,
-      "abs_5": 0.2644996643066406,
+      "latest": 5.498000144958496,
+      "latest_date": "2026-12-22",
+      "pct_1": 1.5140372463005702,
+      "pct_5": 4.853626413039813,
+      "abs_1": 0.0820002555847168,
+      "abs_5": 0.2544999122619629,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -162,12 +162,12 @@
       "name": "CME铝期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 2813.25,
-      "latest_date": "2026-12-21",
-      "pct_1": -3.951860703311716,
-      "pct_5": -3.183343370902525,
-      "abs_1": -115.75,
-      "abs_5": -92.5,
+      "latest": 2796.75,
+      "latest_date": "2026-12-22",
+      "pct_1": -3.3186414311641155,
+      "pct_5": -3.8256533700137596,
+      "abs_1": -96.0,
+      "abs_5": -111.25,
       "breakout": false,
       "breakdown": false,
       "level": "P2",
@@ -176,7 +176,7 @@
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": -3.951860703311716,
+          "value": -3.3186414311641155,
           "level": "P2"
         }
       ],
@@ -190,17 +190,17 @@
       "name": "COMEX黄金期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 3635.0,
-      "latest_date": "2026-12-21",
-      "pct_1": -1.1664238691328155,
-      "pct_5": -1.4798378201186013,
-      "abs_1": -42.89990234375,
-      "abs_5": -54.60009765625,
+      "latest": 3637.699951171875,
+      "latest_date": "2026-12-22",
+      "pct_1": 0.049507656329161875,
+      "pct_5": -2.6858602996566283,
+      "abs_1": 1.800048828125,
+      "abs_5": -100.400146484375,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/GC=F",
@@ -212,17 +212,17 @@
       "name": "COMEX白银期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 42.26499938964844,
-      "latest_date": "2026-12-21",
-      "pct_1": -1.1252491721332025,
-      "pct_5": 1.2820509304597882,
-      "abs_1": -0.4809989929199219,
-      "abs_5": 0.5349998474121094,
+      "latest": 42.154998779296875,
+      "latest_date": "2026-12-22",
+      "pct_1": 0.5485976062535425,
+      "pct_5": -1.823561765926418,
+      "abs_1": 0.22999954223632812,
+      "abs_5": -0.7830009460449219,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/SI=F",
@@ -234,17 +234,17 @@
       "name": "CBOT玉米期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 448.25,
-      "latest_date": "2026-12-21",
-      "pct_1": 1.5864022662889443,
-      "pct_5": 5.408583186360971,
-      "abs_1": 7.0,
-      "abs_5": 23.0,
+      "latest": 447.5,
+      "latest_date": "2026-12-22",
+      "pct_1": -0.278551532033422,
+      "pct_5": 0.8450704225352101,
+      "abs_1": -1.25,
+      "abs_5": 3.75,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": 1,
+      "trend_sign": -1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/ZC=F",
@@ -256,17 +256,17 @@
       "name": "CBOT大豆期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 1292.75,
-      "latest_date": "2026-12-21",
-      "pct_1": 1.6912487708947932,
-      "pct_5": 3.0901116427432207,
-      "abs_1": 21.5,
-      "abs_5": 38.75,
+      "latest": 1294.25,
+      "latest_date": "2026-12-22",
+      "pct_1": -0.07720517274657501,
+      "pct_5": 4.332930270052393,
+      "abs_1": -1.0,
+      "abs_5": 53.75,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": 1,
+      "trend_sign": -1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/ZS=F",
@@ -278,12 +278,12 @@
       "name": "CBOT小麦期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 557.25,
-      "latest_date": "2026-12-21",
-      "pct_1": 1.2261580381471404,
-      "pct_5": 5.390070921985823,
-      "abs_1": 6.75,
-      "abs_5": 28.5,
+      "latest": 557.75,
+      "latest_date": "2026-12-22",
+      "pct_1": 0.04484304932734773,
+      "pct_5": -0.8884940026654853,
+      "abs_1": 0.25,
+      "abs_5": -5.0,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -322,24 +322,18 @@
       "name": "ICE棉花期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 89.43000030517578,
-      "latest_date": "2026-12-21",
-      "pct_1": -2.602918098009055,
-      "pct_5": -1.7144714751278323,
-      "abs_1": -2.3899993896484375,
-      "abs_5": -1.55999755859375,
+      "latest": 89.79000091552734,
+      "latest_date": "2026-12-22",
+      "pct_1": 0.2120562998236375,
+      "pct_5": -0.5317334057704626,
+      "abs_1": 0.19000244140625,
+      "abs_5": -0.4799957275390625,
       "breakout": false,
       "breakdown": false,
-      "level": "P2",
-      "severity": 2,
-      "trend_sign": -1,
-      "hits": [
-        {
-          "metric": "单周期涨跌",
-          "value": -2.602918098009055,
-          "level": "P2"
-        }
-      ],
+      "level": "NONE",
+      "severity": 0,
+      "trend_sign": 1,
+      "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/CT=F",
       "source_tier": "B",
@@ -350,17 +344,17 @@
       "name": "美元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 6.695899963378906,
-      "latest_date": "2026-12-21",
-      "pct_1": -0.13870177865972222,
-      "pct_5": 0.26654069252882717,
-      "abs_1": -0.00930023193359375,
-      "abs_5": 0.017799854278564453,
+      "latest": 6.706500053405762,
+      "latest_date": "2026-12-22",
+      "pct_1": 0.01938582078684359,
+      "pct_5": 0.42526981988064705,
+      "abs_1": 0.0012998580932617188,
+      "abs_5": 0.028399944305419922,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/CNY=X",
@@ -372,17 +366,17 @@
       "name": "欧元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 7.177599906921387,
-      "latest_date": "2026-12-21",
-      "pct_1": -0.24022509463166308,
-      "pct_5": -0.33839551662686596,
-      "abs_1": -0.017283916473388672,
-      "abs_5": -0.02437114715576172,
+      "latest": 7.167200088500977,
+      "latest_date": "2026-12-22",
+      "pct_1": 0.08768413468518421,
+      "pct_5": -0.09644260388915749,
+      "abs_1": 0.00627899169921875,
+      "abs_5": -0.006918907165527344,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/EURCNY=X",
@@ -529,7 +523,7 @@
           "source_url": "https://clinicaltrials.gov/study/NCT05306574",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-22T06:04:26.646207+08:00"
+          "fetched_at": "2026-12-22T11:28:11.335183+08:00"
         }
       ],
       "source_url": "https://clinicaltrials.gov/data-api/api",
@@ -642,7 +636,7 @@
       "level": "P2",
       "severity": 2,
       "trend_sign": 0,
-      "event_count": 3,
+      "event_count": 4,
       "events": [
         {
           "event_key": "usda_wasde:b04b04c24be06876",
@@ -679,6 +673,18 @@
           "polarity": 0,
           "level": "P2",
           "fetched_at": "2026-12-22T06:04:26.646207+08:00"
+        },
+        {
+          "event_key": "usda_wasde:d07f89942cd713cd",
+          "signal_id": "usda_wasde",
+          "signal_name": "USDA全球农产品供需报告",
+          "date": "2026-12-22",
+          "title": "USDA WASDE页面出现更新",
+          "summary": "需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。",
+          "source_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
+          "polarity": 0,
+          "level": "P2",
+          "fetched_at": "2026-12-22T11:28:11.335183+08:00"
         }
       ],
       "source_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
@@ -1353,46 +1359,6 @@
       "in_final20": false
     },
     {
-      "security_code": "600359",
-      "security_name": "新农开发",
-      "score": -1.5,
-      "positive": 0.0,
-      "negative": 1.5,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "cotton",
-          "signal_name": "ICE棉花期货",
-          "level": "P2",
-          "impact": -1.5,
-          "weight": 0.75,
-          "directness": "B",
-          "rationale": "国际棉价对棉花种植和加工形成景气映射。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "600540",
-      "security_name": "新赛股份",
-      "score": -1.5,
-      "positive": 0.0,
-      "negative": 1.5,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "cotton",
-          "signal_name": "ICE棉花期货",
-          "level": "P2",
-          "impact": -1.5,
-          "weight": 0.75,
-          "directness": "B",
-          "rationale": "国际棉价对棉花种植和加工形成景气映射。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
       "security_code": "002048",
       "security_name": "宁波华翔",
       "score": 1.5,
@@ -1491,46 +1457,6 @@
       "in_final20": false
     },
     {
-      "security_code": "601339",
-      "security_name": "百隆东方",
-      "score": 1.2,
-      "positive": 1.2,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "cotton",
-          "signal_name": "ICE棉花期货",
-          "level": "P2",
-          "impact": 1.2,
-          "weight": 0.6,
-          "directness": "B",
-          "rationale": "棉价上涨推高纺织原料成本，库存收益和提价能力可能抵消。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "002042",
-      "security_name": "华孚时尚",
-      "score": 1.2,
-      "positive": 1.2,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "cotton",
-          "signal_name": "ICE棉花期货",
-          "level": "P2",
-          "impact": 1.2,
-          "weight": 0.6,
-          "directness": "B",
-          "rationale": "棉价上涨推高纺织原料成本，库存收益和提价能力可能抵消。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
       "security_code": "600219",
       "security_name": "南山铝业",
       "score": -1.1,
@@ -1591,26 +1517,6 @@
       "in_final20": false
     },
     {
-      "security_code": "000726",
-      "security_name": "鲁泰A",
-      "score": 1.0,
-      "positive": 1.0,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "cotton",
-          "signal_name": "ICE棉花期货",
-          "level": "P2",
-          "impact": 1.0,
-          "weight": 0.5,
-          "directness": "B",
-          "rationale": "棉价上涨推高纺织原料成本，库存收益和提价能力可能抵消。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
       "security_code": "000876",
       "security_name": "新希望",
       "score": 0.0,
@@ -1626,26 +1532,6 @@
           "weight": 0.5,
           "directness": "B",
           "rationale": "WASDE月度重估全球粮食、油籽、糖和棉花供需。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "600251",
-      "security_name": "冠农股份",
-      "score": -0.9,
-      "positive": 0.0,
-      "negative": 0.9,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "cotton",
-          "signal_name": "ICE棉花期货",
-          "level": "P2",
-          "impact": -0.9,
-          "weight": 0.45,
-          "directness": "B",
-          "rationale": "国际棉价对棉花种植和加工形成景气映射。"
         }
       ],
       "in_final20": false
@@ -1878,6 +1764,11 @@
       "error": "bai00 absent from Baltic page"
     },
     {
+      "signal_id": "tsmc_revenue_yoy",
+      "provider": "tsmc",
+      "error": "GET failed after 4 attempts: https://investor.tsmc.com/english/monthly-revenue/2026: 403 Client Error: Forbidden for url: https://investor.tsmc.com/english/monthly-revenue/2026"
+    },
+    {
       "signal_id": "acea_bev_share",
       "provider": "acea",
       "error": "ACEA official pages did not expose a parseable passenger-registration release"
@@ -1895,7 +1786,7 @@
   ],
   "data_health": {
     "configured": 37,
-    "successful": 25,
-    "failed": 12
+    "successful": 24,
+    "failed": 13
   }
 }

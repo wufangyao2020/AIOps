@@ -1,11 +1,11 @@
-# A股海外产业信号雷达｜2026-12-22 06:04（北京时间）
+# A股海外产业信号雷达｜2026-12-22 11:28（北京时间）
 
 > 海外信号只负责提前发现变化，不直接生成买卖指令。必须再用公司公告、季度扣非利润、经营现金流或相对强弱交叉验证。
 
 ## 今日摘要
 
-- 触发P1：5条；P2：5条；P3：0条。
-- 数据源成功：25条；失败：12条。
+- 触发P1：5条；P2：4条；P3：0条。
+- 数据源成功：24条；失败：13条。
 - 最强信号：台积电月营收同比（P1）；全球半导体销售额同比（P1）；布伦特原油现货（P1）；费城半导体指数（P1）；荣昌生物海外临床状态（P1）。
 
 ## 触发信号
@@ -17,11 +17,10 @@
 |P1|布伦特原油现货|83.33|-1.13%|-17.79%|下行|FRED|
 |P1|费城半导体指数|10,125.62|-0.67%|13.95%|下行|Yahoo public chart endpoint|
 |P1|荣昌生物海外临床状态|1条事件|—|—|下行|A|
-|P2|CME铝期货|2,813.25|-3.95%|-3.18%|下行|Yahoo public chart endpoint|
+|P2|CME铝期货|2,796.75|-3.32%|-3.83%|下行|Yahoo public chart endpoint|
 |P2|欧洲纯电动车注册份额|23.40|3.08%|13.04%|上行|ACEA|
-|P2|ICE棉花期货|89.43|-2.60%|-1.71%|下行|Yahoo public chart endpoint|
 |P2|WTI原油现货|77.73|-1.84%|-7.70%|下行|FRED|
-|P2|USDA全球农产品供需报告|3条事件|—|—|待判定|A|
+|P2|USDA全球农产品供需报告|4条事件|—|—|待判定|A|
 
 ## A股优先复核
 
@@ -49,14 +48,14 @@
 |000807|云铝股份|-1.80|0.00|1.80|0.00|CME铝期货(P2/A)|否|
 |000933|神火股份|-1.80|0.00|1.80|0.00|CME铝期货(P2/A)|否|
 |601600|中国铝业|-1.60|0.00|1.60|0.00|CME铝期货(P2/A)|否|
-|600359|新农开发|-1.50|0.00|1.50|0.00|ICE棉花期货(P2/B)|否|
-|600540|新赛股份|-1.50|0.00|1.50|0.00|ICE棉花期货(P2/B)|否|
 |002048|宁波华翔|1.50|1.50|0.00|0.00|欧洲纯电动车注册份额(P2/A)|是|
 |603997|继峰股份|1.30|1.30|0.00|0.00|欧洲纯电动车注册份额(P2/A)|否|
 |600699|均胜电子|1.30|1.30|0.00|0.00|欧洲纯电动车注册份额(P2/A)|否|
 |300693|盛弘股份|1.26|1.80|0.54|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P1/C)|否|
-|601339|百隆东方|1.20|1.20|0.00|0.00|ICE棉花期货(P2/B)|否|
-|002042|华孚时尚|1.20|1.20|0.00|0.00|ICE棉花期货(P2/B)|否|
+|600219|南山铝业|-1.10|0.00|1.10|0.00|CME铝期货(P2/B)|否|
+|002311|海大集团|0.00|0.00|0.00|1.10|USDA全球农产品供需报告(P2/B)|否|
+|600028|中国石化|-1.05|0.00|1.05|0.00|布伦特原油现货(P1/B)|否|
+|000876|新希望|0.00|0.00|0.00|1.00|USDA全球农产品供需报告(P2/B)|否|
 
 ## 最终20只的海外敏感度
 
@@ -97,6 +96,9 @@
 - **USDA全球农产品供需报告｜2026-12-22｜待判定**：USDA WASDE页面出现更新  
   需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
   来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
+- **USDA全球农产品供需报告｜2026-12-22｜待判定**：USDA WASDE页面出现更新  
+  需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
+  来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
 
 ## 数据健康
 
@@ -109,6 +111,7 @@
 - `blpg`：blpg absent from Baltic page
 - `fbx`：fbx absent from Baltic page
 - `bai00`：bai00 absent from Baltic page
+- `tsmc_revenue_yoy`：GET failed after 4 attempts: https://investor.tsmc.com/english/monthly-revenue/2026: 403 Client Error: Forbidden for url: https://investor.tsmc.com/english/monthly-revenue/2026
 - `acea_bev_share`：ACEA official pages did not expose a parseable passenger-registration release
 - `sec_abbvie`：GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=&owner=exclude&count=40&output=atom
 - `sec_hyperscalers`：GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=&owner=exclude&count=40&output=atom

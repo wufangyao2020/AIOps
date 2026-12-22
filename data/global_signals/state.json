@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T06:04:26.646207+08:00",
+  "updated_at": "2026-12-22T11:28:11.335183+08:00",
   "event_state": {
     "ctg_rongchang": {
       "NCT07462143": {
@@ -45,6 +45,6 @@
     }
   },
   "page_state": {
-    "usda_wasde": "8fc23ed762ba00855554f894912fa3b4c47ad66cfd40234c6ed7c13ca863dcd7"
+    "usda_wasde": "d07f89942cd713cdf79b966086d81fd865b2bbb258042f559027037b8ccae91a"
   }
 }
