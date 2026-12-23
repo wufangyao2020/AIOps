@@ -1,63 +1,63 @@
-# A股海外产业信号雷达｜2026-12-23 10:48（北京时间）
+# A股海外产业信号雷达｜2026-12-24 03:57（北京时间）
 
 > 海外信号只负责提前发现变化，不直接生成买卖指令。必须再用公司公告、季度扣非利润、经营现金流或相对强弱交叉验证。
 
 ## 今日摘要
 
-- 触发P1：6条；P2：5条；P3：0条。
+- 触发P1：5条；P2：6条；P3：0条。
 - 数据源成功：25条；失败：12条。
-- 最强信号：台积电月营收同比（P1）；CME铝期货（P1）；全球半导体销售额同比（P1）；布伦特原油现货（P1）；荣昌生物海外临床状态（P1）。
+- 最强信号：台积电月营收同比（P1）；CME铝期货（P1）；全球半导体销售额同比（P1）；荣昌生物海外临床状态（P1）；美国电池与电动车贸易政策（P1）。
 
 ## 触发信号
 
 |级别|信号|最新值/事件|单周期|五周期|方向|来源|
 |---|---|---:|---:|---:|---|---|
 |P1|台积电月营收同比|63.50|6.37%|-6.48%|上行|TSMC investor relations|
-|P1|CME铝期货|2,737.25|-4.05%|-5.60%|下行|Yahoo public chart endpoint|
+|P1|CME铝期货|2,674.00|-6.27%|-7.78%|下行|Yahoo public chart endpoint|
 |P1|全球半导体销售额同比|149.90|2.11%|3.88%|上行|Semiconductor Industry Association|
-|P1|布伦特原油现货|83.33|-1.13%|-17.79%|下行|FRED|
 |P1|荣昌生物海外临床状态|1条事件|—|—|下行|A|
 |P1|美国电池与电动车贸易政策|1条事件|—|—|待判定|A|
-|P2|费城半导体指数|9,662.63|-4.57%|9.30%|下行|Yahoo public chart endpoint|
+|P2|Henry Hub天然气现货|2.70|-9.70%|-17.93%|下行|FRED|
 |P2|欧洲纯电动车注册份额|24.20|3.42%|16.91%|上行|ACEA|
-|P2|WTI原油现货|77.73|-1.84%|-7.70%|下行|FRED|
-|P2|欧元兑人民币|7.14|-0.47%|-0.91%|下行|Yahoo public chart endpoint|
+|P2|WTI原油现货|86.64|2.57%|11.46%|上行|FRED|
+|P2|布伦特原油现货|93.05|1.13%|11.66%|上行|FRED|
 |P2|USDA全球农产品供需报告|5条事件|—|—|待判定|A|
+|P2|美国HFC/制冷剂政策|1条事件|—|—|待判定|A|
 
 ## A股优先复核
 
 |代码|公司|方向分|正向|负向|待判定|主要触发|最终20|
 |---|---|---:|---:|---:|---:|---|---|
-|300308|中际旭创|4.80|6.00|1.20|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
-|300502|新易盛|4.80|6.00|1.20|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
-|600938|中国海油|-4.60|0.00|4.60|0.00|布伦特原油现货(P1/A)；WTI原油现货(P2/B)|否|
-|300476|胜宏科技|4.32|5.40|1.08|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
-|002463|沪电股份|4.32|5.40|1.08|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
-|601138|工业富联|3.84|4.80|0.96|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)；费城半导体指数(P2/C)|否|
-|601857|中国石油|-3.65|0.00|3.65|0.00|布伦特原油现货(P1/A)；WTI原油现货(P2/B)|否|
-|688008|澜起科技|3.60|4.50|0.90|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
-|002916|深南电路|3.60|4.50|0.90|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
-|603986|兆易创新|3.12|3.90|0.78|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
-|301308|江波龙|3.12|3.90|0.78|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
+|300308|中际旭创|6.00|6.00|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)|否|
+|300502|新易盛|6.00|6.00|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)|否|
+|300476|胜宏科技|5.40|5.40|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)|否|
+|002463|沪电股份|5.40|5.40|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)|否|
+|601138|工业富联|4.80|4.80|0.00|0.00|台积电月营收同比(P1/A)；全球半导体销售额同比(P1/A)|否|
+|688008|澜起科技|4.50|4.50|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
+|002916|深南电路|4.50|4.50|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
+|603986|兆易创新|3.90|3.90|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
+|301308|江波龙|3.90|3.90|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
+|688012|中微公司|3.30|3.30|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
+|002371|北方华创|3.30|3.30|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
 |000612|焦作万方|-3.00|0.00|3.00|0.00|CME铝期货(P1/A)|是|
 |688331|荣昌生物|-3.00|0.00|3.00|0.00|荣昌生物海外临床状态(P1/A)|是|
-|600256|广汇能源|-2.95|0.00|2.95|0.00|布伦特原油现货(P1/B)；WTI原油现货(P2/B)|否|
+|600938|中国海油|2.90|3.60|0.70|0.00|布伦特原油现货(P2/A)；WTI原油现货(P2/B)；Henry Hub天然气现货(P2/B)|否|
+|601857|中国石油|2.90|2.90|0.00|0.00|布伦特原油现货(P2/A)；WTI原油现货(P2/B)|否|
 |000807|云铝股份|-2.70|0.00|2.70|0.00|CME铝期货(P1/A)|否|
 |000933|神火股份|-2.70|0.00|2.70|0.00|CME铝期货(P1/A)|否|
-|688012|中微公司|2.64|3.30|0.66|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
-|002371|北方华创|2.64|3.30|0.66|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
 |601600|中国铝业|-2.40|0.00|2.40|0.00|CME铝期货(P1/A)|否|
 |002805|丰元股份|0.00|0.00|0.00|2.25|美国电池与电动车贸易政策(P1/B)|是|
-|601111|中国国航|2.10|2.10|0.00|0.00|布伦特原油现货(P1/C)|否|
-|600115|中国东航|2.10|2.10|0.00|0.00|布伦特原油现货(P1/C)|否|
-|600029|南方航空|2.10|2.10|0.00|0.00|布伦特原油现货(P1/A)|否|
+|605020|永和股份|0.00|0.00|0.00|2.00|美国HFC/制冷剂政策(P2/A)|是|
 |300750|宁德时代|0.00|0.00|0.00|1.95|美国电池与电动车贸易政策(P1/B)|否|
+|600160|巨化股份|0.00|0.00|0.00|1.80|美国HFC/制冷剂政策(P2/A)|否|
+|300693|盛弘股份|1.80|1.80|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
 |002074|国轩高科|0.00|0.00|0.00|1.80|美国电池与电动车贸易政策(P1/B)|否|
+|603379|三美股份|0.00|0.00|0.00|1.70|美国HFC/制冷剂政策(P2/A)|否|
 |600219|南山铝业|-1.65|0.00|1.65|0.00|CME铝期货(P1/B)|否|
 |300014|亿纬锂能|0.00|0.00|0.00|1.65|美国电池与电动车贸易政策(P1/B)|否|
+|002048|宁波华翔|1.50|1.50|0.00|0.00|欧洲纯电动车注册份额(P2/A)|是|
 |002709|天赐材料|0.00|0.00|0.00|1.50|美国电池与电动车贸易政策(P1/B)|否|
-|300693|盛弘股份|1.44|1.80|0.36|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)；费城半导体指数(P2/C)|否|
-|600699|均胜电子|1.30|1.30|0.00|0.00|欧洲纯电动车注册份额(P2/A)|否|
+|601111|中国国航|-1.40|0.00|1.40|0.00|布伦特原油现货(P2/C)|否|
 
 ## 最终20只的海外敏感度
 
@@ -86,15 +86,12 @@
 
 ## 新事件
 
-- **荣昌生物海外临床状态｜2026-12-23｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
+- **荣昌生物海外临床状态｜2026-12-24｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
   持续性负面状态；在状态恢复或替代试验明确前维持风险提示。  
   来源：https://clinicaltrials.gov/study/NCT05306574
 - **美国电池与电动车贸易政策｜2026-12-22｜待判定**：DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction  
   The Bureau of Industry and Security (BIS) is publishing this correction to the temporary final rule "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials" (DPAS Rule) to clarify the black mass items covered under that rule and to add definitions for lithium-ion battery scrap and end- of-life lithium-ion battery. Specifically, BIS is amending t  
   来源：https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and
-- **USDA全球农产品供需报告｜2026-12-15｜待判定**：USDA WASDE页面出现更新  
-  需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
-  来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
 - **USDA全球农产品供需报告｜2026-12-19｜待判定**：USDA WASDE页面出现更新  
   需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
   来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
@@ -107,6 +104,12 @@
 - **USDA全球农产品供需报告｜2026-12-23｜待判定**：USDA WASDE页面出现更新  
   需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
   来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
+- **USDA全球农产品供需报告｜2026-12-24｜待判定**：USDA WASDE页面出现更新  
+  需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
+  来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
+- **美国HFC/制冷剂政策｜2026-12-23｜待判定**：Trichloroethylene (TCE); Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extensions  
+  The Environmental Protection Agency (EPA or Agency) is finalizing a rule to extend certain compliance dates applicable to certain entities subject to the regulation of trichloroethylene (TCE) under the Toxic Substances Control Act (TSCA) until December 31, 2027, including for certain chemical processors in meeting the prohibition compliance deadline for the processing of TCE, industrial and commer  
+  来源：https://www.federalregister.gov/documents/2026/12/23/2026-26112/trichloroethylene-tce-regulation-under-the-toxic-substances-control-act-tsca-compliance-date
 
 ## 数据健康
 
