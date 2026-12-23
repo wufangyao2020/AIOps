@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:25:03.874763+08:00",
+  "generated_at": "2026-12-23T10:48:48.719407+08:00",
   "run_slot": "am",
   "catalog_version": "1.0.0",
   "signal_results": {
@@ -118,17 +118,17 @@
       "name": "美国10年期国债收益率",
       "group": "rates",
       "type": "numeric",
-      "latest": 4.98,
-      "latest_date": "2026-12-18",
-      "pct_1": -0.2004008016032066,
-      "pct_5": 2.0491803278688714,
-      "abs_1": -0.009999999999999787,
-      "abs_5": 0.10000000000000053,
+      "latest": 5.02,
+      "latest_date": "2026-12-21",
+      "pct_1": 0.8032128514056103,
+      "pct_5": 3.2921810699588328,
+      "abs_1": 0.03999999999999915,
+      "abs_5": 0.15999999999999925,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "FRED",
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
@@ -140,12 +140,12 @@
       "name": "COMEX铜期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 5.46999979019165,
-      "latest_date": "2026-12-22",
-      "pct_1": 0.9970439793364649,
-      "pct_5": 4.319625201554289,
-      "abs_1": 0.053999900817871094,
-      "abs_5": 0.2264995574951172,
+      "latest": 5.480500221252441,
+      "latest_date": "2026-12-23",
+      "pct_1": 1.7073397788275546,
+      "pct_5": 4.940170059902993,
+      "abs_1": 0.09200000762939453,
+      "abs_5": 0.25800037384033203,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -162,12 +162,12 @@
       "name": "CME铝期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 2737.75,
-      "latest_date": "2026-12-22",
-      "pct_1": -5.358223144067065,
-      "pct_5": -5.854539202200826,
-      "abs_1": -155.0,
-      "abs_5": -170.25,
+      "latest": 2737.25,
+      "latest_date": "2026-12-23",
+      "pct_1": -4.048724914556134,
+      "pct_5": -5.5957923779962115,
+      "abs_1": -115.5,
+      "abs_5": -162.25,
       "breakout": false,
       "breakdown": true,
       "level": "P1",
@@ -176,12 +176,12 @@
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": -5.358223144067065,
+          "value": -4.048724914556134,
           "level": "P1"
         },
         {
           "metric": "60周期新低",
-          "value": 2737.75,
+          "value": 2737.25,
           "level": "P2"
         }
       ],
@@ -195,17 +195,17 @@
       "name": "COMEX黄金期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 3608.10009765625,
-      "latest_date": "2026-12-22",
-      "pct_1": -0.7645921349369367,
-      "pct_5": -3.4777024853215877,
-      "abs_1": -27.7998046875,
-      "abs_5": -130.0,
+      "latest": 3624.800048828125,
+      "latest_date": "2026-12-23",
+      "pct_1": 0.4851273740227091,
+      "pct_5": -0.3847422175480286,
+      "abs_1": 17.5,
+      "abs_5": -14.0,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/GC=F",
@@ -217,17 +217,17 @@
       "name": "COMEX白银期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 41.42499923706055,
-      "latest_date": "2026-12-22",
-      "pct_1": -1.1926058654713412,
-      "pct_5": -3.5236864734252693,
-      "abs_1": -0.5,
-      "abs_5": -1.51300048828125,
+      "latest": 41.84000015258789,
+      "latest_date": "2026-12-23",
+      "pct_1": 2.1060569034735632,
+      "pct_5": 1.1092038085945832,
+      "abs_1": 0.8629989624023438,
+      "abs_5": 0.4589996337890625,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/SI=F",
@@ -239,17 +239,17 @@
       "name": "CBOT玉米期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 443.25,
-      "latest_date": "2026-12-22",
-      "pct_1": -1.2256267409470722,
-      "pct_5": -0.11267605633802358,
-      "abs_1": -5.5,
-      "abs_5": -0.5,
+      "latest": 443.0,
+      "latest_date": "2026-12-23",
+      "pct_1": 0.056465273856587395,
+      "pct_5": 1.1993146773272345,
+      "abs_1": 0.25,
+      "abs_5": 5.25,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/ZC=F",
@@ -261,17 +261,17 @@
       "name": "CBOT大豆期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 1265.75,
-      "latest_date": "2026-12-22",
-      "pct_1": -2.277552596023935,
-      "pct_5": 2.0354695687222923,
-      "abs_1": -29.5,
-      "abs_5": 25.25,
+      "latest": 1274.25,
+      "latest_date": "2026-12-23",
+      "pct_1": 0.5325443786982298,
+      "pct_5": 2.596618357487923,
+      "abs_1": 6.75,
+      "abs_5": 32.25,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/ZS=F",
@@ -284,16 +284,16 @@
       "group": "agriculture",
       "type": "numeric",
       "latest": 548.75,
-      "latest_date": "2026-12-22",
-      "pct_1": -1.5695067264574036,
-      "pct_5": -2.4877832074633455,
-      "abs_1": -8.75,
-      "abs_5": -14.0,
+      "latest_date": "2026-12-23",
+      "pct_1": 0.22831050228311334,
+      "pct_5": 0.4576659038901587,
+      "abs_1": 1.25,
+      "abs_5": 2.5,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/ZW=F",
@@ -327,12 +327,12 @@
       "name": "ICE棉花期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 90.0999984741211,
-      "latest_date": "2026-12-22",
-      "pct_1": 0.5580357237890077,
-      "pct_5": -0.18832189572078883,
-      "abs_1": 0.5,
-      "abs_5": -0.1699981689453125,
+      "latest": 90.5199966430664,
+      "latest_date": "2026-12-23",
+      "pct_1": 0.4661466992876173,
+      "pct_5": 1.2754524778247678,
+      "abs_1": 0.4199981689453125,
+      "abs_5": 1.1399993896484375,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -349,17 +349,17 @@
       "name": "美元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 6.705999851226807,
-      "latest_date": "2026-12-22",
-      "pct_1": 0.011925906624909999,
-      "pct_5": 0.41777963298941234,
-      "abs_1": 0.0007996559143066406,
-      "abs_5": 0.027899742126464844,
+      "latest": 6.703700065612793,
+      "latest_date": "2026-12-23",
+      "pct_1": -0.022372631032785417,
+      "pct_5": 0.0492536271442745,
+      "abs_1": -0.0015001296997070312,
+      "abs_5": 0.003300189971923828,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": 1,
+      "trend_sign": -1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/CNY=X",
@@ -371,18 +371,24 @@
       "name": "欧元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 7.17609977722168,
-      "latest_date": "2026-12-22",
-      "pct_1": 0.21196547503785634,
-      "pct_5": 0.02761010176124401,
-      "abs_1": 0.015178680419921875,
-      "abs_5": 0.0019807815551757812,
+      "latest": 7.143799781799316,
+      "latest_date": "2026-12-23",
+      "pct_1": -0.4713542557640449,
+      "pct_5": -0.9054193135306865,
+      "abs_1": -0.03383207321166992,
+      "abs_5": -0.06527233123779297,
       "breakout": false,
-      "breakdown": false,
-      "level": "NONE",
-      "severity": 0,
-      "trend_sign": 1,
-      "hits": [],
+      "breakdown": true,
+      "level": "P2",
+      "severity": 2,
+      "trend_sign": -1,
+      "hits": [
+        {
+          "metric": "60周期新低",
+          "value": 7.143799781799316,
+          "level": "P2"
+        }
+      ],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/EURCNY=X",
       "source_tier": "B",
@@ -393,26 +399,26 @@
       "name": "费城半导体指数",
       "group": "semiconductor",
       "type": "numeric",
-      "latest": 9608.8896484375,
+      "latest": 9662.634765625,
       "latest_date": "2026-12-22",
-      "pct_1": -5.103198251264507,
-      "pct_5": 8.695505202789766,
-      "abs_1": -516.73046875,
-      "abs_5": 768.69921875,
+      "pct_1": -4.572414787481671,
+      "pct_5": 9.303468544925607,
+      "abs_1": -462.9853515625,
+      "abs_5": 822.4443359375,
       "breakout": false,
       "breakdown": false,
-      "level": "P1",
-      "severity": 3,
+      "level": "P2",
+      "severity": 2,
       "trend_sign": -1,
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": -5.103198251264507,
-          "level": "P1"
+          "value": -4.572414787481671,
+          "level": "P2"
         },
         {
           "metric": "五周期涨跌",
-          "value": 8.695505202789766,
+          "value": 9.303468544925607,
           "level": "P2"
         }
       ],
@@ -533,7 +539,7 @@
           "source_url": "https://clinicaltrials.gov/study/NCT05306574",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-23T04:25:03.874763+08:00"
+          "fetched_at": "2026-12-23T10:48:48.719407+08:00"
         }
       ],
       "source_url": "https://clinicaltrials.gov/data-api/api",
@@ -626,7 +632,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
           "polarity": 0,
           "level": "P1",
-          "fetched_at": "2026-12-23T04:25:03.874763+08:00"
+          "fetched_at": "2026-12-23T10:48:48.719407+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
@@ -655,11 +661,11 @@
       "group": "agriculture",
       "type": "event",
       "latest": null,
-      "latest_date": "2026-12-22",
+      "latest_date": "2026-12-23",
       "level": "P2",
       "severity": 2,
       "trend_sign": 0,
-      "event_count": 4,
+      "event_count": 5,
       "events": [
         {
           "event_key": "usda_wasde:b04b04c24be06876",
@@ -708,6 +714,18 @@
           "polarity": 0,
           "level": "P2",
           "fetched_at": "2026-12-22T11:28:11.335183+08:00"
+        },
+        {
+          "event_key": "usda_wasde:cad5973196a28bf6",
+          "signal_id": "usda_wasde",
+          "signal_name": "USDA全球农产品供需报告",
+          "date": "2026-12-23",
+          "title": "USDA WASDE页面出现更新",
+          "summary": "需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。",
+          "source_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
+          "polarity": 0,
+          "level": "P2",
+          "fetched_at": "2026-12-23T10:48:48.719407+08:00"
         }
       ],
       "source_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
@@ -716,6 +734,82 @@
     }
   },
   "stock_results": [
+    {
+      "security_code": "300308",
+      "security_name": "中际旭创",
+      "score": 4.8,
+      "positive": 6.0,
+      "negative": 1.2,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "tsmc_revenue_yoy",
+          "signal_name": "台积电月营收同比",
+          "level": "P1",
+          "impact": 3.0,
+          "weight": 1.0,
+          "directness": "A",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sia_sales_yoy",
+          "signal_name": "全球半导体销售额同比",
+          "level": "P1",
+          "impact": 3.0,
+          "weight": 1.0,
+          "directness": "A",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sox",
+          "signal_name": "费城半导体指数",
+          "level": "P2",
+          "impact": -1.2,
+          "weight": 0.6,
+          "directness": "C",
+          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "300502",
+      "security_name": "新易盛",
+      "score": 4.8,
+      "positive": 6.0,
+      "negative": 1.2,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "tsmc_revenue_yoy",
+          "signal_name": "台积电月营收同比",
+          "level": "P1",
+          "impact": 3.0,
+          "weight": 1.0,
+          "directness": "A",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sia_sales_yoy",
+          "signal_name": "全球半导体销售额同比",
+          "level": "P1",
+          "impact": 3.0,
+          "weight": 1.0,
+          "directness": "A",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sox",
+          "signal_name": "费城半导体指数",
+          "level": "P2",
+          "impact": -1.2,
+          "weight": 0.6,
+          "directness": "C",
+          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
+        }
+      ],
+      "in_final20": false
+    },
     {
       "security_code": "600938",
       "security_name": "中国海油",
@@ -746,87 +840,11 @@
       "in_final20": false
     },
     {
-      "security_code": "300308",
-      "security_name": "中际旭创",
-      "score": 4.2,
-      "positive": 6.0,
-      "negative": 1.7999999999999998,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "tsmc_revenue_yoy",
-          "signal_name": "台积电月营收同比",
-          "level": "P1",
-          "impact": 3.0,
-          "weight": 1.0,
-          "directness": "A",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sia_sales_yoy",
-          "signal_name": "全球半导体销售额同比",
-          "level": "P1",
-          "impact": 3.0,
-          "weight": 1.0,
-          "directness": "A",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sox",
-          "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -1.8,
-          "weight": 0.6,
-          "directness": "C",
-          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "300502",
-      "security_name": "新易盛",
-      "score": 4.2,
-      "positive": 6.0,
-      "negative": 1.7999999999999998,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "tsmc_revenue_yoy",
-          "signal_name": "台积电月营收同比",
-          "level": "P1",
-          "impact": 3.0,
-          "weight": 1.0,
-          "directness": "A",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sia_sales_yoy",
-          "signal_name": "全球半导体销售额同比",
-          "level": "P1",
-          "impact": 3.0,
-          "weight": 1.0,
-          "directness": "A",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sox",
-          "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -1.8,
-          "weight": 0.6,
-          "directness": "C",
-          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
       "security_code": "300476",
       "security_name": "胜宏科技",
-      "score": 3.7800000000000002,
+      "score": 4.32,
       "positive": 5.4,
-      "negative": 1.62,
+      "negative": 1.08,
       "mixed": 0.0,
       "signals": [
         {
@@ -850,8 +868,8 @@
         {
           "signal_id": "sox",
           "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -1.62,
+          "level": "P2",
+          "impact": -1.08,
           "weight": 0.54,
           "directness": "C",
           "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
@@ -862,9 +880,9 @@
     {
       "security_code": "002463",
       "security_name": "沪电股份",
-      "score": 3.7800000000000002,
+      "score": 4.32,
       "positive": 5.4,
-      "negative": 1.62,
+      "negative": 1.08,
       "mixed": 0.0,
       "signals": [
         {
@@ -888,9 +906,47 @@
         {
           "signal_id": "sox",
           "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -1.62,
+          "level": "P2",
+          "impact": -1.08,
           "weight": 0.54,
+          "directness": "C",
+          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "601138",
+      "security_name": "工业富联",
+      "score": 3.8400000000000007,
+      "positive": 4.800000000000001,
+      "negative": 0.96,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "tsmc_revenue_yoy",
+          "signal_name": "台积电月营收同比",
+          "level": "P1",
+          "impact": 2.4,
+          "weight": 0.8,
+          "directness": "A",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sia_sales_yoy",
+          "signal_name": "全球半导体销售额同比",
+          "level": "P1",
+          "impact": 2.4,
+          "weight": 0.8,
+          "directness": "A",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sox",
+          "signal_name": "费城半导体指数",
+          "level": "P2",
+          "impact": -0.96,
+          "weight": 0.48,
           "directness": "C",
           "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
         }
@@ -927,49 +983,11 @@
       "in_final20": false
     },
     {
-      "security_code": "601138",
-      "security_name": "工业富联",
-      "score": 3.3600000000000008,
-      "positive": 4.800000000000001,
-      "negative": 1.44,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "tsmc_revenue_yoy",
-          "signal_name": "台积电月营收同比",
-          "level": "P1",
-          "impact": 2.4,
-          "weight": 0.8,
-          "directness": "A",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sia_sales_yoy",
-          "signal_name": "全球半导体销售额同比",
-          "level": "P1",
-          "impact": 2.4,
-          "weight": 0.8,
-          "directness": "A",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sox",
-          "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -1.44,
-          "weight": 0.48,
-          "directness": "C",
-          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
       "security_code": "688008",
       "security_name": "澜起科技",
-      "score": 3.1500000000000004,
+      "score": 3.6,
       "positive": 4.5,
-      "negative": 1.3499999999999999,
+      "negative": 0.8999999999999999,
       "mixed": 0.0,
       "signals": [
         {
@@ -993,8 +1011,8 @@
         {
           "signal_id": "sox",
           "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -1.35,
+          "level": "P2",
+          "impact": -0.9,
           "weight": 0.44999999999999996,
           "directness": "C",
           "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
@@ -1005,9 +1023,9 @@
     {
       "security_code": "002916",
       "security_name": "深南电路",
-      "score": 3.1500000000000004,
+      "score": 3.6,
       "positive": 4.5,
-      "negative": 1.3499999999999999,
+      "negative": 0.8999999999999999,
       "mixed": 0.0,
       "signals": [
         {
@@ -1031,9 +1049,85 @@
         {
           "signal_id": "sox",
           "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -1.35,
+          "level": "P2",
+          "impact": -0.9,
           "weight": 0.44999999999999996,
+          "directness": "C",
+          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "603986",
+      "security_name": "兆易创新",
+      "score": 3.12,
+      "positive": 3.9000000000000004,
+      "negative": 0.78,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "tsmc_revenue_yoy",
+          "signal_name": "台积电月营收同比",
+          "level": "P1",
+          "impact": 1.95,
+          "weight": 0.65,
+          "directness": "B",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sia_sales_yoy",
+          "signal_name": "全球半导体销售额同比",
+          "level": "P1",
+          "impact": 1.95,
+          "weight": 0.65,
+          "directness": "B",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sox",
+          "signal_name": "费城半导体指数",
+          "level": "P2",
+          "impact": -0.78,
+          "weight": 0.39,
+          "directness": "C",
+          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "301308",
+      "security_name": "江波龙",
+      "score": 3.12,
+      "positive": 3.9000000000000004,
+      "negative": 0.78,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "tsmc_revenue_yoy",
+          "signal_name": "台积电月营收同比",
+          "level": "P1",
+          "impact": 1.95,
+          "weight": 0.65,
+          "directness": "B",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sia_sales_yoy",
+          "signal_name": "全球半导体销售额同比",
+          "level": "P1",
+          "impact": 1.95,
+          "weight": 0.65,
+          "directness": "B",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sox",
+          "signal_name": "费城半导体指数",
+          "level": "P2",
+          "impact": -0.78,
+          "weight": 0.39,
           "directness": "C",
           "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
         }
@@ -1110,82 +1204,6 @@
       "in_final20": false
     },
     {
-      "security_code": "603986",
-      "security_name": "兆易创新",
-      "score": 2.7300000000000004,
-      "positive": 3.9000000000000004,
-      "negative": 1.17,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "tsmc_revenue_yoy",
-          "signal_name": "台积电月营收同比",
-          "level": "P1",
-          "impact": 1.95,
-          "weight": 0.65,
-          "directness": "B",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sia_sales_yoy",
-          "signal_name": "全球半导体销售额同比",
-          "level": "P1",
-          "impact": 1.95,
-          "weight": 0.65,
-          "directness": "B",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sox",
-          "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -1.17,
-          "weight": 0.39,
-          "directness": "C",
-          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "301308",
-      "security_name": "江波龙",
-      "score": 2.7300000000000004,
-      "positive": 3.9000000000000004,
-      "negative": 1.17,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "tsmc_revenue_yoy",
-          "signal_name": "台积电月营收同比",
-          "level": "P1",
-          "impact": 1.95,
-          "weight": 0.65,
-          "directness": "B",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sia_sales_yoy",
-          "signal_name": "全球半导体销售额同比",
-          "level": "P1",
-          "impact": 1.95,
-          "weight": 0.65,
-          "directness": "B",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sox",
-          "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -1.17,
-          "weight": 0.39,
-          "directness": "C",
-          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
       "security_code": "000807",
       "security_name": "云铝股份",
       "score": -2.7,
@@ -1226,6 +1244,82 @@
       "in_final20": false
     },
     {
+      "security_code": "688012",
+      "security_name": "中微公司",
+      "score": 2.64,
+      "positive": 3.3000000000000003,
+      "negative": 0.66,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "tsmc_revenue_yoy",
+          "signal_name": "台积电月营收同比",
+          "level": "P1",
+          "impact": 1.65,
+          "weight": 0.55,
+          "directness": "B",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sia_sales_yoy",
+          "signal_name": "全球半导体销售额同比",
+          "level": "P1",
+          "impact": 1.65,
+          "weight": 0.55,
+          "directness": "B",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sox",
+          "signal_name": "费城半导体指数",
+          "level": "P2",
+          "impact": -0.66,
+          "weight": 0.33,
+          "directness": "C",
+          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "002371",
+      "security_name": "北方华创",
+      "score": 2.64,
+      "positive": 3.3000000000000003,
+      "negative": 0.66,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "tsmc_revenue_yoy",
+          "signal_name": "台积电月营收同比",
+          "level": "P1",
+          "impact": 1.65,
+          "weight": 0.55,
+          "directness": "B",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sia_sales_yoy",
+          "signal_name": "全球半导体销售额同比",
+          "level": "P1",
+          "impact": 1.65,
+          "weight": 0.55,
+          "directness": "B",
+          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
+        },
+        {
+          "signal_id": "sox",
+          "signal_name": "费城半导体指数",
+          "level": "P2",
+          "impact": -0.66,
+          "weight": 0.33,
+          "directness": "C",
+          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
       "security_code": "601600",
       "security_name": "中国铝业",
       "score": -2.4000000000000004,
@@ -1241,82 +1335,6 @@
           "weight": 0.8,
           "directness": "A",
           "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "688012",
-      "security_name": "中微公司",
-      "score": 2.3100000000000005,
-      "positive": 3.3000000000000003,
-      "negative": 0.99,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "tsmc_revenue_yoy",
-          "signal_name": "台积电月营收同比",
-          "level": "P1",
-          "impact": 1.65,
-          "weight": 0.55,
-          "directness": "B",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sia_sales_yoy",
-          "signal_name": "全球半导体销售额同比",
-          "level": "P1",
-          "impact": 1.65,
-          "weight": 0.55,
-          "directness": "B",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sox",
-          "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -0.99,
-          "weight": 0.33,
-          "directness": "C",
-          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "002371",
-      "security_name": "北方华创",
-      "score": 2.3100000000000005,
-      "positive": 3.3000000000000003,
-      "negative": 0.99,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "tsmc_revenue_yoy",
-          "signal_name": "台积电月营收同比",
-          "level": "P1",
-          "impact": 1.65,
-          "weight": 0.55,
-          "directness": "B",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sia_sales_yoy",
-          "signal_name": "全球半导体销售额同比",
-          "level": "P1",
-          "impact": 1.65,
-          "weight": 0.55,
-          "directness": "B",
-          "rationale": "全球芯片/HPC需求先行指标，仍需结合具体产品结构。"
-        },
-        {
-          "signal_id": "sox",
-          "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -0.99,
-          "weight": 0.33,
-          "directness": "C",
-          "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
         }
       ],
       "in_final20": false
@@ -1482,26 +1500,6 @@
       "in_final20": false
     },
     {
-      "security_code": "002048",
-      "security_name": "宁波华翔",
-      "score": 1.5,
-      "positive": 1.5,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "acea_bev_share",
-          "signal_name": "欧洲纯电动车注册份额",
-          "level": "P2",
-          "impact": 1.5,
-          "weight": 0.75,
-          "directness": "A",
-          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
-        }
-      ],
-      "in_final20": true
-    },
-    {
       "security_code": "002709",
       "security_name": "天赐材料",
       "score": 0.0,
@@ -1522,51 +1520,11 @@
       "in_final20": false
     },
     {
-      "security_code": "603997",
-      "security_name": "继峰股份",
-      "score": 1.3,
-      "positive": 1.3,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "acea_bev_share",
-          "signal_name": "欧洲纯电动车注册份额",
-          "level": "P2",
-          "impact": 1.3,
-          "weight": 0.65,
-          "directness": "A",
-          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "600699",
-      "security_name": "均胜电子",
-      "score": 1.3,
-      "positive": 1.3,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "acea_bev_share",
-          "signal_name": "欧洲纯电动车注册份额",
-          "level": "P2",
-          "impact": 1.3,
-          "weight": 0.65,
-          "directness": "A",
-          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
       "security_code": "300693",
       "security_name": "盛弘股份",
-      "score": 1.2599999999999998,
+      "score": 1.44,
       "positive": 1.7999999999999998,
-      "negative": 0.54,
+      "negative": 0.36,
       "mixed": 0.0,
       "signals": [
         {
@@ -1590,11 +1548,31 @@
         {
           "signal_id": "sox",
           "signal_name": "费城半导体指数",
-          "level": "P1",
-          "impact": -0.54,
+          "level": "P2",
+          "impact": -0.36,
           "weight": 0.18,
           "directness": "C",
           "rationale": "费城半导体指数只作海外风险偏好与价格确认。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "600699",
+      "security_name": "均胜电子",
+      "score": 1.3,
+      "positive": 1.3,
+      "negative": 0.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "acea_bev_share",
+          "signal_name": "欧洲纯电动车注册份额",
+          "level": "P2",
+          "impact": 1.3,
+          "weight": 0.65,
+          "directness": "A",
+          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
         }
       ],
       "in_final20": false
@@ -1655,26 +1633,6 @@
           "weight": 0.5,
           "directness": "B",
           "rationale": "WASDE月度重估全球粮食、油籽、糖和棉花供需。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "600741",
-      "security_name": "华域汽车",
-      "score": 0.9,
-      "positive": 0.9,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "acea_bev_share",
-          "signal_name": "欧洲纯电动车注册份额",
-          "level": "P2",
-          "impact": 0.9,
-          "weight": 0.45,
-          "directness": "B",
-          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
         }
       ],
       "in_final20": false
@@ -1838,6 +1796,93 @@
         }
       ],
       "in_final20": true
+    },
+    {
+      "security_code": "603997",
+      "security_name": "继峰股份",
+      "score": 0.4,
+      "positive": 1.3,
+      "negative": 0.9,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "eur_cny",
+          "signal_name": "欧元兑人民币",
+          "level": "P2",
+          "impact": -0.9,
+          "weight": 0.45,
+          "directness": "B",
+          "rationale": "欧元升值可能抬升欧洲收入折算，但当地成本与套保会弱化。"
+        },
+        {
+          "signal_id": "acea_bev_share",
+          "signal_name": "欧洲纯电动车注册份额",
+          "level": "P2",
+          "impact": 1.3,
+          "weight": 0.65,
+          "directness": "A",
+          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "002048",
+      "security_name": "宁波华翔",
+      "score": 0.3999999999999999,
+      "positive": 1.5,
+      "negative": 1.1,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "eur_cny",
+          "signal_name": "欧元兑人民币",
+          "level": "P2",
+          "impact": -1.1,
+          "weight": 0.55,
+          "directness": "B",
+          "rationale": "欧元升值可能抬升欧洲收入折算，但当地成本与套保会弱化。"
+        },
+        {
+          "signal_id": "acea_bev_share",
+          "signal_name": "欧洲纯电动车注册份额",
+          "level": "P2",
+          "impact": 1.5,
+          "weight": 0.75,
+          "directness": "A",
+          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
+        }
+      ],
+      "in_final20": true
+    },
+    {
+      "security_code": "600741",
+      "security_name": "华域汽车",
+      "score": 0.20000000000000007,
+      "positive": 0.9,
+      "negative": 0.7,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "eur_cny",
+          "signal_name": "欧元兑人民币",
+          "level": "P2",
+          "impact": -0.7,
+          "weight": 0.35,
+          "directness": "B",
+          "rationale": "欧元升值可能抬升欧洲收入折算，但当地成本与套保会弱化。"
+        },
+        {
+          "signal_id": "acea_bev_share",
+          "signal_name": "欧洲纯电动车注册份额",
+          "level": "P2",
+          "impact": 0.9,
+          "weight": 0.45,
+          "directness": "B",
+          "rationale": "欧洲汽车及纯电注册变化影响海外配套需求。"
+        }
+      ],
+      "in_final20": false
     }
   ],
   "errors": [
