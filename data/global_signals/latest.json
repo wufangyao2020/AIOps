@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:58:45.710989+08:00",
+  "generated_at": "2026-12-25T10:43:53.179508+08:00",
   "run_slot": "am",
   "catalog_version": "1.0.0",
   "signal_results": {
@@ -361,12 +361,12 @@
       "name": "美元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 6.669300079345703,
-      "latest_date": "2026-12-24",
-      "pct_1": -0.5354070709461256,
-      "pct_5": -0.6213662127157016,
-      "abs_1": -0.035900115966796875,
-      "abs_5": -0.041699886322021484,
+      "latest": 6.680799961090088,
+      "latest_date": "2026-12-25",
+      "pct_1": -0.36390015975168444,
+      "pct_5": -0.36390015975168444,
+      "abs_1": -0.02440023422241211,
+      "abs_5": -0.02440023422241211,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -383,12 +383,12 @@
       "name": "欧元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 7.156000137329102,
-      "latest_date": "2026-12-24",
-      "pct_1": -0.2832321340696775,
-      "pct_5": -0.08470737871641987,
-      "abs_1": -0.020325660705566406,
-      "abs_5": -0.006066799163818359,
+      "latest": 7.148099899291992,
+      "latest_date": "2026-12-25",
+      "pct_1": -0.12148137586502905,
+      "pct_5": -0.6502387703698709,
+      "abs_1": -0.008694171905517578,
+      "abs_5": -0.0467839241027832,
       "breakout": false,
       "breakdown": true,
       "level": "P2",
@@ -397,7 +397,7 @@
       "hits": [
         {
           "metric": "60周期新低",
-          "value": 7.156000137329102,
+          "value": 7.148099899291992,
           "level": "P2"
         }
       ],
@@ -540,7 +540,7 @@
           "source_url": "https://clinicaltrials.gov/study/NCT05306574",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-25T03:58:45.710989+08:00"
+          "fetched_at": "2026-12-25T10:43:53.179508+08:00"
         }
       ],
       "source_url": "https://clinicaltrials.gov/data-api/api",
@@ -601,7 +601,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26112/trichloroethylene-tce-regulation-under-the-toxic-substances-control-act-tsca-compliance-date",
           "polarity": 0,
           "level": "P2",
-          "fetched_at": "2026-12-25T03:58:45.710989+08:00"
+          "fetched_at": "2026-12-25T10:43:53.179508+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
@@ -646,7 +646,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
           "polarity": 0,
           "level": "P1",
-          "fetched_at": "2026-12-25T03:58:45.710989+08:00"
+          "fetched_at": "2026-12-25T10:43:53.179508+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
@@ -675,11 +675,11 @@
       "group": "agriculture",
       "type": "event",
       "latest": null,
-      "latest_date": "2026-12-24",
+      "latest_date": "2026-12-25",
       "level": "P2",
       "severity": 2,
       "trend_sign": 0,
-      "event_count": 5,
+      "event_count": 6,
       "events": [
         {
           "event_key": "usda_wasde:43eb3ad75b03caeb",
@@ -740,6 +740,18 @@
           "polarity": 0,
           "level": "P2",
           "fetched_at": "2026-12-24T10:53:18.990783+08:00"
+        },
+        {
+          "event_key": "usda_wasde:ef71783832e36e0c",
+          "signal_id": "usda_wasde",
+          "signal_name": "USDA全球农产品供需报告",
+          "date": "2026-12-25",
+          "title": "USDA WASDE页面出现更新",
+          "summary": "需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。",
+          "source_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
+          "polarity": 0,
+          "level": "P2",
+          "fetched_at": "2026-12-25T10:43:53.179508+08:00"
         }
       ],
       "source_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
@@ -2021,6 +2033,11 @@
       "error": "GET failed after 4 attempts: https://investor.tsmc.com/english/monthly-revenue/2026: 403 Client Error: Forbidden for url: https://investor.tsmc.com/english/monthly-revenue/2026"
     },
     {
+      "signal_id": "acea_bev_share",
+      "provider": "acea",
+      "error": "ACEA official pages did not expose a parseable passenger-registration release"
+    },
+    {
       "signal_id": "sec_abbvie",
       "provider": "sec",
       "error": "GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=&owner=exclude&count=40&output=atom"
@@ -2029,11 +2046,6 @@
       "signal_id": "sec_hyperscalers",
       "provider": "sec",
       "error": "GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=&owner=exclude&count=40&output=atom"
-    },
-    {
-      "signal_id": "usda_wasde",
-      "provider": "usda",
-      "error": "GET failed after 4 attempts: https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report: 403 Client Error: Forbidden for url: https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report"
     }
   ],
   "data_health": {
