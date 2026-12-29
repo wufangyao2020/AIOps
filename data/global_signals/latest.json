@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T12:22:38.980598+08:00",
-  "run_slot": "pm",
+  "generated_at": "2026-12-30T05:11:57.378252+08:00",
+  "run_slot": "am",
   "catalog_version": "1.0.0",
   "signal_results": {
     "bdi": {
@@ -9,23 +9,17 @@
       "group": "shipping",
       "type": "numeric",
       "latest": 3248.0,
-      "latest_date": "2026-12-29",
-      "pct_1": 15.793226381461679,
-      "pct_5": -0.8849557522123908,
-      "abs_1": 443.0,
-      "abs_5": -29.0,
+      "latest_date": "2026-12-30",
+      "pct_1": 0.0,
+      "pct_5": -0.3375268487265992,
+      "abs_1": 0.0,
+      "abs_5": -11.0,
       "breakout": false,
       "breakdown": false,
-      "level": "P1",
-      "severity": 3,
-      "trend_sign": 1,
-      "hits": [
-        {
-          "metric": "单周期涨跌",
-          "value": 15.793226381461679,
-          "level": "P1"
-        }
-      ],
+      "level": "NONE",
+      "severity": 0,
+      "trend_sign": 0,
+      "hits": [],
       "provider": "BalticDryIndex.com (Baltic Exchange sourced)",
       "source_url": "https://www.balticdryindex.com/",
       "source_tier": "A",
@@ -147,12 +141,12 @@
       "name": "COMEX铜期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 5.493000030517578,
+      "latest": 5.4375,
       "latest_date": "2026-12-29",
-      "pct_1": 1.81649768188199,
-      "pct_5": 1.421716076746482,
-      "abs_1": 0.09800004959106445,
-      "abs_5": 0.07700014114379883,
+      "pct_1": 0.7877668067421961,
+      "pct_5": 0.39697398569753517,
+      "abs_1": 0.04250001907348633,
+      "abs_5": 0.021500110626220703,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -169,31 +163,31 @@
       "name": "CME铝期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 2587.75,
+      "latest": 2578.75,
       "latest_date": "2026-12-29",
-      "pct_1": -2.5604819730772888,
-      "pct_5": -9.289282271492416,
-      "abs_1": -68.0,
-      "abs_5": -265.0,
+      "pct_1": -2.8993692930433967,
+      "pct_5": -9.604767329769526,
+      "abs_1": -77.0,
+      "abs_5": -274.0,
       "breakout": false,
       "breakdown": true,
-      "level": "P2",
-      "severity": 2,
+      "level": "P1",
+      "severity": 3,
       "trend_sign": -1,
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": -2.5604819730772888,
+          "value": -2.8993692930433967,
           "level": "P2"
         },
         {
           "metric": "五周期涨跌",
-          "value": -9.289282271492416,
-          "level": "P2"
+          "value": -9.604767329769526,
+          "level": "P1"
         },
         {
           "metric": "60周期新低",
-          "value": 2587.75,
+          "value": 2578.75,
           "level": "P2"
         }
       ],
@@ -207,17 +201,17 @@
       "name": "COMEX黄金期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 3625.699951171875,
+      "latest": 3555.300048828125,
       "latest_date": "2026-12-29",
-      "pct_1": 0.627233573952779,
-      "pct_5": -0.2805344329006365,
-      "abs_1": 22.599853515625,
-      "abs_5": -10.199951171875,
+      "pct_1": -1.3266367165102655,
+      "pct_5": -2.2167786704928027,
+      "abs_1": -47.800048828125,
+      "abs_5": -80.599853515625,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": 1,
+      "trend_sign": -1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/GC=F",
@@ -229,17 +223,17 @@
       "name": "COMEX白银期货",
       "group": "metals",
       "type": "numeric",
-      "latest": 42.69499969482422,
+      "latest": 41.36000061035156,
       "latest_date": "2026-12-29",
-      "pct_1": 2.748293149555625,
-      "pct_5": 1.8366141246891399,
-      "abs_1": 1.141998291015625,
-      "abs_5": 0.7700004577636719,
+      "pct_1": -0.46446895997106497,
+      "pct_5": -1.347641352392781,
+      "abs_1": -0.19300079345703125,
+      "abs_5": -0.5649986267089844,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": 1,
+      "trend_sign": -1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/SI=F",
@@ -251,12 +245,12 @@
       "name": "CBOT玉米期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 440.25,
+      "latest": 445.25,
       "latest_date": "2026-12-29",
-      "pct_1": 0.6285714285714228,
-      "pct_5": -1.8941504178273005,
-      "abs_1": 2.75,
-      "abs_5": -8.5,
+      "pct_1": 1.7714285714285793,
+      "pct_5": -0.7799442896935904,
+      "abs_1": 7.75,
+      "abs_5": -3.5,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -273,12 +267,12 @@
       "name": "CBOT大豆期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 1257.5,
+      "latest": 1260.25,
       "latest_date": "2026-12-29",
-      "pct_1": 0.0596777402029014,
-      "pct_5": -2.9144952711831706,
-      "abs_1": 0.75,
-      "abs_5": -37.75,
+      "pct_1": 0.2784961209468806,
+      "pct_5": -2.702181046130092,
+      "abs_1": 3.5,
+      "abs_5": -35.0,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -295,12 +289,12 @@
       "name": "CBOT小麦期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 540.5,
+      "latest": 548.25,
       "latest_date": "2026-12-29",
-      "pct_1": 0.4646840148698983,
-      "pct_5": -3.0493273542600896,
-      "abs_1": 2.5,
-      "abs_5": -17.0,
+      "pct_1": 1.9052044609665364,
+      "pct_5": -1.6591928251121102,
+      "abs_1": 10.25,
+      "abs_5": -9.25,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -317,17 +311,17 @@
       "name": "ICE原糖期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 17.09000015258789,
-      "latest_date": "2026-12-28",
-      "pct_1": -2.342856270926341,
-      "pct_5": -3.718308999504838,
-      "abs_1": -0.4099998474121094,
-      "abs_5": -0.6599998474121094,
+      "latest": 17.170000076293945,
+      "latest_date": "2026-12-29",
+      "pct_1": 0.46810955524736464,
+      "pct_5": -2.220953311558127,
+      "abs_1": 0.07999992370605469,
+      "abs_5": -0.3899993896484375,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": -1,
+      "trend_sign": 1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/SB=F",
@@ -339,26 +333,21 @@
       "name": "ICE棉花期货",
       "group": "agriculture",
       "type": "numeric",
-      "latest": 84.19000244140625,
-      "latest_date": "2026-12-28",
-      "pct_1": -4.5356615140787815,
-      "pct_5": -8.30973347721331,
-      "abs_1": -4.0,
-      "abs_5": -7.629997253417969,
+      "latest": 83.55000305175781,
+      "latest_date": "2026-12-29",
+      "pct_1": -0.7601845481520875,
+      "pct_5": -6.752227148877332,
+      "abs_1": -0.6399993896484375,
+      "abs_5": -6.049995422363281,
       "breakout": false,
       "breakdown": false,
-      "level": "P1",
-      "severity": 3,
+      "level": "P2",
+      "severity": 2,
       "trend_sign": -1,
       "hits": [
         {
-          "metric": "单周期涨跌",
-          "value": -4.5356615140787815,
-          "level": "P1"
-        },
-        {
           "metric": "五周期涨跌",
-          "value": -8.30973347721331,
+          "value": -6.752227148877332,
           "level": "P2"
         }
       ],
@@ -372,12 +361,12 @@
       "name": "美元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 6.673399925231934,
+      "latest": 6.670499801635742,
       "latest_date": "2026-12-29",
-      "pct_1": -0.4742627983396752,
-      "pct_5": -0.4742627983396752,
-      "abs_1": -0.031800270080566406,
-      "abs_5": -0.031800270080566406,
+      "pct_1": -0.5175146552822696,
+      "pct_5": -0.5175146552822696,
+      "abs_1": -0.03470039367675781,
+      "abs_5": -0.03470039367675781,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
@@ -394,12 +383,12 @@
       "name": "欧元兑人民币",
       "group": "fx",
       "type": "numeric",
-      "latest": 7.095099925994873,
+      "latest": 7.08620023727417,
       "latest_date": "2026-12-29",
-      "pct_1": -0.8620360539773553,
-      "pct_5": -1.1318587578902806,
-      "abs_1": -0.06169414520263672,
-      "abs_5": -0.08122587203979492,
+      "pct_1": -0.9863890622121452,
+      "pct_5": -1.255873315913003,
+      "abs_1": -0.07059383392333984,
+      "abs_5": -0.09012556076049805,
       "breakout": false,
       "breakdown": true,
       "level": "P2",
@@ -408,12 +397,12 @@
       "hits": [
         {
           "metric": "单周期涨跌",
-          "value": -0.8620360539773553,
+          "value": -0.9863890622121452,
           "level": "P2"
         },
         {
           "metric": "60周期新低",
-          "value": 7.095099925994873,
+          "value": 7.08620023727417,
           "level": "P2"
         }
       ],
@@ -427,17 +416,17 @@
       "name": "费城半导体指数",
       "group": "semiconductor",
       "type": "numeric",
-      "latest": 9825.07421875,
-      "latest_date": "2026-12-28",
-      "pct_1": 0.8398041592897698,
-      "pct_5": -3.6229260137583097,
-      "abs_1": 81.82421875,
-      "abs_5": -369.3359375,
+      "latest": 9634.796875,
+      "latest_date": "2026-12-29",
+      "pct_1": -1.9366114587284322,
+      "pct_5": -4.847340078997863,
+      "abs_1": -190.2734375,
+      "abs_5": -490.8232421875,
       "breakout": false,
       "breakdown": false,
       "level": "NONE",
       "severity": 0,
-      "trend_sign": 1,
+      "trend_sign": -1,
       "hits": [],
       "provider": "Yahoo public chart endpoint",
       "source_url": "https://finance.yahoo.com/quote/^SOX",
@@ -540,7 +529,7 @@
       "group": "biotech",
       "type": "event",
       "latest": null,
-      "latest_date": "2026-12-29",
+      "latest_date": "2026-12-30",
       "level": "P1",
       "severity": 3,
       "trend_sign": -1,
@@ -550,13 +539,13 @@
           "event_key": "ctg_rongchang:NCT05306574:standing-negative",
           "signal_id": "ctg_rongchang",
           "signal_name": "荣昌生物海外临床状态",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "title": "NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)",
           "summary": "持续性负面状态；在状态恢复或替代试验明确前维持风险提示。",
           "source_url": "https://clinicaltrials.gov/study/NCT05306574",
           "polarity": -1,
           "level": "P1",
-          "fetched_at": "2026-12-29T12:22:38.980598+08:00"
+          "fetched_at": "2026-12-30T05:11:57.378252+08:00"
         }
       ],
       "source_url": "https://clinicaltrials.gov/data-api/api",
@@ -617,7 +606,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26112/trichloroethylene-tce-regulation-under-the-toxic-substances-control-act-tsca-compliance-date",
           "polarity": 0,
           "level": "P2",
-          "fetched_at": "2026-12-29T12:22:38.980598+08:00"
+          "fetched_at": "2026-12-30T05:11:57.378252+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
@@ -662,7 +651,7 @@
           "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
           "polarity": 0,
           "level": "P1",
-          "fetched_at": "2026-12-29T12:22:38.980598+08:00"
+          "fetched_at": "2026-12-30T05:11:57.378252+08:00"
         }
       ],
       "source_url": "https://www.federalregister.gov/developers/documentation/api/v1/",
@@ -691,11 +680,11 @@
       "group": "agriculture",
       "type": "event",
       "latest": null,
-      "latest_date": "2026-12-25",
+      "latest_date": "2026-12-30",
       "level": "P2",
       "severity": 2,
       "trend_sign": 0,
-      "event_count": 5,
+      "event_count": 6,
       "events": [
         {
           "event_key": "usda_wasde:8fc23ed762ba0085",
@@ -756,6 +745,18 @@
           "polarity": 0,
           "level": "P2",
           "fetched_at": "2026-12-25T10:43:53.179508+08:00"
+        },
+        {
+          "event_key": "usda_wasde:7a66bbcece1582f8",
+          "signal_id": "usda_wasde",
+          "signal_name": "USDA全球农产品供需报告",
+          "date": "2026-12-30",
+          "title": "USDA WASDE页面出现更新",
+          "summary": "需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。",
+          "source_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
+          "polarity": 0,
+          "level": "P2",
+          "fetched_at": "2026-12-30T05:11:57.378252+08:00"
         }
       ],
       "source_url": "https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report",
@@ -1084,6 +1085,26 @@
       "in_final20": false
     },
     {
+      "security_code": "000612",
+      "security_name": "焦作万方",
+      "score": -3.0,
+      "positive": 0.0,
+      "negative": 3.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
+          "level": "P1",
+          "impact": -3.0,
+          "weight": 1.0,
+          "directness": "A",
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+        }
+      ],
+      "in_final20": true
+    },
+    {
       "security_code": "688331",
       "security_name": "荣昌生物",
       "score": -3.0,
@@ -1171,119 +1192,61 @@
       "in_final20": false
     },
     {
-      "security_code": "603162",
-      "security_name": "海通发展",
-      "score": 2.6,
-      "positive": 3.0,
-      "negative": 0.4,
+      "security_code": "000807",
+      "security_name": "云铝股份",
+      "score": -2.7,
+      "positive": 0.0,
+      "negative": 2.7,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "bdi",
-          "signal_name": "波罗的海干散货指数 BDI",
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
           "level": "P1",
-          "impact": 3.0,
-          "weight": 1.0,
-          "directness": "A",
-          "rationale": "干散货运价上行通常提高船东TCE；港口仅为贸易景气间接映射。"
-        },
-        {
-          "signal_id": "brent",
-          "signal_name": "布伦特原油现货",
-          "level": "P2",
-          "impact": -0.4,
-          "weight": 0.2,
-          "directness": "C",
-          "rationale": "燃油成本上升压缩航空或航运利润，转嫁能力决定影响。"
-        }
-      ],
-      "in_final20": true
-    },
-    {
-      "security_code": "600798",
-      "security_name": "宁波海运",
-      "score": 2.4000000000000004,
-      "positive": 2.4000000000000004,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "bdi",
-          "signal_name": "波罗的海干散货指数 BDI",
-          "level": "P1",
-          "impact": 2.4,
-          "weight": 0.8,
-          "directness": "A",
-          "rationale": "干散货运价上行通常提高船东TCE；港口仅为贸易景气间接映射。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "000520",
-      "security_name": "凤凰航运",
-      "score": 2.3000000000000003,
-      "positive": 2.7,
-      "negative": 0.4,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "bdi",
-          "signal_name": "波罗的海干散货指数 BDI",
-          "level": "P1",
-          "impact": 2.7,
+          "impact": -2.7,
           "weight": 0.9,
           "directness": "A",
-          "rationale": "干散货运价上行通常提高船东TCE；港口仅为贸易景气间接映射。"
-        },
-        {
-          "signal_id": "brent",
-          "signal_name": "布伦特原油现货",
-          "level": "P2",
-          "impact": -0.4,
-          "weight": 0.2,
-          "directness": "C",
-          "rationale": "燃油成本上升压缩航空或航运利润，转嫁能力决定影响。"
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
         }
       ],
       "in_final20": false
     },
     {
-      "security_code": "600359",
-      "security_name": "新农开发",
-      "score": -2.25,
+      "security_code": "000933",
+      "security_name": "神火股份",
+      "score": -2.7,
       "positive": 0.0,
-      "negative": 2.25,
+      "negative": 2.7,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "cotton",
-          "signal_name": "ICE棉花期货",
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
           "level": "P1",
-          "impact": -2.25,
-          "weight": 0.75,
-          "directness": "B",
-          "rationale": "国际棉价对棉花种植和加工形成景气映射。"
+          "impact": -2.7,
+          "weight": 0.9,
+          "directness": "A",
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
         }
       ],
       "in_final20": false
     },
     {
-      "security_code": "600540",
-      "security_name": "新赛股份",
-      "score": -2.25,
+      "security_code": "601600",
+      "security_name": "中国铝业",
+      "score": -2.4000000000000004,
       "positive": 0.0,
-      "negative": 2.25,
+      "negative": 2.4000000000000004,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "cotton",
-          "signal_name": "ICE棉花期货",
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
           "level": "P1",
-          "impact": -2.25,
-          "weight": 0.75,
-          "directness": "B",
-          "rationale": "国际棉价对棉花种植和加工形成景气映射。"
+          "impact": -2.4,
+          "weight": 0.8,
+          "directness": "A",
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
         }
       ],
       "in_final20": false
@@ -1304,26 +1267,6 @@
           "weight": 0.75,
           "directness": "B",
           "rationale": "补贴/本地化规则与关税限制方向相反，按事件文本判定。"
-        }
-      ],
-      "in_final20": true
-    },
-    {
-      "security_code": "000612",
-      "security_name": "焦作万方",
-      "score": -2.0,
-      "positive": 0.0,
-      "negative": 2.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
-          "level": "P2",
-          "impact": -2.0,
-          "weight": 1.0,
-          "directness": "A",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
         }
       ],
       "in_final20": true
@@ -1369,46 +1312,6 @@
       "in_final20": false
     },
     {
-      "security_code": "000807",
-      "security_name": "云铝股份",
-      "score": -1.8,
-      "positive": 0.0,
-      "negative": 1.8,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
-          "level": "P2",
-          "impact": -1.8,
-          "weight": 0.9,
-          "directness": "A",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "000933",
-      "security_name": "神火股份",
-      "score": -1.8,
-      "positive": 0.0,
-      "negative": 1.8,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
-          "level": "P2",
-          "impact": -1.8,
-          "weight": 0.9,
-          "directness": "A",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
       "security_code": "600160",
       "security_name": "巨化股份",
       "score": 0.0,
@@ -1424,46 +1327,6 @@
           "weight": 0.9,
           "directness": "A",
           "rationale": "美国HFC配额与淘汰政策影响全球供给约束和制冷剂价格预期。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "601339",
-      "security_name": "百隆东方",
-      "score": 1.7999999999999998,
-      "positive": 1.7999999999999998,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "cotton",
-          "signal_name": "ICE棉花期货",
-          "level": "P1",
-          "impact": 1.8,
-          "weight": 0.6,
-          "directness": "B",
-          "rationale": "棉价上涨推高纺织原料成本，库存收益和提价能力可能抵消。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "002042",
-      "security_name": "华孚时尚",
-      "score": 1.7999999999999998,
-      "positive": 1.7999999999999998,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "cotton",
-          "signal_name": "ICE棉花期货",
-          "level": "P1",
-          "impact": 1.8,
-          "weight": 0.6,
-          "directness": "B",
-          "rationale": "棉价上涨推高纺织原料成本，库存收益和提价能力可能抵消。"
         }
       ],
       "in_final20": false
@@ -1538,6 +1401,26 @@
       "in_final20": false
     },
     {
+      "security_code": "600219",
+      "security_name": "南山铝业",
+      "score": -1.6500000000000001,
+      "positive": 0.0,
+      "negative": 1.6500000000000001,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "aluminum",
+          "signal_name": "CME铝期货",
+          "level": "P1",
+          "impact": -1.65,
+          "weight": 0.55,
+          "directness": "B",
+          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
       "security_code": "300014",
       "security_name": "亿纬锂能",
       "score": 0.0,
@@ -1558,41 +1441,41 @@
       "in_final20": false
     },
     {
-      "security_code": "601600",
-      "security_name": "中国铝业",
-      "score": -1.6,
+      "security_code": "600359",
+      "security_name": "新农开发",
+      "score": -1.5,
       "positive": 0.0,
-      "negative": 1.6,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
-          "level": "P2",
-          "impact": -1.6,
-          "weight": 0.8,
-          "directness": "A",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "000726",
-      "security_name": "鲁泰A",
-      "score": 1.5,
-      "positive": 1.5,
-      "negative": 0.0,
+      "negative": 1.5,
       "mixed": 0.0,
       "signals": [
         {
           "signal_id": "cotton",
           "signal_name": "ICE棉花期货",
-          "level": "P1",
-          "impact": 1.5,
-          "weight": 0.5,
+          "level": "P2",
+          "impact": -1.5,
+          "weight": 0.75,
           "directness": "B",
-          "rationale": "棉价上涨推高纺织原料成本，库存收益和提价能力可能抵消。"
+          "rationale": "国际棉价对棉花种植和加工形成景气映射。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "600540",
+      "security_name": "新赛股份",
+      "score": -1.5,
+      "positive": 0.0,
+      "negative": 1.5,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "cotton",
+          "signal_name": "ICE棉花期货",
+          "level": "P2",
+          "impact": -1.5,
+          "weight": 0.75,
+          "directness": "B",
+          "rationale": "国际棉价对棉花种植和加工形成景气映射。"
         }
       ],
       "in_final20": false
@@ -1678,46 +1561,6 @@
       "in_final20": false
     },
     {
-      "security_code": "601872",
-      "security_name": "招商轮船",
-      "score": 1.35,
-      "positive": 1.35,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "bdi",
-          "signal_name": "波罗的海干散货指数 BDI",
-          "level": "P1",
-          "impact": 1.35,
-          "weight": 0.45,
-          "directness": "B",
-          "rationale": "干散货运价上行通常提高船东TCE；港口仅为贸易景气间接映射。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "600251",
-      "security_name": "冠农股份",
-      "score": -1.35,
-      "positive": 0.0,
-      "negative": 1.35,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "cotton",
-          "signal_name": "ICE棉花期货",
-          "level": "P1",
-          "impact": -1.35,
-          "weight": 0.45,
-          "directness": "B",
-          "rationale": "国际棉价对棉花种植和加工形成景气映射。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
       "security_code": "600699",
       "security_name": "均胜电子",
       "score": 1.3,
@@ -1738,21 +1581,41 @@
       "in_final20": false
     },
     {
-      "security_code": "600219",
-      "security_name": "南山铝业",
-      "score": -1.1,
-      "positive": 0.0,
-      "negative": 1.1,
+      "security_code": "601339",
+      "security_name": "百隆东方",
+      "score": 1.2,
+      "positive": 1.2,
+      "negative": 0.0,
       "mixed": 0.0,
       "signals": [
         {
-          "signal_id": "aluminum",
-          "signal_name": "CME铝期货",
+          "signal_id": "cotton",
+          "signal_name": "ICE棉花期货",
           "level": "P2",
-          "impact": -1.1,
-          "weight": 0.55,
+          "impact": 1.2,
+          "weight": 0.6,
           "directness": "B",
-          "rationale": "铝价利好电解铝，但要同时看氧化铝和电力成本。"
+          "rationale": "棉价上涨推高纺织原料成本，库存收益和提价能力可能抵消。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
+      "security_code": "002042",
+      "security_name": "华孚时尚",
+      "score": 1.2,
+      "positive": 1.2,
+      "negative": 0.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "cotton",
+          "signal_name": "ICE棉花期货",
+          "level": "P2",
+          "impact": 1.2,
+          "weight": 0.6,
+          "directness": "B",
+          "rationale": "棉价上涨推高纺织原料成本，库存收益和提价能力可能抵消。"
         }
       ],
       "in_final20": false
@@ -1773,26 +1636,6 @@
           "weight": 0.55,
           "directness": "B",
           "rationale": "WASDE月度重估全球粮食、油籽、糖和棉花供需。"
-        }
-      ],
-      "in_final20": false
-    },
-    {
-      "security_code": "600428",
-      "security_name": "中远海特",
-      "score": 1.0499999999999998,
-      "positive": 1.0499999999999998,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "bdi",
-          "signal_name": "波罗的海干散货指数 BDI",
-          "level": "P1",
-          "impact": 1.05,
-          "weight": 0.35,
-          "directness": "C",
-          "rationale": "干散货运价上行通常提高船东TCE；港口仅为贸易景气间接映射。"
         }
       ],
       "in_final20": false
@@ -1836,6 +1679,26 @@
       "in_final20": false
     },
     {
+      "security_code": "000726",
+      "security_name": "鲁泰A",
+      "score": 1.0,
+      "positive": 1.0,
+      "negative": 0.0,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "cotton",
+          "signal_name": "ICE棉花期货",
+          "level": "P2",
+          "impact": 1.0,
+          "weight": 0.5,
+          "directness": "B",
+          "rationale": "棉价上涨推高纺织原料成本，库存收益和提价能力可能抵消。"
+        }
+      ],
+      "in_final20": false
+    },
+    {
       "security_code": "000876",
       "security_name": "新希望",
       "score": 0.0,
@@ -1874,6 +1737,26 @@
         }
       ],
       "in_final20": true
+    },
+    {
+      "security_code": "600251",
+      "security_name": "冠农股份",
+      "score": -0.9,
+      "positive": 0.0,
+      "negative": 0.9,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "cotton",
+          "signal_name": "ICE棉花期货",
+          "level": "P2",
+          "impact": -0.9,
+          "weight": 0.45,
+          "directness": "B",
+          "rationale": "国际棉价对棉花种植和加工形成景气映射。"
+        }
+      ],
+      "in_final20": false
     },
     {
       "security_code": "601689",
@@ -1996,26 +1879,6 @@
       "in_final20": false
     },
     {
-      "security_code": "600717",
-      "security_name": "天津港",
-      "score": 0.6000000000000001,
-      "positive": 0.6000000000000001,
-      "negative": 0.0,
-      "mixed": 0.0,
-      "signals": [
-        {
-          "signal_id": "bdi",
-          "signal_name": "波罗的海干散货指数 BDI",
-          "level": "P1",
-          "impact": 0.6,
-          "weight": 0.2,
-          "directness": "C",
-          "rationale": "干散货运价上行通常提高船东TCE；港口仅为贸易景气间接映射。"
-        }
-      ],
-      "in_final20": true
-    },
-    {
       "security_code": "601002",
       "security_name": "晋亿实业",
       "score": 0.5,
@@ -2034,6 +1897,46 @@
         }
       ],
       "in_final20": true
+    },
+    {
+      "security_code": "603162",
+      "security_name": "海通发展",
+      "score": -0.4,
+      "positive": 0.0,
+      "negative": 0.4,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "brent",
+          "signal_name": "布伦特原油现货",
+          "level": "P2",
+          "impact": -0.4,
+          "weight": 0.2,
+          "directness": "C",
+          "rationale": "燃油成本上升压缩航空或航运利润，转嫁能力决定影响。"
+        }
+      ],
+      "in_final20": true
+    },
+    {
+      "security_code": "000520",
+      "security_name": "凤凰航运",
+      "score": -0.4,
+      "positive": 0.0,
+      "negative": 0.4,
+      "mixed": 0.0,
+      "signals": [
+        {
+          "signal_id": "brent",
+          "signal_name": "布伦特原油现货",
+          "level": "P2",
+          "impact": -0.4,
+          "weight": 0.2,
+          "directness": "C",
+          "rationale": "燃油成本上升压缩航空或航运利润，转嫁能力决定影响。"
+        }
+      ],
+      "in_final20": false
     },
     {
       "security_code": "603997",
@@ -2183,16 +2086,11 @@
       "signal_id": "sec_hyperscalers",
       "provider": "sec",
       "error": "GET failed after 2 attempts: https://www.sec.gov/cgi-bin/browse-edgar: 403 Client Error: Forbidden for url: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=&owner=exclude&count=40&output=atom"
-    },
-    {
-      "signal_id": "usda_wasde",
-      "provider": "usda",
-      "error": "GET failed after 4 attempts: https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report: 403 Client Error: Forbidden for url: https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report"
     }
   ],
   "data_health": {
     "configured": 37,
-    "successful": 24,
-    "failed": 13
+    "successful": 25,
+    "failed": 12
   }
 }
