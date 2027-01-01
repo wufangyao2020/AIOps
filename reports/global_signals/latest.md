@@ -1,28 +1,27 @@
-# A股海外产业信号雷达｜2026-12-31 10:58（北京时间）
+# A股海外产业信号雷达｜2027-01-01 11:04（北京时间）
 
 > 海外信号只负责提前发现变化，不直接生成买卖指令。必须再用公司公告、季度扣非利润、经营现金流或相对强弱交叉验证。
 
 ## 今日摘要
 
-- 触发P1：4条；P2：8条；P3：0条。
+- 触发P1：6条；P2：5条；P3：0条。
 - 数据源成功：25条；失败：12条。
-- 最强信号：台积电月营收同比（P1）；全球半导体销售额同比（P1）；欧元兑人民币（P1）；荣昌生物海外临床状态（P1）；CME铝期货（P2）。
+- 最强信号：COMEX铜期货（P1）；台积电月营收同比（P1）；COMEX白银期货（P1）；欧元兑人民币（P1）；全球半导体销售额同比（P1）。
 
 ## 触发信号
 
 |级别|信号|最新值/事件|单周期|五周期|方向|来源|
 |---|---|---:|---:|---:|---|---|
+|P1|COMEX铜期货|6.03|10.92%|11.37%|上行|Yahoo public chart endpoint|
 |P1|台积电月营收同比|63.50|6.37%|-6.48%|上行|TSMC investor relations|
+|P1|COMEX白银期货|42.54|5.63%|2.60%|上行|Yahoo public chart endpoint|
+|P1|欧元兑人民币|7.00|-2.17%|-1.73%|下行|Yahoo public chart endpoint|
 |P1|全球半导体销售额同比|149.90|2.11%|3.88%|上行|Semiconductor Industry Association|
-|P1|欧元兑人民币|7.06|-1.33%|-0.89%|下行|Yahoo public chart endpoint|
 |P1|荣昌生物海外临床状态|1条事件|—|—|下行|A|
-|P2|CME铝期货|2,571.00|-3.71%|-6.72%|下行|Yahoo public chart endpoint|
 |P2|欧洲纯电动车注册份额|24.20|3.42%|16.91%|上行|ACEA|
-|P2|ICE棉花期货|84.51|1.78%|-6.20%|上行|Yahoo public chart endpoint|
-|P2|ICE原糖期货|16.95|-1.28%|-2.70%|下行|Yahoo public chart endpoint|
-|P2|美元兑人民币|6.66|-0.63%|-0.12%|下行|Yahoo public chart endpoint|
+|P2|CME铝期货|2,547.75|-3.17%|-6.86%|下行|Yahoo public chart endpoint|
+|P2|美元兑人民币|6.65|-0.76%|-0.25%|下行|Yahoo public chart endpoint|
 |P2|USDA全球农产品供需报告|5条事件|—|—|待判定|A|
-|P2|美国HFC/制冷剂政策|1条事件|—|—|待判定|A|
 |P2|美国输电与变压器政策|1条事件|—|—|待判定|A|
 
 ## A股优先复核
@@ -40,25 +39,25 @@
 |301308|江波龙|3.90|3.90|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
 |688012|中微公司|3.30|3.30|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
 |002371|北方华创|3.30|3.30|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
+|603993|洛阳钼业|3.00|3.00|0.00|0.00|COMEX铜期货(P1/A)|否|
+|000603|盛达资源|3.00|3.00|0.00|0.00|COMEX白银期货(P1/A)|否|
 |688331|荣昌生物|-3.00|0.00|3.00|0.00|荣昌生物海外临床状态(P1/A)|是|
-|000911|广农糖业|-2.00|0.00|2.00|0.70|ICE原糖期货(P2/A)；USDA全球农产品供需报告(P2/B)|否|
-|600737|中粮糖业|-1.80|0.00|1.80|0.70|ICE原糖期货(P2/A)；USDA全球农产品供需报告(P2/B)|否|
-|000726|鲁泰A|-2.30|0.00|2.30|0.00|美元兑人民币(P2/A)；ICE棉花期货(P2/B)|否|
-|601339|百隆东方|-2.30|0.00|2.30|0.00|ICE棉花期货(P2/B)；美元兑人民币(P2/B)|否|
+|000426|兴业银锡|2.85|2.85|0.00|0.00|COMEX白银期货(P1/A)|否|
+|000737|北方铜业|2.70|2.70|0.00|0.00|COMEX铜期货(P1/A)|是|
+|601899|紫金矿业|2.55|2.55|0.00|0.00|COMEX铜期货(P1/A)|否|
+|600362|江西铜业|2.55|2.55|0.00|0.00|COMEX铜期货(P1/A)|否|
+|000630|铜陵有色|2.25|2.25|0.00|0.00|COMEX铜期货(P1/A)|否|
+|000878|云南铜业|2.25|2.25|0.00|0.00|COMEX铜期货(P1/A)|否|
 |000612|焦作万方|-2.00|0.00|2.00|0.00|CME铝期货(P2/A)|是|
-|605020|永和股份|0.00|0.00|0.00|2.00|美国HFC/制冷剂政策(P2/A)|是|
+|600531|豫光金铅|1.95|1.95|0.00|0.00|COMEX白银期货(P1/A)|否|
 |000807|云铝股份|-1.80|0.00|1.80|0.00|CME铝期货(P2/A)|否|
 |000933|神火股份|-1.80|0.00|1.80|0.00|CME铝期货(P2/A)|否|
-|600160|巨化股份|0.00|0.00|0.00|1.80|美国HFC/制冷剂政策(P2/A)|否|
 |300693|盛弘股份|1.80|1.80|0.00|0.00|台积电月营收同比(P1/B)；全球半导体销售额同比(P1/B)|否|
-|603379|三美股份|0.00|0.00|0.00|1.70|美国HFC/制冷剂政策(P2/A)|否|
 |601600|中国铝业|-1.60|0.00|1.60|0.00|CME铝期货(P2/A)|否|
-|600359|新农开发|1.50|1.50|0.00|0.00|ICE棉花期货(P2/B)|否|
-|600540|新赛股份|1.50|1.50|0.00|0.00|ICE棉花期货(P2/B)|否|
 |603091|众鑫股份|-1.50|0.00|1.50|0.00|美元兑人民币(P2/A)|是|
+|000833|粤桂股份|1.35|1.35|0.00|0.00|COMEX白银期货(P1/B)|是|
+|000726|鲁泰A|-1.30|0.00|1.30|0.00|美元兑人民币(P2/A)|否|
 |002221|东华能源|1.30|1.30|0.00|0.00|美元兑人民币(P2/B)|否|
-|600699|均胜电子|1.30|1.30|0.00|0.00|欧洲纯电动车注册份额(P2/A)|否|
-|002042|华孚时尚|-1.20|0.00|1.20|0.00|ICE棉花期货(P2/B)|否|
 
 ## 最终20只的海外敏感度
 
@@ -87,7 +86,7 @@
 
 ## 新事件
 
-- **荣昌生物海外临床状态｜2026-12-31｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
+- **荣昌生物海外临床状态｜2027-01-01｜负向**：NCT05306574状态为TERMINATED：A Study of Telitacicept for the Treatment of Moderately to Severely Active Systemic Lupus Erythematosus (REMESLE-1)  
   持续性负面状态；在状态恢复或替代试验明确前维持风险提示。  
   来源：https://clinicaltrials.gov/study/NCT05306574
 - **USDA全球农产品供需报告｜2026-12-24｜待判定**：USDA WASDE页面出现更新  
@@ -105,9 +104,6 @@
 - **USDA全球农产品供需报告｜2026-12-31｜待判定**：USDA WASDE页面出现更新  
   需比较小麦、粗粮、油籽、糖和棉花的产量及库存消费比修正。  
   来源：https://www.usda.gov/about-usda/general-information/staff-offices/office-chief-economist/commodity-markets/wasde-report
-- **美国HFC/制冷剂政策｜2026-12-23｜待判定**：Trichloroethylene (TCE); Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extensions  
-  The Environmental Protection Agency (EPA or Agency) is finalizing a rule to extend certain compliance dates applicable to certain entities subject to the regulation of trichloroethylene (TCE) under the Toxic Substances Control Act (TSCA) until December 31, 2027, including for certain chemical processors in meeting the prohibition compliance deadline for the processing of TCE, industrial and commer  
-  来源：https://www.federalregister.gov/documents/2026/12/23/2026-26112/trichloroethylene-tce-regulation-under-the-toxic-substances-control-act-tsca-compliance-date
 - **美国输电与变压器政策｜2026-12-29｜待判定**：Securing the United States Bulk-Power System  
   Pursuant to the Executive order of August 26, 2026, Declaring a National Emergency to Secure the United States Bulk-Power System, the U.S. Department of Energy (DOE or the Department) proposes procedures to identify and review certain transactions involving foreign-produced bulk-power system electric equipment, including foreign-produced associated articles that directly perform or materially gove  
   来源：https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system
